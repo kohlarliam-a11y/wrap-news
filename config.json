@@ -37,13 +37,467 @@
     "Braskem OR Petrobras polyethylene"
   ],
   "feeds": [
-    { "name": "Plastics Today", "url": "https://www.plasticstoday.com/rss.xml" },
-    { "name": "Packaging Strategies", "url": "https://www.packagingstrategies.com/rss/17" },
-    { "name": "Packaging Dive", "url": "https://www.packagingdive.com/feeds/news/" },
-    { "name": "Packaging Gateway", "url": "https://www.packaging-gateway.com/feed/" },
-    { "name": "Packaging Europe", "url": "https://packagingeurope.com/rss" },
-    { "name": "Packaging News", "url": "https://www.packagingnews.co.uk/feed" },
-    { "name": "The Loadstar", "url": "https://theloadstar.com/feed/" },
-    { "name": "Splash247", "url": "https://splash247.com/feed/" }
-  ]
+    {
+      "name": "Plastics Today",
+      "url": "https://www.plasticstoday.com/rss.xml"
+    },
+    {
+      "name": "Packaging Strategies",
+      "url": "https://www.packagingstrategies.com/rss/17"
+    },
+    {
+      "name": "Packaging Dive",
+      "url": "https://www.packagingdive.com/feeds/news/"
+    },
+    {
+      "name": "Packaging Gateway",
+      "url": "https://www.packaging-gateway.com/feed/"
+    },
+    {
+      "name": "Packaging Europe",
+      "url": "https://packagingeurope.com/rss"
+    },
+    {
+      "name": "Packaging News",
+      "url": "https://www.packagingnews.co.uk/feed"
+    },
+    {
+      "name": "The Loadstar",
+      "url": "https://theloadstar.com/feed/"
+    },
+    {
+      "name": "Splash247",
+      "url": "https://splash247.com/feed/"
+    }
+  ],
+  "markets": {
+    "pinned": [
+      "BZ=F",
+      "TTF=F",
+      "HO=F",
+      "DOW",
+      "XOM",
+      "4731.KL",
+      "MAERSK-B.CO",
+      "GBPEUR=X",
+      "GBPMYR=X"
+    ],
+    "groups": [
+      "Oil & gas",
+      "Resin makers",
+      "Packaging & film",
+      "Machinery & extrusion",
+      "Asia film & resin",
+      "Middle East & Turkey",
+      "Americas",
+      "Shipping & pallets",
+      "Freight & logistics",
+      "Freight costs",
+      "Customers",
+      "Markets & currencies",
+      "Supplier currencies"
+    ],
+    "watchlist": [
+      {
+        "symbol": "BZ=F",
+        "name": "Brent crude",
+        "group": "Oil & gas"
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI crude",
+        "group": "Oil & gas"
+      },
+      {
+        "symbol": "TTF=F",
+        "name": "Dutch TTF gas",
+        "group": "Oil & gas"
+      },
+      {
+        "symbol": "NG=F",
+        "name": "US natural gas",
+        "group": "Oil & gas"
+      },
+      {
+        "symbol": "XOM",
+        "name": "ExxonMobil",
+        "group": "Resin makers"
+      },
+      {
+        "symbol": "DOW",
+        "name": "Dow",
+        "group": "Resin makers"
+      },
+      {
+        "symbol": "LYB",
+        "name": "LyondellBasell",
+        "group": "Resin makers"
+      },
+      {
+        "symbol": "2010.SR",
+        "name": "SABIC",
+        "group": "Resin makers"
+      },
+      {
+        "symbol": "OMV.VI",
+        "name": "OMV (owns Borealis)",
+        "group": "Resin makers"
+      },
+      {
+        "symbol": "TTE.PA",
+        "name": "TotalEnergies",
+        "group": "Resin makers"
+      },
+      {
+        "symbol": "BAK",
+        "name": "Braskem (Brazil)",
+        "group": "Americas"
+      },
+      {
+        "symbol": "SHEL.L",
+        "name": "Shell",
+        "group": "Resin makers"
+      },
+      {
+        "symbol": "WLK",
+        "name": "Westlake",
+        "group": "Resin makers"
+      },
+      {
+        "symbol": "PSX",
+        "name": "Phillips 66 (half of Chevron Phillips)",
+        "group": "Resin makers"
+      },
+      {
+        "symbol": "1301.TW",
+        "name": "Formosa Plastics (Taiwan)",
+        "group": "Resin makers"
+      },
+      {
+        "symbol": "AMCR",
+        "name": "Amcor (incl. Berry)",
+        "group": "Packaging & film"
+      },
+      {
+        "symbol": "SEE",
+        "name": "Sealed Air",
+        "group": "Packaging & film"
+      },
+      {
+        "symbol": "MNDI.L",
+        "name": "Mondi",
+        "group": "Packaging & film"
+      },
+      {
+        "symbol": "HUH1V.HE",
+        "name": "Huhtamaki",
+        "group": "Packaging & film"
+      },
+      {
+        "symbol": "SW",
+        "name": "Smurfit Westrock",
+        "group": "Packaging & film"
+      },
+      {
+        "symbol": "CCK",
+        "name": "Crown (Signode, Mima)",
+        "group": "Packaging & film"
+      },
+      {
+        "symbol": "PLAT.AT",
+        "name": "Thrace Group (Greece)",
+        "group": "Packaging & film"
+      },
+      {
+        "symbol": "WPK.TO",
+        "name": "Winpak (Canada)",
+        "group": "Packaging & film"
+      },
+      {
+        "symbol": "NDSN",
+        "name": "Nordson (extrusion dies, melt pumps)",
+        "group": "Machinery & extrusion"
+      },
+      {
+        "symbol": "5631.T",
+        "name": "Japan Steel Works (film lines)",
+        "group": "Machinery & extrusion"
+      },
+      {
+        "symbol": "6104.T",
+        "name": "Shibaura Machine (extrusion)",
+        "group": "Machinery & extrusion"
+      },
+      {
+        "symbol": "4731.KL",
+        "name": "Scientex (Malaysia)",
+        "group": "Asia film & resin"
+      },
+      {
+        "symbol": "7034.KL",
+        "name": "Thong Guan (Malaysia)",
+        "group": "Asia film & resin"
+      },
+      {
+        "symbol": "5100.KL",
+        "name": "BP Plastics (Malaysia)",
+        "group": "Asia film & resin"
+      },
+      {
+        "symbol": "5183.KL",
+        "name": "Petronas Chemicals",
+        "group": "Asia film & resin"
+      },
+      {
+        "symbol": "5284.KL",
+        "name": "Lotte Chemical Titan",
+        "group": "Asia film & resin"
+      },
+      {
+        "symbol": "0386.HK",
+        "name": "Sinopec",
+        "group": "Asia film & resin"
+      },
+      {
+        "symbol": "0857.HK",
+        "name": "PetroChina",
+        "group": "Asia film & resin"
+      },
+      {
+        "symbol": "RELIANCE.NS",
+        "name": "Reliance Industries (India)",
+        "group": "Asia film & resin"
+      },
+      {
+        "symbol": "PTTGC.BK",
+        "name": "PTT Global Chemical (Thailand)",
+        "group": "Asia film & resin"
+      },
+      {
+        "symbol": "051910.KS",
+        "name": "LG Chem (Korea)",
+        "group": "Asia film & resin"
+      },
+      {
+        "symbol": "JINDALPOLY.NS",
+        "name": "Jindal Poly Films (India)",
+        "group": "Asia film & resin"
+      },
+      {
+        "symbol": "COSMOFIRST.NS",
+        "name": "Cosmo First (India)",
+        "group": "Asia film & resin"
+      },
+      {
+        "symbol": "UFLEX.NS",
+        "name": "UFlex (India)",
+        "group": "Asia film & resin"
+      },
+      {
+        "symbol": "POLYPLEX.NS",
+        "name": "Polyplex (India)",
+        "group": "Asia film & resin"
+      },
+      {
+        "symbol": "3402.T",
+        "name": "Toray (Japan)",
+        "group": "Asia film & resin"
+      },
+      {
+        "symbol": "PETKM.IS",
+        "name": "Petkim (Turkey)",
+        "group": "Middle East & Turkey"
+      },
+      {
+        "symbol": "2222.SR",
+        "name": "Saudi Aramco",
+        "group": "Middle East & Turkey"
+      },
+      {
+        "symbol": "2310.SR",
+        "name": "Sipchem (Saudi)",
+        "group": "Middle East & Turkey"
+      },
+      {
+        "symbol": "PBR",
+        "name": "Petrobras (Brazil)",
+        "group": "Americas"
+      },
+      {
+        "symbol": "MAERSK-B.CO",
+        "name": "Maersk",
+        "group": "Shipping & pallets"
+      },
+      {
+        "symbol": "HLAG.DE",
+        "name": "Hapag-Lloyd",
+        "group": "Shipping & pallets"
+      },
+      {
+        "symbol": "DHL.DE",
+        "name": "DHL Group",
+        "group": "Shipping & pallets"
+      },
+      {
+        "symbol": "BXB.AX",
+        "name": "Brambles (CHEP)",
+        "group": "Shipping & pallets"
+      },
+      {
+        "symbol": "1919.HK",
+        "name": "COSCO Shipping",
+        "group": "Shipping & pallets"
+      },
+      {
+        "symbol": "2603.TW",
+        "name": "Evergreen Marine",
+        "group": "Shipping & pallets"
+      },
+      {
+        "symbol": "2609.TW",
+        "name": "Yang Ming",
+        "group": "Shipping & pallets"
+      },
+      {
+        "symbol": "011200.KS",
+        "name": "HMM (Korea)",
+        "group": "Shipping & pallets"
+      },
+      {
+        "symbol": "9101.T",
+        "name": "NYK Line (part-owns ONE)",
+        "group": "Shipping & pallets"
+      },
+      {
+        "symbol": "ZIM",
+        "name": "ZIM",
+        "group": "Shipping & pallets"
+      },
+      {
+        "symbol": "MATX",
+        "name": "Matson",
+        "group": "Shipping & pallets"
+      },
+      {
+        "symbol": "DSV.CO",
+        "name": "DSV (incl. DB Schenker)",
+        "group": "Freight & logistics"
+      },
+      {
+        "symbol": "KNIN.SW",
+        "name": "Kuehne+Nagel",
+        "group": "Freight & logistics"
+      },
+      {
+        "symbol": "EXPD",
+        "name": "Expeditors",
+        "group": "Freight & logistics"
+      },
+      {
+        "symbol": "CHRW",
+        "name": "C.H. Robinson",
+        "group": "Freight & logistics"
+      },
+      {
+        "symbol": "GXO",
+        "name": "GXO (incl. Wincanton)",
+        "group": "Freight & logistics"
+      },
+      {
+        "symbol": "JBHT",
+        "name": "J.B. Hunt",
+        "group": "Freight & logistics"
+      },
+      {
+        "symbol": "ODFL",
+        "name": "Old Dominion (US part loads)",
+        "group": "Freight & logistics"
+      },
+      {
+        "symbol": "UPS",
+        "name": "UPS",
+        "group": "Freight & logistics"
+      },
+      {
+        "symbol": "BDRY",
+        "name": "Dry bulk freight rates (Breakwave fund)",
+        "group": "Freight costs"
+      },
+      {
+        "symbol": "HO=F",
+        "name": "Diesel (heating oil futures)",
+        "group": "Freight costs"
+      },
+      {
+        "symbol": "PEP",
+        "name": "PepsiCo",
+        "group": "Customers"
+      },
+      {
+        "symbol": "ULVR.L",
+        "name": "Unilever",
+        "group": "Customers"
+      },
+      {
+        "symbol": "NESN.SW",
+        "name": "Nestlé",
+        "group": "Customers"
+      },
+      {
+        "symbol": "PG",
+        "name": "Procter & Gamble",
+        "group": "Customers"
+      },
+      {
+        "symbol": "^FTSE",
+        "name": "FTSE 100",
+        "group": "Markets & currencies"
+      },
+      {
+        "symbol": "GBPUSD=X",
+        "name": "£ / $",
+        "group": "Markets & currencies"
+      },
+      {
+        "symbol": "EURGBP=X",
+        "name": "€ / £",
+        "group": "Markets & currencies"
+      },
+      {
+        "symbol": "EURUSD=X",
+        "name": "€ / $",
+        "group": "Markets & currencies"
+      },
+      {
+        "symbol": "GBPEUR=X",
+        "name": "£ / euro",
+        "group": "Supplier currencies"
+      },
+      {
+        "symbol": "GBPMYR=X",
+        "name": "£ / Malaysian ringgit",
+        "group": "Supplier currencies"
+      },
+      {
+        "symbol": "GBPCNY=X",
+        "name": "£ / Chinese yuan",
+        "group": "Supplier currencies"
+      },
+      {
+        "symbol": "GBPTRY=X",
+        "name": "£ / Turkish lira",
+        "group": "Supplier currencies"
+      },
+      {
+        "symbol": "GBPINR=X",
+        "name": "£ / Indian rupee",
+        "group": "Supplier currencies"
+      },
+      {
+        "symbol": "GBPBRL=X",
+        "name": "£ / Brazilian real",
+        "group": "Supplier currencies"
+      }
+    ]
+  }
 }

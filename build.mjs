@@ -293,6 +293,53 @@ function talkedAbout() {
 
 // ---------- Page ----------
 
+const CSS = `:root{--bg:#f6f1e7;--ink:#1d1b17;--muted:#6d665a;--rule:#d9d0bf;--card:#fffdf8;--accent:#d98e2b;--green:#00c446}
+@media (prefers-color-scheme:dark){:root{--bg:#16140f;--ink:#ece6da;--muted:#a39a8a;--rule:#38332a;--card:#1f1c16}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 60px}
+header{text-align:center;padding:28px 0 14px;border-bottom:3px double var(--rule)}
+header .mast{font:italic 700 clamp(38px,9vw,64px)/1 "Playfair Display",Georgia,"Times New Roman",serif;letter-spacing:-.5px;margin:0}
+header .mast b{color:var(--green)}
+header .mono{display:block;margin:0 auto 10px;height:52px;width:auto}
+header .sub{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);margin-top:12px;text-transform:uppercase;letter-spacing:.08em;flex-wrap:wrap}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 13px;font:600 14px/1 inherit;cursor:pointer}
+.chip span{color:var(--muted);font-weight:500}.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}.chip.on span{color:#fff}
+input[type=search]{width:100%;margin-top:10px;padding:9px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-family:inherit;font-size:16px}
+.grid{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1fr) 300px}aside{position:sticky;top:120px;align-self:start}}
+h2{font-family:inherit;font-size:12px;line-height:1.2;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:26px 0 6px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+section:first-child h2{margin-top:6px}
+.story{padding:14px 0;border-bottom:1px solid var(--rule)}
+.story a{color:inherit;text-decoration:none}.story a:hover h3{text-decoration:underline;text-decoration-color:var(--accent)}
+.story h3{font:600 20px/1.25 Georgia,"Times New Roman",serif;margin:0 0 6px}
+.story.lead h3{font-size:clamp(24px,5vw,32px);font-weight:700}
+.story p{margin:0 0 6px;color:var(--muted);font-size:15px}
+.meta{font-size:13px;color:var(--muted);font-weight:600}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:4px 16px 14px;margin-bottom:16px}
+.box h2{margin-top:12px}
+.topics,.cal,.past{list-style:none;margin:0;padding:0}
+.topics li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.topics li:last-child{border:0}.topics b{color:var(--accent)}
+.cal li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule)}.cal li:last-child{border:0}
+.cal .date{flex:none;width:48px;text-align:center;border-radius:9px;background:var(--bg);padding:4px 0;line-height:1.1}
+.cal .date b{display:block;font-size:11px;text-transform:uppercase;color:var(--accent)}.cal .date span{display:block;font-size:19px;font-weight:700}.cal .date i{font-size:10px;color:var(--muted);font-style:normal}
+.cal strong{font-size:14px}.cal p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.past li{padding:5px 0;font-size:15px}.past a{color:var(--ink)}.past span{color:var(--muted);font-size:13px}
+.note{font-size:12px;color:var(--muted);margin:8px 0 0}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+footer{margin-top:36px;font-size:12px;color:var(--muted);text-align:center;line-height:1.6}
+.hide{display:none!important}
+.back{display:inline-block;margin-top:14px;color:var(--accent);font-weight:600;text-decoration:none}
+.tabs{display:flex;justify-content:center;gap:6px;margin-top:14px}
+.tabs a{padding:7px 18px;border-radius:999px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;border:1px solid var(--rule);background:var(--card)}
+.tabs a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+`;
+const tabs = (prefix, on) => `<nav class="tabs"><a href="${prefix}index.html"${on === "news" ? ' class="on"' : ""}>News</a><a href="${prefix}markets.html"${on === "markets" ? ' class="on"' : ""}>Markets</a></nav>`;
+
+
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const longDate = (id) => new Date(id + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 const shortDate = (id) => new Date(id + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
@@ -343,47 +390,7 @@ function page(ed, { isLatest, prefix }) {
 <link rel="icon" href="${prefix}icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${prefix}icon.png">
 <style>
-:root{--bg:#f6f1e7;--ink:#1d1b17;--muted:#6d665a;--rule:#d9d0bf;--card:#fffdf8;--accent:#d98e2b;--green:#00c446}
-@media (prefers-color-scheme:dark){:root{--bg:#16140f;--ink:#ece6da;--muted:#a39a8a;--rule:#38332a;--card:#1f1c16}}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
-.wrap{max-width:1080px;margin:0 auto;padding:0 18px 60px}
-header{text-align:center;padding:28px 0 14px;border-bottom:3px double var(--rule)}
-header .mast{font:italic 700 clamp(38px,9vw,64px)/1 "Playfair Display",Georgia,"Times New Roman",serif;letter-spacing:-.5px;margin:0}
-header .mast b{color:var(--green)}
-header .mono{display:block;margin:0 auto 10px;height:52px;width:auto}
-header .sub{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);margin-top:12px;text-transform:uppercase;letter-spacing:.08em;flex-wrap:wrap}
-.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule)}
-.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.chips::-webkit-scrollbar{display:none}
-.chip{flex:none;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 13px;font:600 14px/1 inherit;cursor:pointer}
-.chip span{color:var(--muted);font-weight:500}.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}.chip.on span{color:#fff}
-input[type=search]{width:100%;margin-top:10px;padding:9px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-family:inherit;font-size:16px}
-.grid{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
-@media(min-width:900px){.grid{grid-template-columns:minmax(0,1fr) 300px}aside{position:sticky;top:120px;align-self:start}}
-h2{font-family:inherit;font-size:12px;line-height:1.2;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:26px 0 6px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
-section:first-child h2{margin-top:6px}
-.story{padding:14px 0;border-bottom:1px solid var(--rule)}
-.story a{color:inherit;text-decoration:none}.story a:hover h3{text-decoration:underline;text-decoration-color:var(--accent)}
-.story h3{font:600 20px/1.25 Georgia,"Times New Roman",serif;margin:0 0 6px}
-.story.lead h3{font-size:clamp(24px,5vw,32px);font-weight:700}
-.story p{margin:0 0 6px;color:var(--muted);font-size:15px}
-.meta{font-size:13px;color:var(--muted);font-weight:600}
-.box{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:4px 16px 14px;margin-bottom:16px}
-.box h2{margin-top:12px}
-.topics,.cal,.past{list-style:none;margin:0;padding:0}
-.topics li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--rule);font-size:15px}
-.topics li:last-child{border:0}.topics b{color:var(--accent)}
-.cal li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule)}.cal li:last-child{border:0}
-.cal .date{flex:none;width:48px;text-align:center;border-radius:9px;background:var(--bg);padding:4px 0;line-height:1.1}
-.cal .date b{display:block;font-size:11px;text-transform:uppercase;color:var(--accent)}.cal .date span{display:block;font-size:19px;font-weight:700}.cal .date i{font-size:10px;color:var(--muted);font-style:normal}
-.cal strong{font-size:14px}.cal p{margin:2px 0 0;font-size:13px;color:var(--muted)}
-.past li{padding:5px 0;font-size:15px}.past a{color:var(--ink)}.past span{color:var(--muted);font-size:13px}
-.note{font-size:12px;color:var(--muted);margin:8px 0 0}
-.empty{color:var(--muted);padding:30px 0;text-align:center}
-footer{margin-top:36px;font-size:12px;color:var(--muted);text-align:center;line-height:1.6}
-.hide{display:none!important}
-.back{display:inline-block;margin-top:14px;color:var(--accent);font-weight:600;text-decoration:none}
-</style>
+${CSS}</style>
 </head>
 <body>
 <div class="wrap">
@@ -391,7 +398,7 @@ footer{margin-top:36px;font-size:12px;color:var(--muted);text-align:center;line-
     <img class="mono" src="${prefix}icon.svg" alt="" width="120" height="62">
     <p class="mast">Daily <b>Wrap</b></p>
     <div class="sub"><span>${longDate(ed.id)}</span><span>${ed.stories.length} stories</span><span>${esc(config.tagline)}</span></div>
-    ${isLatest ? "" : `<a class="back" href="${prefix}index.html">← Today's edition</a>`}
+    ${isLatest ? tabs(prefix, "news") : `<a class="back" href="${prefix}index.html">← Today's edition</a>`}
   </header>
   <div class="bar">
     <div class="chips">${chips}</div>
@@ -420,6 +427,236 @@ footer{margin-top:36px;font-size:12px;color:var(--muted);text-align:center;line-
 </html>
 `;
 }
+
+// ---------- Markets (free prices from Yahoo Finance, about 15 minutes delayed) ----------
+
+const M = config.markets;
+const quotesPath = join(dataDir, "quotes.json");
+const savedQuotes = readJSON(quotesPath, {});
+
+async function fetchQuote(symbol) {
+  let lastErr;
+  for (const host of ["query1", "query2"]) {
+    try {
+      const url = `https://${host}.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=1mo&interval=1d`;
+      const res = await fetch(url, { headers: { "User-Agent": UA, "Accept": "application/json" }, signal: AbortSignal.timeout(15000) });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const r = (await res.json())?.chart?.result?.[0];
+      const meta = r?.meta;
+      if (!meta) throw new Error("no data");
+      const stamps = r.timestamp || [];
+      const raw = r.indicators?.quote?.[0]?.close || [];
+      const closes = [];
+      raw.forEach((v, i) => { if (typeof v === "number" && i < stamps.length) closes.push(v); });
+      const price = meta.regularMarketPrice ?? closes.at(-1);
+      if (!price) throw new Error("no price");
+      let previous = meta.previousClose ?? meta.chartPreviousClose;
+      if (closes.length >= 2) {
+        const lastDay = new Date(stamps[stamps.length - 1] * 1000).toISOString().slice(0, 10);
+        const marketDay = new Date((meta.regularMarketTime || 0) * 1000).toISOString().slice(0, 10);
+        previous = lastDay === marketDay ? closes.at(-2) : closes.at(-1);
+      }
+      return { price, previous: previous ?? null, closes, currency: meta.currency || "", fetchedAt: now.toISOString() };
+    } catch (e) { lastErr = e; }
+  }
+  throw lastErr;
+}
+
+async function fetchMarkets() {
+  if (fixtures) return savedQuotes;
+  const quotes = { ...savedQuotes };
+  const list = M.watchlist;
+  let failed = 0;
+  for (let i = 0; i < list.length; i += 6) {
+    await Promise.all(list.slice(i, i + 6).map(async (w) => {
+      try { quotes[w.symbol] = await fetchQuote(w.symbol); }
+      catch { failed++; }   // keep yesterday's price if today's fetch fails
+    }));
+  }
+  console.log(`Markets: ${list.length - failed} of ${list.length} prices updated.`);
+  return quotes;
+}
+
+const quotes = await fetchMarkets();
+writeFileSync(quotesPath, JSON.stringify(quotes));
+
+const dayPct = (q) => q?.previous ? (q.price - q.previous) / q.previous * 100 : null;
+const monthPct = (q) => q?.closes?.length ? (q.price - q.closes[0]) / q.closes[0] * 100 : null;
+function money(v, cur) {
+  const d = v >= 1000 ? 0 : v >= 10 ? 2 : 4;
+  const n = v.toLocaleString("en-GB", { minimumFractionDigits: d, maximumFractionDigits: d });
+  return { USD: "$" + n, EUR: "€" + n, GBP: "£" + n, GBp: n + "p", GBX: n + "p", "": n }[cur] ?? `${n} ${cur}`;
+}
+const pctText = (p) => p == null ? "–" : Math.abs(p) < 0.05 ? "0.0%" : (p > 0 ? "+" : "") + p.toFixed(1) + "%";
+const pctClass = (p) => p == null ? "flat" : p > 0.05 ? "up" : p < -0.05 ? "down" : "flat";
+
+function spark(closes, w = 90, h = 28) {
+  if (!closes || closes.length < 2) return "";
+  const min = Math.min(...closes), max = Math.max(...closes), span = max - min || 1;
+  const pts = closes.map((v, i) => `${(i / (closes.length - 1) * w).toFixed(1)},${(h - 2 - (v - min) / span * (h - 4)).toFixed(1)}`).join(" ");
+  const up = closes.at(-1) >= closes[0];
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="${up ? "var(--up)" : "var(--down)"}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+}
+
+// Film cost gauge: which way costs are being pushed over the last month (no news price reports here).
+function costGauge() {
+  const f = [];
+  const add = (sym, name, scale, weight, invert = false) => {
+    const p = monthPct(quotes[sym]);
+    if (p == null) return;
+    const s = Math.max(-1, Math.min(1, (invert ? -p : p) / scale));
+    f.push({ name, detail: pctText(p) + " in a month", score: s, weight });
+  };
+  add("BZ=F", "Brent crude", 10, 0.25);
+  add("TTF=F", "European gas", 20, 0.2);
+  add("HO=F", "Diesel", 10, 0.15);
+  const lines = ["MAERSK-B.CO", "HLAG.DE", "1919.HK", "ZIM"].map((s) => monthPct(quotes[s])).filter((p) => p != null);
+  if (lines.length) {
+    const avg = lines.reduce((a, b) => a + b, 0) / lines.length;
+    f.push({ name: "Container lines (rough freight signal)", detail: pctText(avg) + " in a month", score: Math.max(-1, Math.min(1, avg / 15)), weight: 0.15 });
+  }
+  add("GBPEUR=X", "Pound vs euro", 4, 0.125, true);
+  add("GBPMYR=X", "Pound vs ringgit", 4, 0.125, true);
+  const tw = f.reduce((a, x) => a + x.weight, 0);
+  const score = tw ? f.reduce((a, x) => a + x.score * x.weight, 0) / tw : 0;
+  const label = score < -0.45 ? "Easing" : score < -0.15 ? "Easing slightly" : score < 0.15 ? "Steady" : score < 0.45 ? "Rising slightly" : "Rising pressure";
+  const colour = score < -0.15 ? "#2f9e44" : score < 0.15 ? "#d4a017" : score < 0.45 ? "#e8590c" : "#e03131";
+  return { f, score, label, colour };
+}
+
+function marketsPage() {
+  const byGroup = M.groups.map((g) => [g, M.watchlist.filter((w) => w.group === g)]).filter(([, l]) => l.length);
+  const priced = M.watchlist.filter((w) => quotes[w.symbol]);
+  const row = (w) => {
+    const q = quotes[w.symbol];
+    if (!q) return `<div class="qrow"><div class="qn"><b>${esc(w.name)}</b><small>${esc(w.symbol)}</small></div><div class="qp muted">No price</div></div>`;
+    const d = dayPct(q), m = monthPct(q);
+    return `<div class="qrow"><div class="qn"><b>${esc(w.name)}</b><small>${esc(w.symbol)}</small></div>${spark(q.closes)}<div class="qp"><span>${money(q.price, q.currency)}</span><em class="chg ${pctClass(d)}" data-d="${pctText(d)}" data-m="${pctText(m)}" data-dc="${pctClass(d)}" data-mc="${pctClass(m)}">${pctText(d)}</em></div></div>`;
+  };
+  const tiles = M.pinned.map((s) => M.watchlist.find((w) => w.symbol === s)).filter(Boolean).map((w) => {
+    const q = quotes[w.symbol];
+    if (!q) return "";
+    const d = dayPct(q), m = monthPct(q);
+    return `<div class="tile"><small>${esc(w.name)}</small><b>${money(q.price, q.currency)}</b><em class="chg ${pctClass(d)}" data-d="${pctText(d)}" data-m="${pctText(m)}" data-dc="${pctClass(d)}" data-mc="${pctClass(m)}">${pctText(d)}</em>${spark(q.closes, 110, 30)}</div>`;
+  }).join("");
+  const movers = (fn) => {
+    const r = priced.map((w) => ({ w, p: fn(quotes[w.symbol]) })).filter((x) => x.p != null);
+    const up = r.filter((x) => x.p > 0).sort((a, b) => b.p - a.p).slice(0, 4);
+    const down = r.filter((x) => x.p < 0).sort((a, b) => a.p - b.p).slice(0, 4);
+    return [...up, ...down].map((x) => `<li><span>${esc(x.w.name)}</span><em class="chg ${pctClass(x.p)}">${pctText(x.p)}</em></li>`).join("");
+  };
+  const g = costGauge();
+  const gaugeHTML = g.f.length >= 3 ? `
+    <details class="box gauge">
+      <summary><h2>Film cost gauge</h2><div class="glabel" style="color:${g.colour}">${g.label}<small>last month</small></div>
+        <div class="gbar"><i style="left:calc(${((g.score + 1) / 2 * 100).toFixed(1)}% - 9px)"></i></div>
+        <div class="gends"><span>Easing</span><span>Steady</span><span>Rising</span></div></summary>
+      <ul class="factors">${g.f.map((x) => `<li><span class="${x.score > 0.1 ? "down" : x.score < -0.1 ? "up" : "flat"}">${x.score > 0.1 ? "▲" : x.score < -0.1 ? "▼" : "▶"}</span><div><b>${esc(x.name)}</b><small>${esc(x.detail)}</small></div><em>${x.score > 0.1 ? "adds cost" : x.score < -0.1 ? "eases cost" : "neutral"}</em></li>`).join("")}</ul>
+      <p class="note">A rough guide to which way the cost of making and moving film is being pushed, from oil, gas, diesel, freight and the pound. Not a price forecast.</p>
+    </details>` : "";
+  const groups = byGroup.map(([name, list]) => {
+    const ps = list.map((w) => dayPct(quotes[w.symbol])).filter((p) => p != null);
+    const pm = list.map((w) => monthPct(quotes[w.symbol])).filter((p) => p != null);
+    const avg = (a) => a.length ? a.reduce((x, y) => x + y, 0) / a.length : null;
+    const ad = avg(ps), am = avg(pm);
+    return `<details class="grp"><summary><span>${esc(name)} <small>${list.length}</small></span><em class="chg ${pctClass(ad)}" data-d="${pctText(ad)}" data-m="${pctText(am)}" data-dc="${pctClass(ad)}" data-mc="${pctClass(am)}">${pctText(ad)}</em></summary>${list.map(row).join("")}</details>`;
+  }).join("");
+  const latest = Object.values(quotes).map((q) => q.fetchedAt).sort().at(-1);
+
+  return `<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140f" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Daily Wrap">
+<title>Daily Wrap · Markets</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+${CSS}
+:root{--up:#2f9e44;--down:#e03131}
+.mwrap{max-width:760px;margin:0 auto}
+.period{display:flex;margin:16px 0 4px;background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:3px}
+.period button{flex:1;border:0;background:none;color:var(--ink);font-family:inherit;font-size:14px;font-weight:600;padding:7px;border-radius:8px;cursor:pointer}
+.period button.on{background:var(--ink);color:var(--bg)}
+.chg{font-style:normal;font-weight:700;font-size:13px;padding:2px 7px;border-radius:6px;white-space:nowrap}
+.chg.up{color:var(--up);background:color-mix(in srgb,var(--up) 14%,transparent)}
+.chg.down{color:var(--down);background:color-mix(in srgb,var(--down) 14%,transparent)}
+.chg.flat{color:var(--muted)}
+.tiles{display:flex;gap:10px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:none}.tiles::-webkit-scrollbar{display:none}
+.tile{flex:none;width:140px;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:3px}
+.tile small{color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tile b{font-size:17px}.tile .chg{align-self:flex-start}
+.movers{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.movers li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.movers li span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:520px){.movers{grid-template-columns:1fr}}
+.grp{border-bottom:1px solid var(--rule)}
+.grp summary{display:flex;justify-content:space-between;align-items:center;padding:13px 2px;cursor:pointer;list-style:none;font-weight:700}
+.grp summary::-webkit-details-marker{display:none}
+.grp summary span::before{content:"▸ ";color:var(--accent)}.grp[open] summary span::before{content:"▾ "}
+.grp summary small{color:var(--muted);font-weight:500}
+.qrow{display:flex;align-items:center;gap:10px;padding:9px 2px 9px 16px;border-top:1px solid var(--rule)}
+.qn{flex:1;min-width:0}.qn b{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.qn small{color:var(--muted);font-size:11px}
+.qp{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:2px;font-size:14px;font-weight:600;min-width:86px}
+.muted{color:var(--muted)}
+.spark{flex:none}
+.gauge summary{list-style:none;cursor:pointer}.gauge summary::-webkit-details-marker{display:none}
+.glabel{display:flex;justify-content:space-between;align-items:baseline;font-size:24px;font-weight:800;margin:4px 0 10px}.glabel small{font-size:12px;color:var(--muted);font-weight:500}
+.gbar{position:relative;height:8px;border-radius:99px;background:linear-gradient(90deg,#2f9e44,#d4a017,#e8590c,#e03131);margin:6px 0}
+.gbar i{position:absolute;top:-5px;width:18px;height:18px;border-radius:50%;background:var(--card);border:2.5px solid var(--ink)}
+.gends{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}
+.factors{list-style:none;margin:12px 0 0;padding:0}
+.factors li{display:flex;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--rule);font-size:14px}
+.factors li div{flex:1}.factors small{display:block;color:var(--muted);font-size:12px}.factors em{font-style:normal;font-size:12px;color:var(--muted)}
+.factors .up{color:var(--up)}.factors .down{color:var(--down)}.factors .flat{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="mono" src="icon.svg" alt="" width="120" height="62">
+    <p class="mast">Daily <b>Wrap</b></p>
+    <div class="sub"><span>Markets</span><span>Prices as of ${latest ? new Date(latest).toLocaleString("en-GB", { timeZone: "Europe/London", dateStyle: "medium", timeStyle: "short" }) : "–"}</span></div>
+    ${tabs("", "markets")}
+  </header>
+  <div class="mwrap">
+    <div class="period"><button class="on" data-p="d">Today</button><button data-p="m">1 month</button></div>
+    ${gaugeHTML}
+    <h2>Key indicators</h2>
+    <div class="tiles">${tiles}</div>
+    <h2>Biggest movers</h2>
+    <ul class="movers" id="mv-d">${movers(dayPct)}</ul>
+    <ul class="movers hide" id="mv-m">${movers(monthPct)}</ul>
+    <h2>Everything</h2>
+    ${groups}
+  </div>
+  <footer>Prices from Yahoo Finance, about 15 minutes delayed when the page was built. Updated each morning. For a quick read of the market, not for trading.</footer>
+</div>
+<script>
+(() => {
+  const btns = [...document.querySelectorAll(".period button")];
+  btns.forEach(b => b.onclick = () => {
+    const p = b.dataset.p;
+    btns.forEach(x => x.classList.toggle("on", x === b));
+    document.querySelectorAll(".chg[data-d]").forEach(e => {
+      e.textContent = e.dataset[p];
+      e.className = "chg " + e.dataset[p + "c"];
+    });
+    document.getElementById("mv-d").classList.toggle("hide", p !== "d");
+    document.getElementById("mv-m").classList.toggle("hide", p !== "m");
+  });
+})();
+</script>
+</body>
+</html>
+`;
+}
+
+writeFileSync(join(out, "markets.html"), marketsPage());
 
 writeFileSync(join(out, "index.html"), page(edition, { isLatest: true, prefix: "" }));
 for (const e of kept.slice(1)) {
