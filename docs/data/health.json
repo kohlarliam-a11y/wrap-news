@@ -1,12 +1,12 @@
 {
- "builtAt": "2026-12-14T16:20:49.005Z",
+ "builtAt": "2026-12-14T16:31:54.397Z",
  "health": [
   [
-   "Packaging Gateway",
+   "Packaging Dive",
    "10 items"
   ],
   [
-   "Packaging Dive",
+   "Packaging Gateway",
    "10 items"
   ],
   [
@@ -15,19 +15,19 @@
   ],
   [
    "Packaging News",
-   "failed: HTTP 403"
-  ],
-  [
-   "Packaging Europe",
-   "failed: HTTP 404"
+   "10 items"
   ],
   [
    "Plastics Today",
    "50 items"
   ],
   [
-   "\"stretch film\"",
-   "10 items"
+   "Packaging Europe",
+   "failed: HTTP 404"
+  ],
+  [
+   "Splash247",
+   "failed: HTTP 415"
   ],
   [
    "\"load containment\" OR \"load securing\" OR \"pallet stability\"",
@@ -38,7 +38,7 @@
    "2 items"
   ],
   [
-   "The Loadstar",
+   "\"stretch film\"",
    "10 items"
   ],
   [
@@ -46,16 +46,8 @@
    "1 items"
   ],
   [
-   "Splash247",
+   "The Loadstar",
    "10 items"
-  ],
-  [
-   "polyethylene prices Europe",
-   "6 items"
-  ],
-  [
-   "Trioplast OR \"Manuli Stretch\" OR \"Sigma Stretch\" OR Inteplast OR \"Paragon Films\"",
-   "1 items"
   ],
   [
    "Amcor Berry film",
@@ -66,36 +58,44 @@
    "0 items"
   ],
   [
+   "Trioplast OR \"Manuli Stretch\" OR \"Sigma Stretch\" OR Inteplast OR \"Paragon Films\"",
+   "1 items"
+  ],
+  [
    "metallocene OR mLLDPE OR LLDPE film",
    "1 items"
   ],
   [
    "Dow OR ExxonMobil OR Borealis OR SABIC OR LyondellBasell polyethylene",
-   "5 items"
+   "6 items"
+  ],
+  [
+   "polyethylene prices Europe",
+   "8 items (Bing backup)"
   ],
   [
    "\"film recycling\" OR \"PE film\" recycled",
    "0 items"
   ],
   [
-   "\"plastic packaging tax\"",
-   "9 items"
+   "Reifenhäuser OR \"Windmöller\" OR Colines OR \"cast film line\"",
+   "0 items"
   ],
   [
    "Lantech OR Robopac OR \"stretch wrapper\" OR \"pallet wrapper\"",
    "1 items"
   ],
   [
-   "Reifenhäuser OR \"Windmöller\" OR Colines OR \"cast film line\"",
-   "0 items"
+   "PPWR packaging recycled content",
+   "9 items"
+  ],
+  [
+   "\"plastic packaging tax\"",
+   "9 items"
   ],
   [
    "\"load security\" OR \"load securing\" OR \"unsecured load\"",
-   "1 items"
-  ],
-  [
-   "PPWR packaging recycled content",
-   "9 items"
+   "0 items (Bing backup)"
   ],
   [
    "\"cargo damage\" OR \"container collapse\" OR \"load shift\"",
@@ -111,7 +111,7 @@
   ],
   [
    "\"container shipping\" rates OR TEU",
-   "10 items"
+   "11 items"
   ],
   [
    "tariffs plastics OR packaging OR polyethylene",
@@ -119,7 +119,7 @@
   ],
   [
    "\"trade deal\" OR \"trade agreement\" UK OR EU",
-   "71 items"
+   "69 items"
   ],
   [
    "Scientex OR \"Thong Guan\" OR \"BP Plastics\"",
@@ -143,15 +143,15 @@
   ],
   [
    "\"oil prices\" war OR OPEC",
-   "100 items"
-  ],
-  [
-   "Braskem OR Petrobras polyethylene",
-   "0 items"
+   "0 items (Bing backup)"
   ],
   [
    "Petkim OR Sinopec OR \"Petronas Chemicals\" OR Borouge OR Sipchem",
    "34 items"
+  ],
+  [
+   "Braskem OR Petrobras polyethylene",
+   "0 items (Bing backup)"
   ]
  ]
 }
