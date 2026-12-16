@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140f" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Daily Wrap">
+<title>Daily Wrap · Tue 15 Dec</title>
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon.png">
+<style>
+:root{--bg:#f6f1e7;--ink:#1d1b17;--muted:#6d665a;--rule:#d9d0bf;--card:#fffdf8;--accent:#d98e2b;--green:#00c446}
+@media (prefers-color-scheme:dark){:root{--bg:#16140f;--ink:#ece6da;--muted:#a39a8a;--rule:#38332a;--card:#1f1c16}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 60px}
+header{text-align:center;padding:28px 0 14px;border-bottom:3px double var(--rule)}
+header .mast{font:italic 700 clamp(38px,9vw,64px)/1 "Playfair Display",Georgia,"Times New Roman",serif;letter-spacing:-.5px;margin:0}
+header .mast b{color:var(--green)}
+header .mono{display:block;margin:0 auto 10px;height:52px;width:auto}
+header .sub{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);margin-top:12px;text-transform:uppercase;letter-spacing:.08em;flex-wrap:wrap}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 13px;font:600 14px/1 inherit;cursor:pointer}
+.chip span{color:var(--muted);font-weight:500}.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}.chip.on span{color:#fff}
+input[type=search]{width:100%;margin-top:10px;padding:9px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-family:inherit;font-size:16px}
+.grid{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1fr) 300px}aside{position:sticky;top:120px;align-self:start}}
+h2{font-family:inherit;font-size:12px;line-height:1.2;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:26px 0 6px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+section:first-child h2{margin-top:6px}
+.story{padding:14px 0;border-bottom:1px solid var(--rule)}
+.story a{color:inherit;text-decoration:none}.story a:hover h3{text-decoration:underline;text-decoration-color:var(--accent)}
+.story h3{font:600 20px/1.25 Georgia,"Times New Roman",serif;margin:0 0 6px}
+.story.lead h3{font-size:clamp(24px,5vw,32px);font-weight:700}
+.story p{margin:0 0 6px;color:var(--muted);font-size:15px}
+.meta{font-size:13px;color:var(--muted);font-weight:600}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:4px 16px 14px;margin-bottom:16px}
+.box h2{margin-top:12px}
+.topics,.cal,.past{list-style:none;margin:0;padding:0}
+.topics li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.topics li:last-child{border:0}.topics b{color:var(--accent)}
+.cal li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule)}.cal li:last-child{border:0}
+.cal .date{flex:none;width:48px;text-align:center;border-radius:9px;background:var(--bg);padding:4px 0;line-height:1.1}
+.cal .date b{display:block;font-size:11px;text-transform:uppercase;color:var(--accent)}.cal .date span{display:block;font-size:19px;font-weight:700}.cal .date i{font-size:10px;color:var(--muted);font-style:normal}
+.cal strong{font-size:14px}.cal p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.past li{padding:5px 0;font-size:15px}.past a{color:var(--ink)}.past span{color:var(--muted);font-size:13px}
+.note{font-size:12px;color:var(--muted);margin:8px 0 0}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+footer{margin-top:36px;font-size:12px;color:var(--muted);text-align:center;line-height:1.6}
+.hide{display:none!important}
+.back{display:inline-block;margin-top:14px;color:var(--accent);font-weight:600;text-decoration:none}
+.tabs{display:flex;justify-content:center;gap:6px;margin-top:14px}
+.tabs a{padding:7px 18px;border-radius:999px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;border:1px solid var(--rule);background:var(--card)}
+.tabs a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="mono" src="../icon.svg" alt="" width="120" height="62">
+    <p class="mast">Daily <b>Wrap</b></p>
+    <div class="sub"><span>Tuesday, 15 December 2026</span><span>20 stories</span><span>Stretch film and the world around it</span></div>
+    <a class="back" href="../index.html">← Today's edition</a>
+  </header>
+  <div class="bar">
+    <div class="chips"><button class="chip on" data-f="all">All</button><button class="chip" data-f="world">World <span>10</span></button><button class="chip" data-f="resin">Resin <span>9</span></button><button class="chip" data-f="supplyChain">Logistics <span>1</span></button></div>
+    <input type="search" placeholder="Search this edition" aria-label="Search this edition">
+  </div>
+  <div class="grid">
+    <main>
+    <section data-s="world">
+      <h2>World &amp; Trade</h2>
+      <article class="story lead" data-s="world" data-t="india-us trade deal: 17% tariff, 1,850 product categories exempted; how india benefits dainik jagran mp cg ">
+        <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxPTk5feE1fQnA0Z0FBTmw5bm12dTdmWklpampsNlIxNmJMVXgxYWpXY3k1VlRmeHN5TE5US3VQY2pqR2pyMzB2OThOWHZvT01zMVFDV2RsR2YxX2d0T0cxdjFPalVjRFE0RGh1ZkI1N2gzSXlrWjhvdElLeUpGSGg2b2ZjUllaWUZVekVvWExyX0tlVlY0RXZNZzJFZXhnclhsOXE1UDJYbkN4eXBBTFExRW1LNUNZd3JRaUZVY2RucmN1YS1f?oc=5" target="_blank" rel="noopener noreferrer"><h3>India-US Trade Deal: 17% Tariff, 1,850 Product Categories Exempted; How India Benefits</h3></a>
+        
+        <div class="meta">Dainik Jagran MP CG · <time datetime="2026-12-15T04:55:09.000Z">Tue 15 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="india-us interim bilateral trade agreement: what india gains from lower tariffs, market access chinimandi ">
+        <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNWjFHVVV1TzhXOHl0aXVpUWdRMmxFQV9RMW5qd0Rzb2tjNzB5a01yZFJkQnRKbGVEY0VkZDZsQ1BTeUhFN3J6aDA0c3c5T3dzVHRHNEwzZzFxbFI4VndhS3hHb29Yb1dWNERzbHV4OHFiZG8zbmh1ZjhDMkF6ZWM5LUE4cVVnS3ZuQU9CNDd5MEl0Y0lIV0l6UGpENXBGcm9xWG5GZlN5UGJqZGhwSUN3R0VQdEROS3B0OTN2Zg?oc=5" target="_blank" rel="noopener noreferrer"><h3>India-US Interim Bilateral Trade Agreement: What India gains from lower tariffs, market access</h3></a>
+        
+        <div class="meta">ChiniMandi · <time datetime="2026-12-15T04:53:15.000Z">Tue 15 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="india, us seal interim trade deal; washington agrees to 17% tariff on indian goods the new indian express ">
+        <a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxOUjNDV2ZEaGhocFU4RTRtdUd4RzVmV2tlTEhSd0VtVFlNOWNKMDFmeUNJY003a3hvSVl6ZG1hWUJZY3Jnb0NDRHdUT0habHFtOGJVbGF0Yno2MDZBQ3hvOHVTN2R0OFNMd1VKUkNHenRJZGRBT09kUi1MbS1tX2VLbEsxNnFuMmxtdzBaZWdXMENQTjZvMmgtNHNzVndBajAyMmZqYUp3eGFLLUZaaTI2RXdZMjJuVG1QRjJraEFZY0dsR1hhY1RiRjY4dlUzZ9IB2wFBVV95cUxObG1oTlNVTHRUV184TFBCV1VoRlljZ3FOSDJ2aFZZdWlLcEJGQllSbXdQR2dpMTNkdkIySFVfNU1hT1BhODBJd0VvQU1yYVRmTzBUdjFBdVBncmdnY3dKLUIxZnpXdlMyaTZkUWk2Z0lrQ3RoTUlXd1AwMDdMcFhfa3NSeVRvbk1GZU9LQXRoSENTdXFvUEgxQnNkZnAzdng1OGlBVkgwWXBmSjItUVpFUDhST1F0bUp2RXRpRGhaWFVQVWliOXN0cXNqWlBYNWYycVZQcV9KUHBldTQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>India, US seal interim trade deal; Washington agrees to 17% tariff on Indian goods</h3></a>
+        
+        <div class="meta">The New Indian Express · <time datetime="2026-12-15T03:27:43.000Z">Tue 15 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="india-us trade deal: 17% tariffs to lend indian exporters competitive edge, predictability news9live ">
+        <a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ2tTbTl5Q2NrYUpUcFNob1VKSXNzYXNMZ0V2QzA2YTFyZVNxS3d4SWxzZUF5NnVmZ2FTc3hnZmlRRDlPbnphRUFGSmxjTDE5RHFxQmxiYV9jdU9YemUzN1VmV184TUxmb3hEZG9zVkotRjd6N0FmeERPWnE1UnJ5dW9iXzMwTVhiRGFrRWE5Z3JTTlVvRGxmZG92Nm5VM20tcWxBcU5ySFhITUp3ZnZlNkdDSGFDLWZhZG1nbHJBM0lBLTFDNFZnT2lKdHRvZWoy0gHWAUFVX3lxTE5jSmMyV3A4c1k2aG5Tb3RIcGdhRkZZSDc0VG5vMEdxMnFaSVBYZFpoOEJPWDNsZl9NNjFqaFQzc3kyYjN5NXV6U1NqcFdMX2d3Y3lxZHZ3RWZ5WGlpVl9Tb2ZLNTVMcWJLSlc3VzgxcVBfeVI4RjkzY1I3R1NRWDFfRGVwYkwzUVpudk5wVEhDWXV6b2tJV1BUTmdEZlpReVdwQ0dybVduaXUwSkxEeU1yYl92bjJLWFNvWVRfZEZNcHVCNDF0V2U4N0VMQnVnSmpnZXhpdmc?oc=5" target="_blank" rel="noopener noreferrer"><h3>India-US trade deal: 17% tariffs to lend Indian exporters competitive edge, predictability</h3></a>
+        
+        <div class="meta">News9live · <time datetime="2026-12-15T03:20:09.000Z">Tue 15 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="india-us trade deal to boost exports with tariff relief for over 1,850 product categories telangana today ">
+        <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxONGRpUmprSlVZRU9fSlJZTHFqRDUyNHlLZGV3bmhaMEJkeEJucDZueXFJRGFfQUlDbEJnOG1wdk1sTTAycDZUOXNMZ0d2cDNSdjFmRUdiUHA1SXdQbEJRY1B2cXZBelR5U0xvTkRPNFgyVlI1M3paMzM5MnRNX1d5aXJ5eE9VRFdVT3cyN2kyU3dOWlRkMkVEMGJPUzh2VUk2UVBaVnFUOHZxa0JmTUNyYmNTMFhEQQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>India-US trade deal to boost exports with tariff relief for over 1,850 product categories</h3></a>
+        
+        <div class="meta">Telangana Today · <time datetime="2026-12-15T03:11:32.000Z">Tue 15 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="indian goods get 17% us tariff edge over asian rivals in interim trade deal the economic times ">
+        <a href="https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQlZkX3Z5dUhWQ3hWYVd4Ung1LXZkY2dTYmg0LUtvQXFtWFg0a1ozY1F5RkhXNlhRalVkSDhkYXpNbnR1OVlDWG1NQk16VHpfdUFqcHBZcWoxTDZJQTdLVldPMmZXTW5QMG91QjloOU9zM2hiWWxUTnRQaC1FNXlaTVptbDJpY0VWLVhtNng3OXJkNzM3LXFQanVkaVBOeU1YZ3RWajFwOUJjMC1INml6bVloS2hQNDRBMXNEQk5SZ1RwMUpIOVRqVlM1bXN1RWpHM3p5UVhNNWtFamh6ekxDTGdvZ0l5X0F1UktQbDhJbVBWdjh4Nm1ueE02dWFkQdIBgwJBVV95cUxQNXc1c3B6a3lOY1NoMGlkUGJUVWxaWGVGdzlTNDVIWk9TM2Q4bGZ4YnNuOEd5QmpqbS15dEdwNnpQeWNZOEVVMTFHMGdSTFJKZmtZQ29SOGpnaTFfQlJremxuZWcwV2xEaGs3bmdYWlNvajZuZjRZNWV6RUNtbVc5NFo3UHZJQWkxLUlXdUdsdWNYbTlQc3NIU1FhM0EyTDVzX1lJejRJeE5MQm0xU0ZKZW0zWlpXS2lnMnZzYWRXRHFMaDd4a0JqTm16WlFiWWpFcTBKX05iWEFubzEzN2Q0QUowc01IX2ZZQ21pOVVvTzloUnNKaUdPb2FOQ1JTbm1rckVZ?oc=5" target="_blank" rel="noopener noreferrer"><h3>Indian goods get 17% US tariff edge over Asian rivals in interim trade deal</h3></a>
+        
+        <div class="meta">The Economic Times · <time datetime="2026-12-15T01:59:29.000Z">Tue 15 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="trade deal done, india secures tariff gains on $30 bn exports www.indiagazette.com ">
+        <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQVFVzcjZadnU0cEp4c1pzSjFlVE5xSS1hY1pyR0wzaFlLRXEwM2N5U2NvRThQZkJIc3QzQ0NZU1NwanJ6S3BhNExCQmpIQ1pxT0p4dUlkSlJCNE4tSndxLVV5QVBURmxkZGdiNnI1VVBaUTVoYTNnTUE0QWpYMTB5LWhyQzFZTERkTTJZcXVGVkNaaVpYVnYyRzh3akhNOG9BMmRINkNB?oc=5" target="_blank" rel="noopener noreferrer"><h3>Trade Deal done, India secures tariff gains on $30 bn exports</h3></a>
+        
+        <div class="meta">www.indiagazette.com · <time datetime="2026-12-14T21:02:00.000Z">Mon 14 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="india and us sign trade deal at g20, ending months of tariff tensions times now ">
+        <a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxPX2REYTdRcDYyaFo2MTkxU25iMG9NdFBQU3YteFhndEFPLTEzc28wc0dzNU0yZlVCeVBJTjhldEotd3JPbEJnUWJkU2JKODA5a0ptWlFydEVxRkN5QU9CUGItR0pOM3phT2NkZGZaUFdUQ1RlMGFUQ3ZkMy1SZU5LTGFBbFh2U3VrNFlCTWEyTHVBUDk1UUVGazl3YUZTVUgzTnJBRFVmVVlGeHlzdlFGYmhUZG5oOFZaR3FHU0lwUVpWUEdGYUZfbHo2cmR3Z9IB0wFBVV95cUxQMTU5UlFod24yQ0QtTkZFMVBhNUJIa0ZzOGVtZl9YZ3Vxbm9vM0JBN0tUZEIwSWRkQWtVeFRZM3U3d3RyNzNtNzA0YVhrYjJtOXo5WXEwcHBINGRKTEdsYi1mUl9VY3dLczZBX05OVHJGSVNoRlBTRW5yNjl0YWZTclNUMWNoN2hRdGNMVUdMZ3dma0JmZDZoSko5QXEwcFFhY0JFMlFyWVBRb19SRzhtMzdzMmRLU3hEYlNZZ1QwZ1hLUjl0VWNpSTE0WWJUS09TUDJr?oc=5" target="_blank" rel="noopener noreferrer"><h3>India And US Sign Trade Deal At G20, Ending Months of Tariff Tensions</h3></a>
+        
+        <div class="meta">Times Now · <time datetime="2026-12-14T19:52:27.000Z">Mon 14 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="global: crude prices fall as supply concerns weigh on sentiment; hormuz shipping disruptions intensify bigmint ">
+        <a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcWtENFZWMVYzTnVxbnoxOWZmNExTU0pTUWpWMDVIT2JLMXZ4dUZUOGZHMWROVHlROHotdU40cF9SN2taRk05cXVENzhUb2JuNkVxMEMxNmhsbzhaNkJBellpaFNhSXpOR0RMNVJTRU9BcTVNcjI4MEgwVG42Y0xCUklKZDlwVmpuVDJwczREc3ZRY2x3aDJ1Y2ZEOFBQOFhrTFZ2WDRKQnNtQWczcUdRdjBRb1hTa3JLbVZidHBHYlR2Tl9HdVhzWDBod0h4Q1BBc3B2MGo1WlF4NGliN1BZ?oc=5" target="_blank" rel="noopener noreferrer"><h3>Global: Crude prices fall as supply concerns weigh on sentiment; Hormuz shipping disruptions intensify</h3></a>
+        
+        <div class="meta">BigMint · <time datetime="2026-12-14T13:16:48.000Z">Mon 14 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="when oil becomes a weapon: the strait of hormuz, the blockade, and the economic cost of war for iraq and the gul مركز الروابط للدراسات الاستراتيجية والسياسية ">
+        <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zUFB2dGNjYTJMZkRNR1V6Szc5b29CRVlHRzlmbDRsM3E2OEJqQ2RWYk5wWGhEc1JBQmxjZDk2TkExSF9MRXRaanBja3FIdw?oc=5" target="_blank" rel="noopener noreferrer"><h3>When Oil Becomes a Weapon: The Strait of Hormuz, the Blockade, and the Economic Cost of War for Iraq and the Gul</h3></a>
+        
+        <div class="meta">مركز الروابط للدراسات الاستراتيجية والسياسية · <time datetime="2026-12-13T14:17:52.000Z">Sun 13 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="resin">
+      <h2>Resin &amp; Raw Materials</h2>
+      <article class="story" data-s="resin" data-t="sinopec zhenhai refining &amp; chemical's 100,000-ton/year specialty epoxy resin project publicity. chemnet news ">
+        <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE91MzVZOE40ZFhUQ2tjUDRpZ3JQYktXbmtPOTBwQXhXelIzSGlfU3BGTzh2QXdPdXV0eFdxc3lmTXdQTUwwblMwWHlFV3RBak1ZdlE?oc=5" target="_blank" rel="noopener noreferrer"><h3>Sinopec Zhenhai Refining &amp; Chemical's 100,000-ton/year specialty epoxy resin project publicity.</h3></a>
+        
+        <div class="meta">ChemNet News · <time datetime="2026-12-14T01:32:55.000Z">Mon 14 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="sinopec streamlines multi-tier structure: headquarters, refining and petrochemical, and oilfield services segments integrated simultaneously. chemnet news ">
+        <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NQ3Vzb1FLYUpEQzFuWEFoY3JHYklNTzI4RkpaUi1zZUxfSG5VY2tMcVpUdUktVWVkVmcxZ2hoSjN6enBDQ3BuQXhjNmdoT2xQVXc?oc=5" target="_blank" rel="noopener noreferrer"><h3>Sinopec streamlines multi-tier structure: headquarters, refining and petrochemical, and oilfield services segments integrated simultaneously.</h3></a>
+        
+        <div class="meta">ChemNet News · <time datetime="2026-12-14T00:58:02.000Z">Mon 14 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="polyethylene terephthalate (pet) fibre (polyester) market in france: size, trends and forecast to 2035 indexbox ">
+        <a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxQZkhsM1djVy12T2tfbGxneHVOelNVT0NyRlh3Vkc2emhoVVl0c1Z4WEc0QkZpeEZDSkNBYmt1bUpLd3lyQkRkVUI2WDJ1MlFVV2hPTmF6Z3BPSzIxTmQ5d0xuME9VWE9iUWZuWUx3bTNVcDdfZWoyRlF3Wmk3OFRzODF0RWJwVDh2Vm03ajhySnhZODluUVJfWEYtcjV6M29ReEIwUFhrUG14NWo3R1k0Tl9PZXIxZnVxWW1Yc0tYN1RrS1dCTFZHRUtMeWJtamc?oc=5" target="_blank" rel="noopener noreferrer"><h3>Polyethylene Terephthalate (PET) Fibre (Polyester) Market in France: Size, Trends and Forecast to 2035</h3></a>
+        
+        <div class="meta">IndexBox · <time datetime="2026-12-12T14:34:51.000Z">Sat 12 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="sinopec releases energy outlook at annual beijing forum, sees possible oil demand peak before 2030 tradingview ">
+        <a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxPckc1SkVQRjFSWVJNM2F4Q2dJckZYd0dqbDV5UXVwRkRpN0VLajBZZU12dFk1QnNWWi1VYnRlbFBiY3cwekVZS3hqYWpjaDZJOEtCUzdvLTJrYU9Vb05JMndyTjNCT0xXaDVyTVkyd0dRQVVQMEtZeVpRMURQMW5hZEJqaFVOZy0zR2JlRV9zX3NvVmRKUTc0UnBpNUprTTNSTnMzaU9ycnhtSmJqOXJ5WkpNRHByNFE2R3pJQU5lV2k5aV9yLXRKT25VTWF5YnA0bXdUbFdDczdjam5KTENTQ3VhaG44MWR2d2s4bXZFdw?oc=5" target="_blank" rel="noopener noreferrer"><h3>Sinopec Releases Energy Outlook at Annual Beijing Forum, Sees Possible Oil Demand Peak Before 2030</h3></a>
+        
+        <div class="meta">TradingView · <time datetime="2026-12-15T05:18:00.000Z">Tue 15 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="sinopec corp repurchases 5.35m shares yesterday for ~hkd23.33m aastocks ">
+        <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOelkwTUU1NmJHaEoyUXRncVI1b0hlTmJsMU1ScVAtTDV6RDNqS2tiRFowdmxzVjItaXhVOFJjWk5qdDBwbUVEMk9JRktidHVTUkh2TFB2ZU1yWW9vbHB3WGlOSGNYSXBrNE00MTZTSHk1bzNUNkpXWDc5WnJVR2RCdjZmYlJvem0wR0ZfeWE0Z3cwWmRqOVE?oc=5" target="_blank" rel="noopener noreferrer"><h3>SINOPEC CORP Repurchases 5.35M Shares Yesterday for ~HKD23.33M</h3></a>
+        
+        <div class="meta">AAstocks · <time datetime="2026-12-15T01:03:00.000Z">Tue 15 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="china’s ev penetration could reach 80% by 2030, sinopec researcher says energynow.com ">
+        <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOb0NVa05faFdsV1MtQ3ZjTXhmWlY4LVZLR1E2WklVMDJxTXIwRGRDNW0tWm9DUGp3NW0xNWk3N0w4QmdULVRYUG5ab3RXQ2gwaEY1S21Wc2N4andZc1NtTTlhb05CZmVBNWtXangxMm1tY29aYWxnNThwSmVKcW9nOU16Y3VMRlZNNlhTUUxTNTN5VnZGajMxcl9xYmVYQTZl?oc=5" target="_blank" rel="noopener noreferrer"><h3>China’s EV Penetration Could Reach 80% by 2030, Sinopec Researcher Says</h3></a>
+        
+        <div class="meta">EnergyNow.com · <time datetime="2026-12-14T23:06:04.000Z">Mon 14 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="sinopec bought back 5.4 mln class h shares fo moomoo ">
+        <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPMkxIZHpSZ21nSGwwOGk0TG9LcUF4aHFWcGVnZDhKbk1aZm1oTGl5eFh6NGpEaHFFRTUtUHlrNndDV1FDR1ZuSDhPUUp1ZHh5bXZDXzluZ2VkNXpkeXdZeUJnQVowamd3YnE2dDBJMTA4bmNxaUdNT1dxMXc1OGpKTFg5ZEZKbndtc3k5QnFSQy1tdkU2Z3c?oc=5" target="_blank" rel="noopener noreferrer"><h3>Sinopec Bought Back 5.4 Mln Class H Shares fo</h3></a>
+        
+        <div class="meta">Moomoo · <time datetime="2026-12-14T15:40:34.000Z">Mon 14 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="sinopec news mlq.ai ">
+        <a href="https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OOG5fQUwyTTBZNkpFXzN3R2tEdzUtdUZSc3M2czY3ZGg0SHFpMGV2QjRFWklaN2dEWmxVNXNMUHdSMlNRdGNV?oc=5" target="_blank" rel="noopener noreferrer"><h3>Sinopec news</h3></a>
+        
+        <div class="meta">MLQ.ai · <time datetime="2026-12-13T20:12:01.000Z">Sun 13 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="sinopec says china's oil demand peaked in 2025, sees record 8% drop mlq.ai ">
+        <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPRWxFWnZCeHdXUklzQjFHengzTzVybmhlbnIyZVYzTzZQT1o5NUkwUHRXOHI5NGVwcUx5czlPZW5YWHJqNno3UFZ0dk5aMGQ4dlBzR3RUSGlVTjJWSERsZmVWbmozaXVUdzFZRkM3emxJSUJuNEVGSVBnM2hmV2JlMUZSVWZlU20xcTZxaTVn?oc=5" target="_blank" rel="noopener noreferrer"><h3>Sinopec says China's oil demand peaked in 2025, sees record 8% drop</h3></a>
+        
+        <div class="meta">MLQ.ai · <time datetime="2026-12-13T12:22:38.000Z">Sun 13 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="supplyChain">
+      <h2>Logistics &amp; Shipping</h2>
+      <article class="story" data-s="supplyChain" data-t="iran war anxiety sends global container shipping rates soaring energynow.com ">
+        <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmtCcm5uQXIxNTktbnI1QW55LWtqTjJvODRGWVJUUS04aW1TNWVhS1FpNVNicW5vWHhxWm1pU0FVYmZQRnNNNXRULUlRTHdQQ2gtaThhS19TVUZwdmZ0WG52SUlDUmRBellYVG96ckZ3WjVNSHp4WGNKV1ZidVA0U0JiS1ZON3VZaFA3UWJpMVJxNFllMElwSQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>Iran War Anxiety Sends Global Container Shipping Rates Soaring</h3></a>
+        
+        <div class="meta">EnergyNow.com · <time datetime="2026-12-14T20:39:09.000Z">Mon 14 Dec</time></div>
+      </article>
+    </section>
+    </main>
+  </div>
+  <footer>Headlines picked automatically each morning from public news feeds. Every story links to the original publisher.<br>Built 15 Dec 2026, 07:18 UK time.</footer>
+</div>
+<script>
+(() => {
+  const chips = [...document.querySelectorAll(".chip")], q = document.querySelector("input[type=search]");
+  let f = "all";
+  const apply = () => {
+    const term = q.value.trim().toLowerCase();
+    document.querySelectorAll(".story").forEach(a => a.classList.toggle("hide", (f !== "all" && a.dataset.s !== f) || (term && !a.dataset.t.includes(term) && !a.querySelector("h3").textContent.toLowerCase().includes(term))));
+    document.querySelectorAll("main section").forEach(s => s.classList.toggle("hide", !s.querySelector(".story:not(.hide)")));
+  };
+  chips.forEach(c => c.onclick = () => { f = c.dataset.f; chips.forEach(x => x.classList.toggle("on", x === c)); apply(); window.scrollTo({ top: document.querySelector(".bar").offsetTop, behavior: "smooth" }); });
+  q.oninput = apply;
+})();
+</script>
+</body>
+</html>
