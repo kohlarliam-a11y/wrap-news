@@ -1,12 +1,12 @@
 {
- "builtAt": "2026-12-16T06:19:18.107Z",
+ "builtAt": "2026-12-17T06:20:56.201Z",
  "health": [
   [
-   "Packaging Dive",
+   "Packaging Gateway",
    "10 items"
   ],
   [
-   "Packaging Gateway",
+   "Packaging Dive",
    "10 items"
   ],
   [
@@ -15,7 +15,7 @@
   ],
   [
    "Packaging News",
-   "10 items"
+   "failed: HTTP 403"
   ],
   [
    "Plastics Today",
@@ -26,39 +26,47 @@
    "failed: HTTP 404"
   ],
   [
-   "Splash247",
-   "failed: HTTP 415"
+   "\"stretch wrap\" OR \"pallet wrap\"",
+   "0 items"
+  ],
+  [
+   "\"stretch hood\" OR \"shrink hood\" OR \"shrink film\"",
+   "0 items"
+  ],
+  [
+   "\"stretch film\"",
+   "10 items"
+  ],
+  [
+   "\"load containment\" OR \"load securing\" OR \"pallet stability\"",
+   "1 items"
   ],
   [
    "The Loadstar",
    "10 items"
   ],
   [
-   "\"stretch hood\" OR \"shrink hood\" OR \"shrink film\"",
-   "0 items (Bing backup)"
-  ],
-  [
-   "\"stretch wrap\" OR \"pallet wrap\"",
-   "0 items (Bing backup)"
-  ],
-  [
-   "\"stretch film\"",
-   "2 items (Bing backup)"
-  ],
-  [
-   "\"load containment\" OR \"load securing\" OR \"pallet stability\"",
-   "0 items (Bing backup)"
+   "Splash247",
+   "10 items"
   ],
   [
    "Trioplast OR \"Manuli Stretch\" OR \"Sigma Stretch\" OR Inteplast OR \"Paragon Films\"",
-   "0 items (Bing backup)"
+   "1 items"
   ],
   [
-   "Dow OR ExxonMobil OR Borealis OR SABIC OR LyondellBasell polyethylene",
-   "0 items (Bing backup)"
+   "polyethylene prices Europe",
+   "5 items"
   ],
   [
    "metallocene OR mLLDPE OR LLDPE film",
+   "2 items"
+  ],
+  [
+   "Dow OR ExxonMobil OR Borealis OR SABIC OR LyondellBasell polyethylene",
+   "14 items"
+  ],
+  [
+   "Polifilm OR \"Duo Plast\" OR \"Mima Films\" OR \"Thrace Group\" OR Megaplast",
    "0 items (Bing backup)"
   ],
   [
@@ -66,92 +74,84 @@
    "8 items (Bing backup)"
   ],
   [
-   "Polifilm OR \"Duo Plast\" OR \"Mima Films\" OR \"Thrace Group\" OR Megaplast",
-   "0 items (Bing backup)"
-  ],
-  [
-   "polyethylene prices Europe",
-   "7 items (Bing backup)"
-  ],
-  [
-   "PPWR packaging recycled content",
-   "11 items (Bing backup)"
-  ],
-  [
-   "\"load security\" OR \"load securing\" OR \"unsecured load\"",
-   "0 items (Bing backup)"
-  ],
-  [
-   "Lantech OR Robopac OR \"stretch wrapper\" OR \"pallet wrapper\"",
-   "0 items (Bing backup)"
+   "\"film recycling\" OR \"PE film\" recycled",
+   "0 items"
   ],
   [
    "\"plastic packaging tax\"",
-   "0 items (Bing backup)"
+   "9 items"
   ],
   [
-   "\"film recycling\" OR \"PE film\" recycled",
-   "0 items (Bing backup)"
+   "Lantech OR Robopac OR \"stretch wrapper\" OR \"pallet wrapper\"",
+   "1 items"
+  ],
+  [
+   "\"load security\" OR \"load securing\" OR \"unsecured load\"",
+   "3 items"
+  ],
+  [
+   "PPWR packaging recycled content",
+   "9 items"
   ],
   [
    "Reifenhäuser OR \"Windmöller\" OR Colines OR \"cast film line\"",
    "0 items (Bing backup)"
   ],
   [
+   "\"anti-dumping\" polyethylene OR \"plastic film\" OR \"stretch film\"",
+   "7 items"
+  ],
+  [
    "\"pallet network\" OR palletised freight",
-   "0 items (Bing backup)"
+   "1 items"
   ],
   [
    "\"cargo damage\" OR \"container collapse\" OR \"load shift\"",
-   "0 items (Bing backup)"
-  ],
-  [
-   "\"anti-dumping\" polyethylene OR \"plastic film\" OR \"stretch film\"",
-   "0 items (Bing backup)"
+   "3 items"
   ],
   [
    "\"container shipping\" rates OR TEU",
-   "0 items (Bing backup)"
+   "18 items"
   ],
   [
    "tariffs plastics OR packaging OR polyethylene",
-   "0 items (Bing backup)"
+   "46 items"
   ],
   [
    "\"trade deal\" OR \"trade agreement\" UK OR EU",
    "0 items (Bing backup)"
   ],
   [
+   "polyethylene Asia OR \"Middle East\" prices OR exports",
+   "3 items"
+  ],
+  [
+   "\"stretch film\" Malaysia OR China OR Turkey OR India OR Vietnam",
+   "1 items"
+  ],
+  [
+   "Scientex OR \"Thong Guan\" OR \"BP Plastics\"",
+   "23 items"
+  ],
+  [
+   "\"oil prices\" war OR OPEC",
+   "100 items"
+  ],
+  [
    "sanctions oil OR petrochemicals",
    "0 items (Bing backup)"
   ],
   [
-   "\"stretch film\" Malaysia OR China OR Turkey OR India OR Vietnam",
-   "0 items (Bing backup)"
-  ],
-  [
-   "Scientex OR \"Thong Guan\" OR \"BP Plastics\"",
-   "0 items (Bing backup)"
-  ],
-  [
-   "\"oil prices\" war OR OPEC",
-   "0 items (Bing backup)"
-  ],
-  [
-   "polyethylene Asia OR \"Middle East\" prices OR exports",
-   "0 items (Bing backup)"
-  ],
-  [
    "\"Red Sea\" OR Suez OR Hormuz shipping",
-   "0 items (Bing backup)"
+   "100 items"
   ],
   [
    "Braskem OR Petrobras polyethylene",
-   "0 items (Bing backup)"
+   "4 items"
   ],
   [
    "Petkim OR Sinopec OR \"Petronas Chemicals\" OR Borouge OR Sipchem",
-   "0 items (Bing backup)"
+   "51 items"
   ]
  ]
 }
