@@ -1,6 +1,10 @@
 {
- "builtAt": "2026-12-18T06:16:06.672Z",
+ "builtAt": "2026-12-19T06:09:29.424Z",
  "health": [
+  [
+   "Packaging Gateway",
+   "10 items"
+  ],
   [
    "Packaging Strategies",
    "30 items"
@@ -10,71 +14,75 @@
    "10 items"
   ],
   [
-   "Packaging Gateway",
-   "10 items"
-  ],
-  [
    "Packaging News",
-   "10 items"
-  ],
-  [
-   "Packaging Europe",
-   "failed: HTTP 404"
+   "failed: HTTP 403"
   ],
   [
    "Plastics Today",
    "50 items"
   ],
   [
+   "Packaging Europe",
+   "failed: HTTP 404"
+  ],
+  [
    "\"stretch wrap\" OR \"pallet wrap\"",
    "0 items"
   ],
   [
-   "\"load containment\" OR \"load securing\" OR \"pallet stability\"",
-   "2 items"
-  ],
-  [
    "\"stretch film\"",
-   "10 items"
+   "2 items"
   ],
   [
    "The Loadstar",
    "10 items"
   ],
   [
-   "Splash247",
-   "10 items"
+   "\"load containment\" OR \"load securing\" OR \"pallet stability\"",
+   "2 items"
   ],
   [
    "\"stretch hood\" OR \"shrink hood\" OR \"shrink film\"",
-   "0 items (Bing backup)"
+   "1 items"
+  ],
+  [
+   "Splash247",
+   "10 items"
   ],
   [
    "Trioplast OR \"Manuli Stretch\" OR \"Sigma Stretch\" OR Inteplast OR \"Paragon Films\"",
    "0 items"
   ],
   [
+   "Polifilm OR \"Duo Plast\" OR \"Mima Films\" OR \"Thrace Group\" OR Megaplast",
+   "0 items"
+  ],
+  [
+   "polyethylene prices Europe",
+   "4 items"
+  ],
+  [
    "Amcor Berry film",
    "1 items"
   ],
   [
-   "polyethylene prices Europe",
-   "5 items"
-  ],
-  [
    "metallocene OR mLLDPE OR LLDPE film",
-   "4 items"
+   "6 items"
   ],
   [
    "Dow OR ExxonMobil OR Borealis OR SABIC OR LyondellBasell polyethylene",
-   "18 items"
-  ],
-  [
-   "Polifilm OR \"Duo Plast\" OR \"Mima Films\" OR \"Thrace Group\" OR Megaplast",
-   "0 items (Bing backup)"
+   "21 items"
   ],
   [
    "\"film recycling\" OR \"PE film\" recycled",
+   "0 items"
+  ],
+  [
+   "\"plastic packaging tax\"",
+   "7 items"
+  ],
+  [
+   "Lantech OR Robopac OR \"stretch wrapper\" OR \"pallet wrapper\"",
    "0 items"
   ],
   [
@@ -82,76 +90,68 @@
    "0 items"
   ],
   [
-   "Lantech OR Robopac OR \"stretch wrapper\" OR \"pallet wrapper\"",
-   "0 items"
-  ],
-  [
-   "\"plastic packaging tax\"",
-   "9 items"
+   "\"load security\" OR \"load securing\" OR \"unsecured load\"",
+   "4 items"
   ],
   [
    "PPWR packaging recycled content",
    "10 items"
   ],
   [
-   "\"load security\" OR \"load securing\" OR \"unsecured load\"",
-   "0 items (Bing backup)"
-  ],
-  [
    "\"cargo damage\" OR \"container collapse\" OR \"load shift\"",
    "1 items"
   ],
   [
-   "\"pallet network\" OR palletised freight",
-   "2 items"
+   "\"anti-dumping\" polyethylene OR \"plastic film\" OR \"stretch film\"",
+   "7 items"
   ],
   [
-   "\"anti-dumping\" polyethylene OR \"plastic film\" OR \"stretch film\"",
-   "6 items"
+   "\"pallet network\" OR palletised freight",
+   "4 items"
   ],
   [
    "\"container shipping\" rates OR TEU",
-   "19 items"
-  ],
-  [
-   "tariffs plastics OR packaging OR polyethylene",
-   "52 items"
+   "18 items"
   ],
   [
    "\"trade deal\" OR \"trade agreement\" UK OR EU",
    "100 items"
   ],
   [
+   "tariffs plastics OR packaging OR polyethylene",
+   "54 items"
+  ],
+  [
    "\"stretch film\" Malaysia OR China OR Turkey OR India OR Vietnam",
    "0 items"
   ],
   [
-   "polyethylene Asia OR \"Middle East\" prices OR exports",
-   "2 items"
+   "Scientex OR \"Thong Guan\" OR \"BP Plastics\"",
+   "4 items"
   ],
   [
-   "Scientex OR \"Thong Guan\" OR \"BP Plastics\"",
-   "17 items"
+   "polyethylene Asia OR \"Middle East\" prices OR exports",
+   "1 items"
+  ],
+  [
+   "\"oil prices\" war OR OPEC",
+   "63 items"
   ],
   [
    "sanctions oil OR petrochemicals",
-   "57 items"
+   "76 items"
   ],
   [
    "\"Red Sea\" OR Suez OR Hormuz shipping",
    "100 items"
   ],
   [
-   "\"oil prices\" war OR OPEC",
-   "70 items"
-  ],
-  [
    "Braskem OR Petrobras polyethylene",
-   "0 items (Bing backup)"
+   "6 items"
   ],
   [
    "Petkim OR Sinopec OR \"Petronas Chemicals\" OR Borouge OR Sipchem",
-   "0 items (Bing backup)"
+   "41 items"
   ]
  ]
 }

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140f" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Daily Wrap">
+<title>Daily Wrap · Fri 18 Dec</title>
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon.png">
+<style>
+:root{--bg:#f6f1e7;--ink:#1d1b17;--muted:#6d665a;--rule:#d9d0bf;--card:#fffdf8;--accent:#d98e2b;--green:#00c446}
+@media (prefers-color-scheme:dark){:root{--bg:#16140f;--ink:#ece6da;--muted:#a39a8a;--rule:#38332a;--card:#1f1c16}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 60px}
+header{text-align:center;padding:28px 0 14px;border-bottom:3px double var(--rule)}
+header .mast{font:italic 700 clamp(38px,9vw,64px)/1 "Playfair Display",Georgia,"Times New Roman",serif;letter-spacing:-.5px;margin:0}
+header .mast b{color:var(--green)}
+header .mono{display:block;margin:0 auto 10px;height:52px;width:auto}
+header .sub{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);margin-top:12px;text-transform:uppercase;letter-spacing:.08em;flex-wrap:wrap}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 13px;font:600 14px/1 inherit;cursor:pointer}
+.chip span{color:var(--muted);font-weight:500}.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}.chip.on span{color:#fff}
+input[type=search]{width:100%;margin-top:10px;padding:9px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-family:inherit;font-size:16px}
+.grid{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1fr) 300px}aside{position:sticky;top:120px;align-self:start}}
+h2{font-family:inherit;font-size:12px;line-height:1.2;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:26px 0 6px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+section:first-child h2{margin-top:6px}
+.story{padding:14px 0;border-bottom:1px solid var(--rule)}
+.story a{color:inherit;text-decoration:none}.story a:hover h3{text-decoration:underline;text-decoration-color:var(--accent)}
+.story h3{font:600 20px/1.25 Georgia,"Times New Roman",serif;margin:0 0 6px}
+.story.lead h3{font-size:clamp(24px,5vw,32px);font-weight:700}
+.story p{margin:0 0 6px;color:var(--muted);font-size:15px}
+.meta{font-size:13px;color:var(--muted);font-weight:600}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:4px 16px 14px;margin-bottom:16px}
+.box h2{margin-top:12px}
+.topics,.cal,.past{list-style:none;margin:0;padding:0}
+.topics li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.topics li:last-child{border:0}.topics b{color:var(--accent)}
+.cal li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule)}.cal li:last-child{border:0}
+.cal .date{flex:none;width:48px;text-align:center;border-radius:9px;background:var(--bg);padding:4px 0;line-height:1.1}
+.cal .date b{display:block;font-size:11px;text-transform:uppercase;color:var(--accent)}.cal .date span{display:block;font-size:19px;font-weight:700}.cal .date i{font-size:10px;color:var(--muted);font-style:normal}
+.cal strong{font-size:14px}.cal p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.past li{padding:5px 0;font-size:15px}.past a{color:var(--ink)}.past span{color:var(--muted);font-size:13px}
+.note{font-size:12px;color:var(--muted);margin:8px 0 0}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+footer{margin-top:36px;font-size:12px;color:var(--muted);text-align:center;line-height:1.6}
+.hide{display:none!important}
+.back{display:inline-block;margin-top:14px;color:var(--accent);font-weight:600;text-decoration:none}
+.tabs{display:flex;justify-content:center;gap:6px;margin-top:14px}
+.tabs a{padding:7px 18px;border-radius:999px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;border:1px solid var(--rule);background:var(--card)}
+.tabs a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="mono" src="../icon.svg" alt="" width="120" height="62">
+    <p class="mast">Daily <b>Wrap</b></p>
+    <div class="sub"><span>Friday, 18 December 2026</span><span>20 stories</span><span>Stretch film and the world around it</span></div>
+    <a class="back" href="../index.html">← Today's edition</a>
+  </header>
+  <div class="bar">
+    <div class="chips"><button class="chip on" data-f="all">All</button><button class="chip" data-f="world">World <span>12</span></button><button class="chip" data-f="resin">Resin <span>5</span></button><button class="chip" data-f="regulation">Rules <span>1</span></button><button class="chip" data-f="sustainability">Recycling <span>1</span></button><button class="chip" data-f="supplyChain">Logistics <span>1</span></button></div>
+    <input type="search" placeholder="Search this edition" aria-label="Search this edition">
+  </div>
+  <div class="grid">
+    <main>
+    <section data-s="world">
+      <h2>World &amp; Trade</h2>
+      <article class="story lead" data-s="world" data-t="e.u.-india trade deal would cut indian tariffs on some european wines from 150% to 20%–30% vinetur ">
+        <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNHVtZFdqVVg3ZUM4cXl2QTFndDMtaW5xam1odjlscjB0TVlVLVJLZTF5Z3YwWWk0MGZ1UTJwcy14bTBzWVBPUVJYZ0hKazNEbE5OVHBydVh5MHhqSnJPcjZTejlvVkdMdzZ2YWphWnlkeDZNckxVYlhKREZycnVGejY0ZkNYeDJzTktuQVdqd2ZTSGQtSkljWnJKdkVOTk5hU2Q5MFI1TUx3YVZFZVNKQUwyWjZVUDZ6cHN6aHNqVXAyakF2OExDd2RsQlQ2aUFMc1V6eXpaY9IB3AFBVV95cUxNMElDbGt2WVBqM2g4NXRMNDRjZThzeEplNDNQNlRKcHdXaXNzSU5vNDNVU1JpS0NWQllqRXZhOUVNb0Fxd1Q0d3ZoM053UlVydzZEQ0E4NHhLdFBOTG4ycHNQREFsY2RCT3FRN2laRVdFUGZhSU5PVmJFYjBzT29qNXlPckRheHUzb2pPcTlPWVlRZ214b1N1WHlfczg3ZVN3MVhNYVJEU2oxMzdVUjlWVmNKQzFEMmw5VUJPcXBpbndOY2xqdllTWks2NkdaSlNuVzRRNnVfUEIxMGsx?oc=5" target="_blank" rel="noopener noreferrer"><h3>E.U.-India Trade Deal Would Cut Indian Tariffs on Some European Wines From 150% to 20%–30%</h3></a>
+        
+        <div class="meta">Vinetur · <time datetime="2026-12-17T18:39:14.000Z">Thu 17 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="outlook '27: insight: us tariff policy, trade deals to take shape icis ">
+        <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbjh4eG5sWnVsSlFMNy1DbDJ6eXBXdlhNSGE0MjBjS1FEZTByaU5EbUxJMEpoWmdkYlo2UXJId3V2UWtTUEhOR2E5amVHWG9fcVN4Q1JDUndQODNLT3dkelE1Yl9xSktzRkMtZFBpLXIxY2hRMWYyTFNKLVJoWGN2RTVGX1d6dmxRMGFHTlhjRkxGaThGTGJMSzFIYlpGY3drUlVrMWNsNUd6UDNsSHdaUE5VMUV5anpwY184dFdqc2NzWVU?oc=5" target="_blank" rel="noopener noreferrer"><h3>OUTLOOK '27: INSIGHT: US tariff policy, trade deals to take shape</h3></a>
+        
+        <div class="meta">ICIS · <time datetime="2026-12-17T15:03:20.000Z">Thu 17 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="india and eu sign free trade deal, with tariff cuts expected by mid-2027 intellinews ">
+        <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFFSV191RTJDeW1wcnJXOTR6MnVmaUl4QlFBb3BBUmVzaWVYUmZSZU03czFza2VFTkNzX1VMZHVtN2tIOURKTElYTzc1bTc0MlV6N1VxVG91MmJfaUhQdlVKTW5wTXYtNGNwc01jNXFIUnZLQlNYNnRiYTdMUXVIRi16amhIalVmU1VpVGgtZGF2ekxWcDliZDE4T2RRRlByZUE?oc=5" target="_blank" rel="noopener noreferrer"><h3>India and EU sign free trade deal, with tariff cuts expected by mid-2027</h3></a>
+        
+        <div class="meta">IntelliNews · <time datetime="2026-12-17T04:28:58.000Z">Thu 17 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="eu-india trade deal scraps tariff on greek olive oil ekathimerini.com ">
+        <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPcG10a2NKWjBnUERnVnBzNnE5WWxTbUhDb1YtRlhRcWxadHIyZDlVNTFOQ0V1REllWDZNZGFuaXF0UmhvWkd4Vlp5blFTeW5oMmNwUzRseUV5bmV1RjVGLWNEOWljdWxYc2xlc0xndm9JUlN4dzNVNzFqcm91ZU5MZVN6Y0IwUjNnRFRIaDI1dXNiODlOa2lsZkpMblhWR3hIem5LbThoXzBfUEVBbWwzV2pXdWs?oc=5" target="_blank" rel="noopener noreferrer"><h3>EU-India trade deal scraps tariff on Greek olive oil</h3></a>
+        
+        <div class="meta">eKathimerini.com · <time datetime="2026-12-16T17:46:01.000Z">Wed 16 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="india-us trade deal to boost gujarat’s marine exports: 17% tariff eases trade uncertainty and opens growth ... bhaskar english ">
+        <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmhBd05xODZUbWRCQUg4R3hvQjFsQ0ozQzgyVjFEWW5IMl9NOE94dW5TVTVkQU5HbzVwQUhwY1hNbGQyNWVXZzlUb0NnSXhQOEJwNG1RYnNrQVF1ZlZWZzNnaFZEdDZJMFlQX1lmaVgteTdZSTh6bEhaQ3VIdjVUMll2a0N0b3A0Y0lJU19RVG03MFJjdG1jY1VTQS1GOWFLUDlUTWhlX3FvUDlfMUpHQXlGQTVtejAzcGx4btIBwgFBVV95cUxQeVh3TVBCeDMtUjduRTdQUDl6d19uYXA2RWVGVGFyaUZ3NWxxR3pIMG9yazlqeVhGVzlPRmZHblBSbnZ4STZrWnFZZzBLakRVbHR3R3huNDhldjNmNnk2dEt0RWlXU3ZFdkdjS3A3dDdKLWRUS2NZMTVYTWxRVVBCNXlGdi1oakdFQzN6RURZM2Q3RFJlb1JEc2doZzZOQWEzdWFqYlRCXzU2c1N2OWd2TFZCYWVyVHl3YzhBRHlubVFEdw?oc=5" target="_blank" rel="noopener noreferrer"><h3>India-US trade deal to boost Gujarat’s marine exports: 17% tariff eases trade uncertainty and opens growth ...</h3></a>
+        
+        <div class="meta">Bhaskar English · <time datetime="2026-12-16T02:20:37.000Z">Wed 16 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="india and eu to sign landmark free trade deal on december 16, cutting tariffs on 99% of indian exports dw.com ">
+        <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXpnZXBCOGdWakpLNkxBWXNITGlNYVhVZnVSNm5qdmp1Rk9KYW10cU1RVGhWeTZoV1ltNnYyWXA0OGdORlJyR1ZIRmdRWl8tVDBMamx4UVdVMS1Hd0JWbHFlMzU1czBHWi1TNE5Ednd5MmNGYnZvWnNjMDhLc2g5SkNCejFFYlN3VEZtbnVrcFRxRW440gGUAUFVX3lxTE9uMk52bGlGSmVaOWl5MlU4akRFdDhLZmc1T29pVXpGVWtOSVFUc1Y5bEVuZEs4TU4wRjFIaElSSU8tOTlnOFZxdEZ6N2tmaTY1bFoxSDRlZkIwbHlKMmNldXBvUS1YeHdIRHVHajViWDBYNjVXUEIxYXN1LTY3d1R0SDV2bHMzclQ3cmdMdXRyYTE1Z2E?oc=5" target="_blank" rel="noopener noreferrer"><h3>India and EU to sign landmark free trade deal on December 16, cutting tariffs on 99% of Indian exports</h3></a>
+        
+        <div class="meta">DW.com · <time datetime="2026-12-15T18:22:57.000Z">Tue 15 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="$48 bn, zero duty, 18% tariffs: decoding india’s preferential access under us trade deal the financial express ">
+        <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOVllpVVhvSU5HU3VTQ2VRVGhTTjh3SXFZWXpIckhvb0tac2ZuX09FWTc3YXlZYU9JV3dtbmRXbWRfd05rckNERmNhQ1cxR1F4S2JoX1FYOEp1aG5QLTZmMWdOZ1Z5b2JIV25DdldTeGxKMVVTaXlncEhCSlI5bDNlRmd5Y1ByMDJTUFBmcUhjUjRsWFBRQTg0SzRZYVQ5dWo1MVp3djVxdDUyZEJmeUV1YkdRbjhsQdIBvAFBVV95cUxQc0pGR0JjeWVCRTUwRS1pdFZSTHBVMVJHekVfdE8zRXpTQWYwdFg0aTY0Y2c2c0tMRTRNb3ZycnYtNGl2R25kUnE1V0FJZEJCMHZvYWNVYi1iVVRmREQ1Z0hpVVBGM1dvNzVZNk4wYTlvVks2dWhCYjRJcjEtaGM1WEN5UkNFRHR1aW5mNk5ybGEyd3dXc2FVNFhOWFFhSzRaOHUzSC11YVh3amxsV2p6ZWRabjMyQ3Fsd2J6ZQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>$48 bn, zero duty, 18% tariffs: Decoding India’s preferential access under US trade deal</h3></a>
+        
+        <div class="meta">The Financial Express · <time datetime="2026-12-15T13:07:53.000Z">Tue 15 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="us revokes iran oil sanctions waiver after tanker attacks in hormuz new age bd ">
+        <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxOMV8xV01RMVhSTV9KT1lGZkJLZ2RTUG9SWWRaRFpoMGdlWVZic3hibnlDS2ctX2JSZU5tNFh4RmhpRkpRSlBJZHZiUUJQVVc4VTc1eUVNV2tFY1pNcFdETFB3ZlZPWGFXcXFqaUliZ1kzaGhZX1V0dkxIVHJGekhuSg?oc=5" target="_blank" rel="noopener noreferrer"><h3>US revokes Iran oil sanctions waiver after tanker attacks in Hormuz</h3></a>
+        
+        <div class="meta">New Age BD · <time datetime="2026-12-17T04:01:27.000Z">Thu 17 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="mercuria loses court claim against ‘dow jones of shipping’ over hormuz losses financial times ">
+        <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ2JuZ29aSEE5UGlRVkd3QlpnMF9TVXpLMXE1UmpNLXBDSTQzMDc1NDdKU0UzUGJScnpJQldfenBuZUZDOXAzU1YxUDZjbEJEUUdOU0c1YThpdFhLQ2RQWkphYkstWlRDT2YxeGlmazB4QlpjWVFldWVLUEoxdHRENTc5M2U?oc=5" target="_blank" rel="noopener noreferrer"><h3>Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses</h3></a>
+        
+        <div class="meta">Financial Times · <time datetime="2026-12-15T17:00:25.000Z">Tue 15 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="video. mep hails eu-india trade deal as 'an important geopolitical moment' euronews.com ">
+        <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLWoxQXJBNS1MWi1ncU9lMTB4bF8xZDRUQkxBTksyRTRYU3dVdk9DeGZBd0lYeFFVOFd4akRncndEbTJYQ3lxN081VGRHSy1Xc0JPaUFNeFlFOUpFNEJOYnZJWDQxNmlaOXFjbnhLM2NyRG1SRVIzU18wMEtMb0JTamlUeEh2T3o5aEs4eHFzaGdsMy1ZVUxDNm0zVVRFMEVDMFNBOEJha2ZOYjg?oc=5" target="_blank" rel="noopener noreferrer"><h3>Video. MEP hails EU-India trade deal as 'an important geopolitical moment'</h3></a>
+        
+        <div class="meta">Euronews.com · <time datetime="2026-12-17T09:56:23.000Z">Thu 17 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="iran releases first footage of naval mines in strait of hormuz, warns shipping gulf news ">
+        <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTBNZnF1TC1hX29qcGJTZXBtM2EyMHc3SndiSk5CVDF0Y2VzcmpHOHZuYTRjMzJJMFFrWC0zSW1ReHlFaVZnbEx6X1pDc1FPMkZmSEVNWU5LeHZtd2poaDRUWXh6Vkl0bVI0NC1GQldlSG1Lc0twcFNPdmx0Zlhia1RYbUFVVlY3R2JPM3RXUDRacXZhX1ZwNFBhbUh2UUx2RGl1bFNVVnZGczJ6emtTWmViWkZEWFplUkh5cUN5WEc0aHPSAdYBQVVfeXFMUEM3ZGg3dmYtbFJmMW0yTDdZdEFBRHhrMDJ6RGxzQ0RkejBhYkVvNk41VTBuRG1RRzNBUlB4N2JFcW1oZkt4UWJ6TGxXMGdYRHlYeEdxVC1tRWJRMUhQRWE0VGt5cS1MTTdTLUl1Q3NtbkRpRDBOdmZubFF0SF9yZ1VLMk95LTlNeEQ5V2E0ZEFwdmJPTjZXY1N3YUNaUkVHUlRoaG9zQTJNTlhycU1oR013VDM4eHctaUxocHJ6LUw0MXYxblZGRThvVWJ5Sm1IbTZwbnRuUQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>Iran releases first footage of naval mines in Strait of Hormuz, warns shipping</h3></a>
+        
+        <div class="meta">Gulf News · <time datetime="2026-12-18T03:14:20.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="suez canal revenue projected to reach us$6.4 billion in 2026 as shipping lines return maritime gateway ">
+        <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY0owNnhCckpGdjZxcE1PNWRObFN3eVFUbVREcUNMWHQ3OTdNajB5UDVnbk5RbDVPc1BqWElrWUhjY0drZF9nanJpdjk1akNZZk1QQUVCNzlOWk1xQ290cHU0dDV5MVlwUVZDU3Z0S1Z0NkIxU3lPc3pzT3pHd0NBZmxmUUhmckNjSi04cmp2aDNsMXFON2ppVksyVFJldWJNX0RwWW5xeGZxdWpEakM0ZjlpVTRibkZf?oc=5" target="_blank" rel="noopener noreferrer"><h3>Suez Canal revenue projected to reach US$6.4 billion in 2026 as shipping lines return</h3></a>
+        
+        <div class="meta">Maritime Gateway · <time datetime="2026-12-18T00:40:00.000Z">Fri 18 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="resin">
+      <h2>Resin &amp; Raw Materials</h2>
+      <article class="story" data-s="resin" data-t="strait of hormuz closures and polymer price volatility lifted lyondellbasell (lyb) in q3 yahoo finance ">
+        <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOdm5rMmVDTVJET2M4cjI0em5ZWk4wNGJxc2o4dTZ6aWI5NGhYNmN5dGJIQ1hhY1F5Zl91SVZyeEcwZURpbEEzMWJQVVlGMm14VTBGVG5oVXlvcXVPY3dhenh5M3VPbVhXYmRIdTVXYmtqYjNzdUVsX0V4VlNiYXNwSGxVVFRmR2VNdHFJS1FZSmlpWHkxYUNtYmxCUFpuQnBaMkQw?oc=5" target="_blank" rel="noopener noreferrer"><h3>Strait of Hormuz Closures and Polymer Price Volatility Lifted LyondellBasell (LYB) in Q3</h3></a>
+        
+        <div class="meta">Yahoo Finance · <time datetime="2026-12-17T14:43:35.000Z">Thu 17 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="petrochemical news - uk imposes provisional anti-dumping measures of up to 48.16% on us lldpe imports polymerupdate ">
+        <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRSUtSNlE4eGFpZ21Db0Rrendsc05kNVBrLUV5TU1rZ3VZVmhuaFFxd0pnODc2TlVsOUZlVUR4bzdUaTRjUWJqc0c0X0NLRmQ1UndFRlEyUjRNY25DNnFr?oc=5" target="_blank" rel="noopener noreferrer"><h3>Petrochemical News - UK imposes provisional anti-dumping measures of up to 48.16% on US LLDPE imports</h3></a>
+        
+        <div class="meta">Polymerupdate · <time datetime="2026-12-17T12:54:07.000Z">Thu 17 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="polyethylene terephthalate sheet film market outlook points higher by 2035 as packaging demand supports expansion - news and statistics indexbox ">
+        <a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSU13SndNVnZpV1RYaVdaSXZRdE9hbkJmSXhjWjlFcWNQdnF5cVhWbWVhTGpiSWhzZ0M2WFdCZDZpTjJVSWJpOVZMTGhCYldiTXBUcmxFQUd0Zk12aHJ0eVNDVndyUGhhU2VlN2lCRmlYdlZxLVUxcnk1SlNWZWlJdm1KaXctYVVEN3JTUnpDckJLNmRGNWJpMFptNHBFU0Jxc09jWkNRYndUeFNQU2FIZkhVUTNuWWlYMF9HWWFJeUhhZkpOZVB5b3lndG1lMHg4bWtVN2lZTnczTElt?oc=5" target="_blank" rel="noopener noreferrer"><h3>Polyethylene Terephthalate Sheet Film Market Outlook Points Higher by 2035 as Packaging Demand Supports Expansion - News and Statistics</h3></a>
+        
+        <div class="meta">IndexBox · <time datetime="2026-12-17T12:31:12.000Z">Thu 17 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="polyethylene glycol (peg) market in italy: size, trends and forecast to 2035 indexbox ">
+        <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWQzQmhGSHRWbDY5eGktWmE2cU51OEtfalN2MDlkMTF6SFJVU1hSa2pMZXlpb0tmdE9ZOFZ2RjF0Qmt3a3UzSFc4QVpER19UdVYzRkdzMktNR0Z4SjMxa3loZVdhVWkwdEU2TFpEX09JLTY3RFdOZWk0ZkJyWXJlWUVKcTdKYnhRUGZ6TW9ZN3RsMll6OTJlY21aWFJkNHhONWhDaXlzYkdWUGJJUnBR?oc=5" target="_blank" rel="noopener noreferrer"><h3>Polyethylene Glycol (PEG) Market in Italy: Size, Trends and Forecast to 2035</h3></a>
+        
+        <div class="meta">IndexBox · <time datetime="2026-12-15T08:00:00.000Z">Tue 15 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="lyondellbasell texas plant fire shuts ethylene unit, spot prices climb (lyb) seeking alpha ">
+        <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0xyUTVhRTctS3daenpIUDdRNlFxNWJLX3hKWXlTSzM0SS1TZ3lrSElNdi12ZEZwTGd1SWVoSUpBTEhGWnBqTHluMHVRMUlIOGFhWElCZy1IcklBRFh5dEljQ3FTbUI1U1d1dFg2Nm1vMU5nOXRVLTQ2bWVtUjFJa0xTOW85WVdWSVhFTm4zc0RZcEFCRmhtX21uVnY3UFhGcldsZmZLby1jd3c?oc=5" target="_blank" rel="noopener noreferrer"><h3>LyondellBasell Texas plant fire shuts ethylene unit, spot prices climb (LYB)</h3></a>
+        
+        <div class="meta">Seeking Alpha · <time datetime="2026-12-16T20:48:05.000Z">Wed 16 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="regulation">
+      <h2>Regulation &amp; Policy</h2>
+      <article class="story" data-s="regulation" data-t="amcor encourages manufacturers to prepare for changes under 2027 plastic packaging tax reforms uk news group ">
+        <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMXl1ellHMFkzNm5zRWE2aF9ReHNlNGlOaVB1RGVndnNtWno4aEtxbm9pbXNEajNWZC1Bdzh2T1A3Y1hQcW9mLXU4ZFlMZHF5d1dYbmo0alhsWkNsY0VKZGhwWVZDUzR2aWphV2M4bjM5aldxaU1hdlR1Y1NKR2ptTjdaTDVhWDFrYnZncm1tVFFwVG16TEVvVFZYdW83Vmt4WXRNVDlQZW1Ya2FOZWZ0Y21odDJEbFZmbWJLQV9RQzNmVjg?oc=5" target="_blank" rel="noopener noreferrer"><h3>Amcor encourages manufacturers to prepare for changes under 2027 Plastic Packaging Tax reforms</h3></a>
+        
+        <div class="meta">UK News Group · <time datetime="2026-12-16T02:45:36.000Z">Wed 16 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="sustainability">
+      <h2>Recycling &amp; Sustainability</h2>
+      <article class="story" data-s="sustainability" data-t="eu circular economy act divides industry over recycled material demand and epr packaging insights ">
+        <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFZ4R1N1cTRGRW0yRUxETWlkU1JNeVJfaGFmbTZyZ0g4dHZDMWFMaS1VRjNYX2FNMTZzeG5fUUlESThiYnB3TXNqYnloZ0lERGtod2hOeUY2MVVWRkF3dWxaUVFFQ2ZVLTB5QTY4bHpQbVRpQXhPTThCa0xEMDZScTNLT29KajFzZmgyRXhzUVNpemxTa0xZTFF0QQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>EU Circular Economy Act divides industry over recycled material demand and EPR</h3></a>
+        
+        <div class="meta">Packaging Insights · <time datetime="2026-12-16T16:34:44.000Z">Wed 16 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="supplyChain">
+      <h2>Logistics &amp; Shipping</h2>
+      <article class="story" data-s="supplyChain" data-t="global container fleet to expand 25% by 2028 as record deliveries and suez return threaten freight rates maritime gateway ">
+        <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWWwtbkdzWGY2VTN0bERpSEd4cjNhTDJaMWNZMDlnaUpjbGFnWWl2MW9lY042OWpCSS1hcHFzamNiaml5c0NoWUJHdUpvRk1qYkNQVloyNTIzS1hYMFpBREtxTmUzR2xLeGZBbENKTnFOY0h5WFNjWDBTTy0ydEpMcU9WdmlXV0dXZndmVFhwdTBDNVhwU19IY01wcVA3RDV6UUUwZEw1YVdZRTdlRFFuN0ptSWtVNk9ZLXVQV2lJZno1TkJncHFyUW94UUh1QjlPdXc?oc=5" target="_blank" rel="noopener noreferrer"><h3>Global container fleet to expand 25% by 2028 as record deliveries and Suez return threaten freight rates</h3></a>
+        
+        <div class="meta">Maritime Gateway · <time datetime="2026-12-18T00:36:00.000Z">Fri 18 Dec</time></div>
+      </article>
+    </section>
+    </main>
+  </div>
+  <footer>Headlines picked automatically each morning from public news feeds. Every story links to the original publisher.<br>Built 18 Dec 2026, 06:16 UK time.</footer>
+</div>
+<script>
+(() => {
+  const chips = [...document.querySelectorAll(".chip")], q = document.querySelector("input[type=search]");
+  let f = "all";
+  const apply = () => {
+    const term = q.value.trim().toLowerCase();
+    document.querySelectorAll(".story").forEach(a => a.classList.toggle("hide", (f !== "all" && a.dataset.s !== f) || (term && !a.dataset.t.includes(term) && !a.querySelector("h3").textContent.toLowerCase().includes(term))));
+    document.querySelectorAll("main section").forEach(s => s.classList.toggle("hide", !s.querySelector(".story:not(.hide)")));
+  };
+  chips.forEach(c => c.onclick = () => { f = c.dataset.f; chips.forEach(x => x.classList.toggle("on", x === c)); apply(); window.scrollTo({ top: document.querySelector(".bar").offsetTop, behavior: "smooth" }); });
+  q.oninput = apply;
+})();
+</script>
+</body>
+</html>
