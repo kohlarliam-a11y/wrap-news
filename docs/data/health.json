@@ -1,8 +1,8 @@
 {
- "builtAt": "2026-12-19T06:09:29.424Z",
+ "builtAt": "2026-12-20T06:09:47.090Z",
  "health": [
   [
-   "Packaging Gateway",
+   "Packaging Dive",
    "10 items"
   ],
   [
@@ -10,12 +10,12 @@
    "30 items"
   ],
   [
-   "Packaging Dive",
+   "Packaging Gateway",
    "10 items"
   ],
   [
    "Packaging News",
-   "failed: HTTP 403"
+   "10 items"
   ],
   [
    "Plastics Today",
@@ -31,11 +31,11 @@
   ],
   [
    "\"stretch film\"",
-   "2 items"
+   "1 items"
   ],
   [
-   "The Loadstar",
-   "10 items"
+   "Splash247",
+   "failed: HTTP 415"
   ],
   [
    "\"load containment\" OR \"load securing\" OR \"pallet stability\"",
@@ -46,8 +46,12 @@
    "1 items"
   ],
   [
-   "Splash247",
+   "The Loadstar",
    "10 items"
+  ],
+  [
+   "Amcor Berry film",
+   "0 items"
   ],
   [
    "Trioplast OR \"Manuli Stretch\" OR \"Sigma Stretch\" OR Inteplast OR \"Paragon Films\"",
@@ -59,51 +63,43 @@
   ],
   [
    "polyethylene prices Europe",
-   "4 items"
-  ],
-  [
-   "Amcor Berry film",
-   "1 items"
+   "5 items"
   ],
   [
    "metallocene OR mLLDPE OR LLDPE film",
-   "6 items"
+   "4 items"
   ],
   [
    "Dow OR ExxonMobil OR Borealis OR SABIC OR LyondellBasell polyethylene",
-   "21 items"
-  ],
-  [
-   "\"film recycling\" OR \"PE film\" recycled",
-   "0 items"
-  ],
-  [
-   "\"plastic packaging tax\"",
-   "7 items"
-  ],
-  [
-   "Lantech OR Robopac OR \"stretch wrapper\" OR \"pallet wrapper\"",
-   "0 items"
+   "15 items"
   ],
   [
    "Reifenhäuser OR \"Windmöller\" OR Colines OR \"cast film line\"",
    "0 items"
   ],
   [
+   "\"film recycling\" OR \"PE film\" recycled",
+   "0 items"
+  ],
+  [
+   "Lantech OR Robopac OR \"stretch wrapper\" OR \"pallet wrapper\"",
+   "0 items"
+  ],
+  [
    "\"load security\" OR \"load securing\" OR \"unsecured load\"",
-   "4 items"
+   "3 items"
+  ],
+  [
+   "\"plastic packaging tax\"",
+   "7 items"
   ],
   [
    "PPWR packaging recycled content",
-   "10 items"
+   "7 items"
   ],
   [
    "\"cargo damage\" OR \"container collapse\" OR \"load shift\"",
-   "1 items"
-  ],
-  [
-   "\"anti-dumping\" polyethylene OR \"plastic film\" OR \"stretch film\"",
-   "7 items"
+   "0 items"
   ],
   [
    "\"pallet network\" OR palletised freight",
@@ -111,35 +107,39 @@
   ],
   [
    "\"container shipping\" rates OR TEU",
-   "18 items"
+   "13 items"
+  ],
+  [
+   "\"anti-dumping\" polyethylene OR \"plastic film\" OR \"stretch film\"",
+   "4 items"
+  ],
+  [
+   "tariffs plastics OR packaging OR polyethylene",
+   "30 items"
   ],
   [
    "\"trade deal\" OR \"trade agreement\" UK OR EU",
    "100 items"
   ],
   [
-   "tariffs plastics OR packaging OR polyethylene",
-   "54 items"
-  ],
-  [
-   "\"stretch film\" Malaysia OR China OR Turkey OR India OR Vietnam",
-   "0 items"
-  ],
-  [
    "Scientex OR \"Thong Guan\" OR \"BP Plastics\"",
-   "4 items"
+   "1 items"
   ],
   [
    "polyethylene Asia OR \"Middle East\" prices OR exports",
    "1 items"
   ],
   [
-   "\"oil prices\" war OR OPEC",
-   "63 items"
+   "\"stretch film\" Malaysia OR China OR Turkey OR India OR Vietnam",
+   "0 items"
   ],
   [
    "sanctions oil OR petrochemicals",
-   "76 items"
+   "97 items"
+  ],
+  [
+   "\"oil prices\" war OR OPEC",
+   "82 items"
   ],
   [
    "\"Red Sea\" OR Suez OR Hormuz shipping",
@@ -147,11 +147,11 @@
   ],
   [
    "Braskem OR Petrobras polyethylene",
-   "6 items"
+   "9 items"
   ],
   [
    "Petkim OR Sinopec OR \"Petronas Chemicals\" OR Borouge OR Sipchem",
-   "41 items"
+   "32 items"
   ]
  ]
 }

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140f" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Daily Wrap">
+<title>Daily Wrap · Sat 19 Dec</title>
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon.png">
+<style>
+:root{--bg:#f6f1e7;--ink:#1d1b17;--muted:#6d665a;--rule:#d9d0bf;--card:#fffdf8;--accent:#d98e2b;--green:#00c446}
+@media (prefers-color-scheme:dark){:root{--bg:#16140f;--ink:#ece6da;--muted:#a39a8a;--rule:#38332a;--card:#1f1c16}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 60px}
+header{text-align:center;padding:28px 0 14px;border-bottom:3px double var(--rule)}
+header .mast{font:italic 700 clamp(38px,9vw,64px)/1 "Playfair Display",Georgia,"Times New Roman",serif;letter-spacing:-.5px;margin:0}
+header .mast b{color:var(--green)}
+header .mono{display:block;margin:0 auto 10px;height:52px;width:auto}
+header .sub{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);margin-top:12px;text-transform:uppercase;letter-spacing:.08em;flex-wrap:wrap}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 13px;font:600 14px/1 inherit;cursor:pointer}
+.chip span{color:var(--muted);font-weight:500}.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}.chip.on span{color:#fff}
+input[type=search]{width:100%;margin-top:10px;padding:9px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-family:inherit;font-size:16px}
+.grid{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1fr) 300px}aside{position:sticky;top:120px;align-self:start}}
+h2{font-family:inherit;font-size:12px;line-height:1.2;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:26px 0 6px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+section:first-child h2{margin-top:6px}
+.story{padding:14px 0;border-bottom:1px solid var(--rule)}
+.story a{color:inherit;text-decoration:none}.story a:hover h3{text-decoration:underline;text-decoration-color:var(--accent)}
+.story h3{font:600 20px/1.25 Georgia,"Times New Roman",serif;margin:0 0 6px}
+.story.lead h3{font-size:clamp(24px,5vw,32px);font-weight:700}
+.story p{margin:0 0 6px;color:var(--muted);font-size:15px}
+.meta{font-size:13px;color:var(--muted);font-weight:600}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:4px 16px 14px;margin-bottom:16px}
+.box h2{margin-top:12px}
+.topics,.cal,.past{list-style:none;margin:0;padding:0}
+.topics li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.topics li:last-child{border:0}.topics b{color:var(--accent)}
+.cal li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule)}.cal li:last-child{border:0}
+.cal .date{flex:none;width:48px;text-align:center;border-radius:9px;background:var(--bg);padding:4px 0;line-height:1.1}
+.cal .date b{display:block;font-size:11px;text-transform:uppercase;color:var(--accent)}.cal .date span{display:block;font-size:19px;font-weight:700}.cal .date i{font-size:10px;color:var(--muted);font-style:normal}
+.cal strong{font-size:14px}.cal p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.past li{padding:5px 0;font-size:15px}.past a{color:var(--ink)}.past span{color:var(--muted);font-size:13px}
+.note{font-size:12px;color:var(--muted);margin:8px 0 0}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+footer{margin-top:36px;font-size:12px;color:var(--muted);text-align:center;line-height:1.6}
+.hide{display:none!important}
+.back{display:inline-block;margin-top:14px;color:var(--accent);font-weight:600;text-decoration:none}
+.tabs{display:flex;justify-content:center;gap:6px;margin-top:14px}
+.tabs a{padding:7px 18px;border-radius:999px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;border:1px solid var(--rule);background:var(--card)}
+.tabs a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="mono" src="../icon.svg" alt="" width="120" height="62">
+    <p class="mast">Daily <b>Wrap</b></p>
+    <div class="sub"><span>Saturday, 19 December 2026</span><span>20 stories</span><span>Stretch film and the world around it</span></div>
+    <a class="back" href="../index.html">← Today's edition</a>
+  </header>
+  <div class="bar">
+    <div class="chips"><button class="chip on" data-f="all">All</button><button class="chip" data-f="world">World <span>13</span></button><button class="chip" data-f="resin">Resin <span>3</span></button><button class="chip" data-f="regulation">Rules <span>2</span></button><button class="chip" data-f="supplyChain">Logistics <span>2</span></button></div>
+    <input type="search" placeholder="Search this edition" aria-label="Search this edition">
+  </div>
+  <div class="grid">
+    <main>
+    <section data-s="world">
+      <h2>World &amp; Trade</h2>
+      <article class="story lead" data-s="world" data-t="eight nations call for end to attacks on shipping in black sea, hormuz and red sea arab news pk ">
+        <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQekJ5RHY3N1FUelVJaExYZHNPTGxkUHhJcklsWmFkX0JvclItazk0YmkxdDl3VS1tUG16UDkzaXE1Y0F1YTRvclpVbXl3ZmNUZUdGM3BEUXR2RWp3VWstLXNhbGZVajJqVnRKaGM5ZFY0XzM2LVFFZzIzanZWbmk0bGE1S29EZk9QeHd0UXhqNWVvM3pLR0RLNmJYMWdrVTg2ZVJOWFRSMEZOLUtzZmlwd2JSel9TQ0FOWmNPa3hhMA?oc=5" target="_blank" rel="noopener noreferrer"><h3>Eight nations call for end to attacks on shipping in Black Sea, Hormuz and Red Sea</h3></a>
+        
+        <div class="meta">Arab News PK · <time datetime="2026-12-19T00:57:13.000Z">Sat 19 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="berlin talks to address shipping threats in black sea, hormuz and red sea marine link ">
+        <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNQjRNSzJPUmZyMkk2N1dNT250bHBRdGU3eTF0cGl6aTNJcENNb1ZiOGl2c0R2RTU2N0VKWlpHcVN3QUxWRUVvZ1ZaQXR1WnZmaXVobWE4NXFCTzlqeEw4clVlOFRBMTZDbGZWUHZlb0U0V2NGZ1MyRXNXRkw4anY3UlNzcS1wVU9nbm52XzRYcktUYVVXYUlYaE5MVHJzMmVISFdZTGY4akhmdUhVcmc?oc=5" target="_blank" rel="noopener noreferrer"><h3>Berlin talks to address shipping threats in Black Sea, Hormuz and Red Sea</h3></a>
+        
+        <div class="meta">Marine Link · <time datetime="2026-12-18T15:45:12.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="india’s trade deal cuts the tariff on eligible beer from the eu to 50% from 110% vinetur ">
+        <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOekl3TmdhS1NMUmp2Ql94S29WVlJja0JPcmRrWUdFeFZDRGJ3cmpXUXhNVFJieUhuQi1UVk93Slg2ZHYzcldvaUhkc3lVUUFvYXVCaXUzZWxTWnpfVlkyalg3UTdWdjJMZUFfVk82UnFHcDhsa2puNjN3bVVKWGpsVzJBVDFKWEJxazlZYjZZa1NpRDlhMjM2clRkMVhWSFVHRW45WG9BTDNYSGtpd1NGVmNLdTVhdEl3Yi1rdWtwdGlpZ9IBxwFBVV95cUxQNEFZMDEwdzhmQ3FTckRMZjY5emVpTDczUEsxZ1ZvdkMtckpLSEtnRmwxWHlrdjA2ZnZHVWU1Q3M1WWZKWTFCM3RNM2R5V0YxdGlyTjg4Q3BBZkxITDZ6N2cyb2llbjFWNWpERlJTd2R5M2d3WmFhMmRJOEx5dDZXRHFBZ2V5RHJHMVlrVktGZ1Rjc2hjcFFQSzAxaUs0NFBYckIySnRWQlJzZXRVQUR2YjFrNUdBcWR2blN6bUEwb2FIQ2xtbmpF?oc=5" target="_blank" rel="noopener noreferrer"><h3>India’s Trade Deal Cuts the Tariff on Eligible Beer From the EU to 50% From 110%</h3></a>
+        
+        <div class="meta">Vinetur · <time datetime="2026-12-18T17:04:58.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="eu, uk expected to agree two-year delay to post-brexit ev trade deal to avoid tariffs, sources say reuters ">
+        <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbFg2VmlmRjAwWERKQk5Eek5wczgtd1ppWG9zRmJzNWZ3WFhsSkU2ZFM4SVphb1JEV1FWbHpHcHJQeTNtU2dRc0plaE9jcWRXRWc2NFZzZzNvR2lCV0ZpR3JRT1NMMzdaQjdrZjV6a3BFZEJoODdlUy11MFFJWVEzdzhPMnhLR3M3cEVTN2NGMVZvTTB0LVNyMklER2FfYjZZX0U3dnpEQm9iLUoyMUIySDcxcjRqMHRFbHlKT1NmMS04bzJ3cWlmVUhCWWNnNUxkc3c?oc=5" target="_blank" rel="noopener noreferrer"><h3>EU, UK expected to agree two-year delay to post-Brexit EV trade deal to avoid tariffs, sources say</h3></a>
+        
+        <div class="meta">Reuters · <time datetime="2026-12-18T16:29:44.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="can india’s trade deals beat china’s export dominance? the tariff math explained the financial express ">
+        <a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxOS0Job21hN3NNR0FOTEhtU1FlNV9KZ210QmJiNW1SVFFoMHE0VDZKM1hYR1VfdFZQYnRZcnlKVWtCZ2hvVEhHVGRPenZQQXVqSFJWMnF3d0N3TnQzaXV3VDhhLVRmYVA3U2x1TnZ2OEhHeGNQam00WGpOeV9VY0dWR1hFSHR1a0JiRWhhMVlPVWZmaUpORDJ1RTlyM0hVN1laUC0yc1hVcXVnMU93N25HYmlWVFhaMExRM1J6RXIxc0I0YWdwcHR6bjFNVkJxOGvSAdYBQVVfeXFMUG1BbGFFUTR2VDNlY2RvSHhCNVdORGZkRXdkYWZ3RUdVdFhBVy1pZE9kSWFIaG1DSzU3S0VmMUFTZnE0ZE5xNlNMZ1c0RWlHci12WDZVanNYcURTWXlfX3pLUTRfRXhEc3NiVllrc0c3cEJlNGVSbmRPaWQ0Y2twczFnSWgzTDZiSElKZ21KNkdnQkI5emJEeWNJTFpiV1VSRk9nQ3lIbDNaNlZLS0ZQWm1yaGZqOEdvZWFiczJPcjJhUUNQWlF4d0ZBXzVZaWs5UXBCdjJrdw?oc=5" target="_blank" rel="noopener noreferrer"><h3>Can India’s trade deals beat China’s export dominance? The tariff math explained</h3></a>
+        
+        <div class="meta">The Financial Express · <time datetime="2026-12-18T15:40:19.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="eu-indonesia trade deal to eliminate raw shrimp duties, raise tariffs on prepared products undercurrent news ">
+        <a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPaEtqNlc1RmNuX0hyRTFMWEttRzQtSndxaC1LTHR6Uk9UR0FDYnJjbzRLZGNYbm1aU3hVX0NBUGE4Q3d6dGZiYVdLRnVqWEFwWEVNWWV3OFVVYkpyWkFVa0MteGVxbzk0eHFPay15ZG51WXhCdmlLSDRZSC1fRVFINXpkaWNNaVh5UkVmems0QUdBTEdIdTdnSlczN3hyQ25XeFZlVGF0dGlPYlczODFGTlFDUklxYk5vbDM4Z1FONWI3ZFNKZ0hGcXhCRERqX1U?oc=5" target="_blank" rel="noopener noreferrer"><h3>EU-Indonesia trade deal to eliminate raw shrimp duties, raise tariffs on prepared products</h3></a>
+        
+        <div class="meta">Undercurrent News · <time datetime="2026-12-18T12:16:00.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="eu-india free trade agreement signed with car tariff cuts, ev quotas the ev report ">
+        <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE01aDg0VU1YOG9ERExDcnYwa2hFeVFDMEUzZ2tqd0lxQml2MDAzTkhtQlE4UVVEVmJndHJXUGZVZE84U2gwUmxLZnowTUw4WEZaek4wN3R4SDVZLWNDdC1KX1NfeGhRdnE5OUhoMElVaGQzZw?oc=5" target="_blank" rel="noopener noreferrer"><h3>EU-India Free Trade Agreement Signed With Car Tariff Cuts, EV Quotas</h3></a>
+        
+        <div class="meta">The EV Report · <time datetime="2026-12-18T11:45:05.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="eu–australia trade deal promises tariff cuts but raises farmer protection concerns the brussels times ">
+        <a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxOblpUSEJ4aVI1UEpmMWNXNFJLdFlUSTBYVHlTcnlSXzFvbVdFZzBsWDRqMlVHTVdhNG9LLUdTU1BFUG9MbHE4V1NNZTBzcTVhNGVUR2tQWHV2b3JGNEgxcFhiNEVFY1pQY0dGZkpmRDBIR3Npd0ZzMjkxZnNNeWlLbm5WYkV5aHBvbE5xc1lHZGZJT3l4X3B4ZVZKcGtiODA3U3VheHpiM0FndDlRMVBtdm9UQW5HRDcxb0NqYkJPdmdzbThLMHJPUnpwcw?oc=5" target="_blank" rel="noopener noreferrer"><h3>EU–Australia trade deal promises tariff cuts but raises farmer protection concerns</h3></a>
+        
+        <div class="meta">The Brussels Times · <time datetime="2026-12-18T03:11:51.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="india, eu trade deal signed: key highlights, benefits and how tariffs would change after $25 trillion partnership livemint ">
+        <a href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZkkyR1RJc1FxQWZueU4zQW5JblBDamZXVk9vbkVMQjFTNks4aHdpT1JDbmp3dU1qcFplWldrdWl1RU5xOUM2a21rSVoxUUFwTDBXdldyZEhOVmFVNG4wT0JKS0JqaElrQXp5MmlYLTYtdzI1SnFtVXRlTXktYS00V0xWVDVUbGQxeFFYNXFWZ00tT1F5T0VHdTFTV3pIaDR5b2pQcnJvclQwVzNOZzdBRHFBYVlQRWlOZnNQZUpDc29uajFjX0pQZmw1cDFBNTc3U1BheU1ORXAtQ05JbGlwNUxaU1c1TFczQjNXU2VMRUJqSnRi?oc=5" target="_blank" rel="noopener noreferrer"><h3>India, EU trade deal signed: Key highlights, benefits and how tariffs would change after $25 trillion partnership</h3></a>
+        
+        <div class="meta">Livemint · <time datetime="2026-12-17T04:10:37.000Z">Thu 17 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="hormuz shipping comes under at least 200 attacks since iran war the express tribune ">
+        <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzJXNUV2bmJZdTVHbWxHRE9fVkxwbkpSQ1J2U19MWjBpUkJDV2VOc3VkVF9oRUQtczFGRFRYQ0tUaEpjSFlzWXNLSUhpeTItelJmMXlWeXpLMnBySFBMeU5PeUtjQXBJV0ROZXdiVEdWNFdNeG1zWFJuSjgzQXNMRXVGTnJZSlVITGVtRE1majdLbmRTX0tkX01BMFJRY3lCRnc?oc=5" target="_blank" rel="noopener noreferrer"><h3>Hormuz shipping comes under at least 200 attacks since Iran war</h3></a>
+        
+        <div class="meta">The Express Tribune · <time datetime="2026-12-19T04:47:11.000Z">Sat 19 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="blockade smashed: iran-linked sanctioned ship transits hormuz successfully despite u.s. curbs the times of india ">
+        <a href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdlNMSE9YQktxZHJ6dU1BTVZ5YXd6N1A1LVZNTk5EbXliNW54XzgzNzBFd3pfZXFzZ3lkb0JSODAyeTlBcHhabFc4WDZRZXpyNEYwZzlfSUVTMm9tLTc4bldvSnY4OG1sQklWWGxFemlKR2ZIOGozWk9hYk1qbUtZaGhpM3p6RkFFc0VVc3l1UmhTMk5zMkc5bGw3aFlYVENtbk1sMUZZU2VHTDlJTjBadWVTajQtZ29lRXZ5OHFCWWZpVnlDVWxIMWZmdGlSbHNqLTB5Q0xpTGxkUllSVFU1ckp0andNYWN1SkV3MlBwVWJGbVp5V2fSAfsBQVVfeXFMTjRzM25oWURGYTRzUWZEOTRDb3NOSUVjVjU0bWhEOVh2WkdGS3pTUmxKT2dDLTlQbk03WTRBQ25YT2Zocm5Sa3NDYl95TkdhOTN3YWJ6TjVXa0FlcE1LRFVSWS1sVnVQQUdsbEpyZzd1bDc1VHl6NVF1QzZkZGVKUzN0TktyVHFzdnl1X3hqbXdsQlYxcHZXbE9xTXNYeG9ybl9tZEhnY3lVREN3RjV1Q1E4cEV0RU9XbFVacHp5eDg4QnRrdlQ5QlFnWVB4YkZxbDJNMEg5eUhrQXJ4SU9qdXlwc1o5UEE3SjRyWmNKRWFzQ2RkdXBXQ1lmUGM?oc=5" target="_blank" rel="noopener noreferrer"><h3>BLOCKADE SMASHED: Iran-Linked Sanctioned Ship Transits Hormuz SUCCESSFULLY Despite U.S. Curbs</h3></a>
+        
+        <div class="meta">The Times of India · <time datetime="2026-12-18T18:36:02.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="at least 200 ship attacks in hormuz since start of war howl.link ">
+        <a href="https://news.google.com/rss/articles/CBMiO0FVX3lxTFBCRVhkWkQwb0dTbEJ6RzJtRUY5aHdQNW1KUWhrSVBmV016ZXZjVko1dTNGZ1F3aEgtRmNn?oc=5" target="_blank" rel="noopener noreferrer"><h3>At least 200 ship attacks in Hormuz since start of war</h3></a>
+        
+        <div class="meta">Howl.link · <time datetime="2026-12-19T05:31:03.000Z">Sat 19 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="hormuz war insurance costs rise after latest wave of attacks gcaptain ">
+        <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPRE1XT0xjOGlIMTNTOWd1anNFaV9FSHo0a0VrR2hHblkxUkIwRWNZczRUQVloZ1k1NDFIM1ZkSXpmNExZRTViNGJMZDZwS2NDQ25hc0lWQThVamZyU0lKQzZaNnpSUVBZd29yMXlnLXZlbUJGUmUyN2tERDVRR3VnYU9temcwa1dLdVE?oc=5" target="_blank" rel="noopener noreferrer"><h3>Hormuz War Insurance Costs Rise After Latest Wave of Attacks</h3></a>
+        
+        <div class="meta">gCaptain · <time datetime="2026-12-18T17:06:54.000Z">Fri 18 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="resin">
+      <h2>Resin &amp; Raw Materials</h2>
+      <article class="story" data-s="resin" data-t="sinopec shanghai petrochemical co ltd (sgjh.sg) seasonal returns chart yahoo finance uk ">
+        <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EVjV2YWg2NnhmMDM4VXNReTdIdThoUzAwWm9aZVp6aVJTdGlhZmUwVDZuOGROTDhMdzNIeTJldzNueEFsQ1ZIS0RLTFJIX19naS0tT1FKdUZuanhubUVOTlIta0M5UQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>Sinopec Shanghai Petrochemical Co Ltd (SGJH.SG) Seasonal returns chart</h3></a>
+        
+        <div class="meta">Yahoo Finance UK · <time datetime="2026-12-17T13:00:12.000Z">Thu 17 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="us polyethylene imports face guarantees solicitors journal ">
+        <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxObkt1NUgtM1kzUEhtYXdFWFZYUFpnQUJtQi03OVZib0xnVzByQktpSHJxaUozZnpUb1FKVjBhOHFWYmFTUmRPeHU2VGxibzJzTVV5VjlOSGNZMlM3eURLalBRNkdzTllMZU1QWUhrb0ljS3FsRXFjT0ZtMjRtQXFXUVk4OXFGeWU0Qm14X3ZlbEV3U0hWbGMxQ0lZN0tTLU1ZcjNUZXhLUXhoQQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>US polyethylene imports face guarantees</h3></a>
+        
+        <div class="meta">Solicitors Journal · <time datetime="2026-12-18T09:13:00.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="sinopec bought back 5.4 mln class h shares fo moomoo ">
+        <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUVxQ3N1Znk3dTFtNXdCQzBGdEVRUjFxSzJ1aXY2ZEZSc05Qc1h4NkVkdWJjTUpKYTRrT1hSNDI5TzFKWVRLNU1BZms0ZkNGNXNsQU13Q1hqaFhZRjI0WG85eGRDVDFTM0NBZHRJVWdnZmZXdENPZlQ2OTlWN0Yta1FiLUtoS2FYN3FESTBjcmI2aEZOR1E?oc=5" target="_blank" rel="noopener noreferrer"><h3>Sinopec Bought Back 5.4 Mln Class H Shares fo</h3></a>
+        
+        <div class="meta">Moomoo · <time datetime="2026-12-18T11:03:21.000Z">Fri 18 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="regulation">
+      <h2>Regulation &amp; Policy</h2>
+      <article class="story" data-s="regulation" data-t="blog series on sustainability and products: unpacking the packaging regulation (ppwr) stibbe ">
+        <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNcWZmMngwV3BBLS1HV05Lb0VEaS1icFBJVUVzVmgwV2FXRjFRQ3J4M2Y4VWVGbHB1Tld5S3lKUFRETGZxM25MdzlWYnMzY2lFRjdtaWFBMGs0bk5ZUC1jaFNnQUhTamNVU2xnZmxPcDBTdjQ3LTl1WmsyVDZJWDlCU1dMOS1lMExjaHlYNU81cl9wU3BzVWFITzh4U21JbHNfWlNKWncwU0VmOHN1Zk5XSFptUzJ5UQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>Blog series on sustainability and products: unpacking the packaging regulation (PPWR)</h3></a>
+        
+        <div class="meta">Stibbe · <time datetime="2026-12-18T16:17:38.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="regulation" data-t="how will the circular economy act affect the ppwr? packaging europe ">
+        <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPUkM0N2FZQk9JVTZldG1GRkpfRXNkXzZrd1A5V2F0T2NPbmZzX1RuZGNqMm03d0tyN2lhUUtUZVlDLUVXRDJja0JxQlFRc3pzU18xTEJTMVNoT09PdDlnbV90bHB6a0FGWlFjZGg4MXlDQkx1NTIxa0NZVUxjLWJKSUdMOHY5YUp5b2c?oc=5" target="_blank" rel="noopener noreferrer"><h3>How will the Circular Economy Act affect the PPWR?</h3></a>
+        
+        <div class="meta">Packaging Europe · <time datetime="2026-12-17T09:23:34.000Z">Thu 17 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="supplyChain">
+      <h2>Logistics &amp; Shipping</h2>
+      <article class="story" data-s="supplyChain" data-t="suez: traffic is on the rise and a reduction in freight rates is on the cards il sole 24 ore ">
+        <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPeS1jNkV0MWFUWjJ3YmFubjJCN1NnRlYySVNSRDZVRTNscEp6bTNZRFY0S3JjVDJ1YTlfTF9tU2hQQi1KaDNLMHI2bS1WNmdGMFBta1VRdnREUVhHZlQ4SE5YNE5kTEJZSkFLOWE1a19ENjYyYVNnUGJ3UnNVSGU0LWQ3eklWbGNEdXpEd2gzdVJ6MHI5X3Nzb0xVSkpvRVhnR1hV?oc=5" target="_blank" rel="noopener noreferrer"><h3>Suez: traffic is on the rise and a reduction in freight rates is on the cards</h3></a>
+        
+        <div class="meta">Il Sole 24 ORE · <time datetime="2026-12-18T07:36:02.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="supplyChain" data-t="eu-india trade deal: which cargo flows could reshape container shipping demand? container news ">
+        <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaEdWNDNSUUxEX2toVURHVm84a2pzdXhTMXhRQUt4cW1SdHJEZ0d5bG01MkctQ21qdVRDbWVMcUJmel9HRWRnQ1dLZklKZFdPLVlzRE9yb0EzNGZ1cFR2TFA1WFZscGw3aGxmdkk5YUo3cndaanEtNTdBTUZhUWR5cXRsUTZUTERZYkl2aF9fX1VPRVJsLVJiSnVYSU5rTGUxQ2wzeU1Eb2o?oc=5" target="_blank" rel="noopener noreferrer"><h3>EU-India trade deal: Which cargo flows could reshape container shipping demand?</h3></a>
+        
+        <div class="meta">Container News · <time datetime="2026-12-18T07:00:02.000Z">Fri 18 Dec</time></div>
+      </article>
+    </section>
+    </main>
+  </div>
+  <footer>Headlines picked automatically each morning from public news feeds. Every story links to the original publisher.<br>Built 19 Dec 2026, 06:09 UK time.</footer>
+</div>
+<script>
+(() => {
+  const chips = [...document.querySelectorAll(".chip")], q = document.querySelector("input[type=search]");
+  let f = "all";
+  const apply = () => {
+    const term = q.value.trim().toLowerCase();
+    document.querySelectorAll(".story").forEach(a => a.classList.toggle("hide", (f !== "all" && a.dataset.s !== f) || (term && !a.dataset.t.includes(term) && !a.querySelector("h3").textContent.toLowerCase().includes(term))));
+    document.querySelectorAll("main section").forEach(s => s.classList.toggle("hide", !s.querySelector(".story:not(.hide)")));
+  };
+  chips.forEach(c => c.onclick = () => { f = c.dataset.f; chips.forEach(x => x.classList.toggle("on", x === c)); apply(); window.scrollTo({ top: document.querySelector(".bar").offsetTop, behavior: "smooth" }); });
+  q.oninput = apply;
+})();
+</script>
+</body>
+</html>
