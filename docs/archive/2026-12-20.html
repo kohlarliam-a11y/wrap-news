@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140f" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Daily Wrap">
+<title>Daily Wrap · Sun 20 Dec</title>
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon.png">
+<style>
+:root{--bg:#f6f1e7;--ink:#1d1b17;--muted:#6d665a;--rule:#d9d0bf;--card:#fffdf8;--accent:#d98e2b;--green:#00c446}
+@media (prefers-color-scheme:dark){:root{--bg:#16140f;--ink:#ece6da;--muted:#a39a8a;--rule:#38332a;--card:#1f1c16}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 60px}
+header{text-align:center;padding:28px 0 14px;border-bottom:3px double var(--rule)}
+header .mast{font:italic 700 clamp(38px,9vw,64px)/1 "Playfair Display",Georgia,"Times New Roman",serif;letter-spacing:-.5px;margin:0}
+header .mast b{color:var(--green)}
+header .mono{display:block;margin:0 auto 10px;height:52px;width:auto}
+header .sub{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);margin-top:12px;text-transform:uppercase;letter-spacing:.08em;flex-wrap:wrap}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 13px;font:600 14px/1 inherit;cursor:pointer}
+.chip span{color:var(--muted);font-weight:500}.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}.chip.on span{color:#fff}
+input[type=search]{width:100%;margin-top:10px;padding:9px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-family:inherit;font-size:16px}
+.grid{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1fr) 300px}aside{position:sticky;top:120px;align-self:start}}
+h2{font-family:inherit;font-size:12px;line-height:1.2;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:26px 0 6px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+section:first-child h2{margin-top:6px}
+.story{padding:14px 0;border-bottom:1px solid var(--rule)}
+.story a{color:inherit;text-decoration:none}.story a:hover h3{text-decoration:underline;text-decoration-color:var(--accent)}
+.story h3{font:600 20px/1.25 Georgia,"Times New Roman",serif;margin:0 0 6px}
+.story.lead h3{font-size:clamp(24px,5vw,32px);font-weight:700}
+.story p{margin:0 0 6px;color:var(--muted);font-size:15px}
+.meta{font-size:13px;color:var(--muted);font-weight:600}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:4px 16px 14px;margin-bottom:16px}
+.box h2{margin-top:12px}
+.topics,.cal,.past{list-style:none;margin:0;padding:0}
+.topics li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.topics li:last-child{border:0}.topics b{color:var(--accent)}
+.cal li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule)}.cal li:last-child{border:0}
+.cal .date{flex:none;width:48px;text-align:center;border-radius:9px;background:var(--bg);padding:4px 0;line-height:1.1}
+.cal .date b{display:block;font-size:11px;text-transform:uppercase;color:var(--accent)}.cal .date span{display:block;font-size:19px;font-weight:700}.cal .date i{font-size:10px;color:var(--muted);font-style:normal}
+.cal strong{font-size:14px}.cal p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.past li{padding:5px 0;font-size:15px}.past a{color:var(--ink)}.past span{color:var(--muted);font-size:13px}
+.note{font-size:12px;color:var(--muted);margin:8px 0 0}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+footer{margin-top:36px;font-size:12px;color:var(--muted);text-align:center;line-height:1.6}
+.hide{display:none!important}
+.back{display:inline-block;margin-top:14px;color:var(--accent);font-weight:600;text-decoration:none}
+.tabs{display:flex;justify-content:center;gap:6px;margin-top:14px}
+.tabs a{padding:7px 18px;border-radius:999px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;border:1px solid var(--rule);background:var(--card)}
+.tabs a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="mono" src="../icon.svg" alt="" width="120" height="62">
+    <p class="mast">Daily <b>Wrap</b></p>
+    <div class="sub"><span>Sunday, 20 December 2026</span><span>20 stories</span><span>Stretch film and the world around it</span></div>
+    <a class="back" href="../index.html">← Today's edition</a>
+  </header>
+  <div class="bar">
+    <div class="chips"><button class="chip on" data-f="all">All</button><button class="chip" data-f="world">World <span>12</span></button><button class="chip" data-f="resin">Resin <span>7</span></button><button class="chip" data-f="regulation">Rules <span>1</span></button></div>
+    <input type="search" placeholder="Search this edition" aria-label="Search this edition">
+  </div>
+  <div class="grid">
+    <main>
+    <section data-s="world">
+      <h2>World &amp; Trade</h2>
+      <article class="story lead" data-s="world" data-t="canada slaps retaliatory tariffs on us goods worth $20 billion as trade war intensifies dd news ">
+        <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ0V3d2U5SHFrcTBaaUFSTHJHQ2FnWFlmVEJJWXZhZUJ2alhka3dnbTFpN3dJN1pMUTVSZ2hmbFJXVUJNOWZIWXJZNGt6WFZLTm1KbFlob3JJd0xsY1BjREJOZmdZOU91c0E2M1U3MXlqdHYwTWpVX3BmU1BMYmQwc2JUczlDeHZOaDBNMVhna1FSZEpCZFAzd3RGSndBZVppbkJlSnVablRWSk9kWUxPZHdB?oc=5" target="_blank" rel="noopener noreferrer"><h3>Canada slaps retaliatory tariffs on US goods worth $20 billion as trade war intensifies</h3></a>
+        
+        <div class="meta">DD News · <time datetime="2026-12-20T04:02:01.000Z">Sun 20 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="partnership over pressure: why the eu-india trade deal succeeds where us tariffs fail the hans india ">
+        <a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU05kTEZsMXhsd1Uzb2lVT2tIZE9YRWlsbHNpbGR5S0x2TTFnSm1pNmlZRUVRNUR1VzRqOE1jVkltXzdSdi1PY0JJY0VCN1lMNTZYaDJGNkMwRVhTdm9MZHFJNXg1WHFxTjdwSEg1Q0JyTGdOTlRqV2VRZTkyWFlSeWJKMEZDVktTaUYtNWdUY0JWbE11UXR5RlVYZXJDTTRkTF9SdmtER0h0d0VTSW5uczFEejhNbGsxWVZMVFFzVHdMMXZabURZWGE3S1pwdjZoSWgydzgzRGJzX3JHeGhQak1B0gHnAUFVX3lxTFB4VkFud1VVc05BM29kbURiZmtMc3BtYTA2eC1qNVZyMDhTb1k2UjZDd3ZDN3VRN201bDNkU1U1OGU3Wjg5QTY3RGlRVXk3UEVIMC1UbUFncFMtMGpGTE5CeFFEN3pGVXBhUlFzM3l2Rm9TaWRtVHZSbFZmbkFrTGxfdWFsNzl2VFNLZ3hrU0lxWll0c2RZYW9yYkJDLUZyYUpQQzZGQm02Q3RQa1d5aGVaMkJtQUVYaWJpLTBXNmRVQlkyNFlzYXlmVG5zU2J6NmtETEx0VzdnejJENVpYay1laFJPckNhQQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>Partnership over pressure: Why the EU-India trade deal succeeds where US tariffs fail</h3></a>
+        
+        <div class="meta">The Hans India · <time datetime="2026-12-19T23:30:29.000Z">Sat 19 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="canada clinches india trade deal with farm tariff concessions, investment pledges the daily star ">
+        <a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTWtOWGZOYktmUm5UcFRDTlBSSkptNEFnYWRNLTJseEhwclJ0TUM1T3N0SjBHSk5aV1ZrTXdXZC04dlgzZFlxSXN1V1FybGhVbE1UY2xMNEgwcFFBYTRKZndObWoydERUaXhLOUZOSHFySGpua1BFVDhHb1Q0M3ZmTGFyZkZxWjlKdzN3OXlER1YzTzgxZ1hQWkM4OHFhT3lBYmtJTElSa211YUZPRDcxcjN6b3RDVjlXMFhwcmtuZHN5N3lOUklULWwxN1Z0RWMtQUYxRE1Uak0?oc=5" target="_blank" rel="noopener noreferrer"><h3>Canada clinches India trade deal with farm tariff concessions, investment pledges</h3></a>
+        
+        <div class="meta">The Daily Star · <time datetime="2026-12-19T15:53:38.000Z">Sat 19 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="news: eight countries call for secure navigation through #bab_al_mandeb amid #red_sea tensions the ministers warned that disruptions to maritime routes threaten global supply chains and the movement of energy, fertilizer and food, with consequences for vulnerable populations both within the region and beyond. they also welcomed the role of the council of #arab and #african states bordering the red sea and gulf of aden, alongside existing maritime security arrangements, including the european union’s #eunavfor #aspides operation, the saudi-led multinational maritime defense coalition and the proposed multinational military mission in the #strait_of_hormuz. click the link in the comments section facebook ">
+        <a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNFY5YTZLY0oyVG14bDNHaU0zSk1XRWZjUlBJbmlEeDlEMkxNZTBtUWZNSWxWS3loa2lwejRlX2JUdkRXRlVsMUVfU0d2MERqZ2V0SlhmNkJBam1zNTVUQ3pFbml3OWZTRm1TamVBbFEwX0F1VVMzVjhLTThWVDlRZ3ZZMkJsZVFzZVZBVmd4aG9vVHc2SjRwdW9pVUt5QzUxS1dCbG9JU0lLOEJEbjIxV0t3SXNVRS14QXo1bHJ5YVFWZEgwOEtPR0RHMGFxQkVUR1dWZ3Azc0VEZGQtV1MwZg?oc=5" target="_blank" rel="noopener noreferrer"><h3>News: Eight countries call for secure navigation through #Bab_al_Mandeb amid #Red_Sea tensions The ministers warned that disruptions to maritime routes threaten global supply chains and the movement of energy, fertilizer and food, with consequences for vulnerable populations both within the region and beyond. They also welcomed the role of the Council of #Arab and #African States bordering the Red Sea and Gulf of Aden, alongside existing maritime security arrangements, including the European Union’s #EUNAVFOR #ASPIDES operation, the Saudi-led Multinational Maritime Defense Coalition and the proposed Multinational Military Mission in the #Strait_of_Hormuz. Click the link in the comments section</h3></a>
+        
+        <div class="meta">Facebook · <time datetime="2026-12-19T10:47:49.000Z">Sat 19 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="us to zero out tariffs on uk pharma under trade deal new age bd ">
+        <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9WMGMySm5CYnkwN3cySFFuV3NwNC1nOFZhd001bGExeEw1U0c1SkRXa2pzOTk1Vml4Q3pJeWpiS182WTBOR0Z0XzBySDltdFFnZTdsQkF5cUZlRjg3MldZVFZqOVRDZEpIUkl3?oc=5" target="_blank" rel="noopener noreferrer"><h3>US to zero out tariffs on UK pharma under trade deal</h3></a>
+        
+        <div class="meta">New Age BD · <time datetime="2026-12-18T18:00:00.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="hormuz shipping faces 200 confirmed attacks since start of iran war the diplomatic insight ">
+        <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNeXlld21NVzhIV2RSZnJSemliTGk5a1lkZWhDelNWcE1YVGFKRHBPbHdweGlCRnVDanRfTFZmQjJsSVZFM2dCU0NaZVhUa1JheDlVWW5lbGNudnVNeXQ0QjlKQW9waWFUT1ZVVXphamVPTnhmTGJWZURKNlJleVI3R1pmRnN2YXVCaG1aRXBJQlQ5dw?oc=5" target="_blank" rel="noopener noreferrer"><h3>Hormuz Shipping Faces 200 Confirmed Attacks Since Start of Iran War</h3></a>
+        
+        <div class="meta">The Diplomatic Insight · <time datetime="2026-12-19T08:39:02.000Z">Sat 19 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="u.s. tightens iran oil sanctions as hormuz disruptions threaten gulf recovery primexbt ">
+        <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFRYeGRCcjZ2OC1FSXBtZ04wWkJqZXlCS3JYYVoxU2kzNl80TzdXYjBBR1F6R1Jqc2FFbXF2elJvbEQxN2VNUTM0RndQV18zWi1YRkxRUUVYaXA1WkZhampFam0yMGJ5dWJwRk5pTExEcGxsc2xtQnA1c29RZ254X0xVQ3h1blBXVEVPOFhQdXI3cXZCZ2IxblhmbkZPN0JRUV9OVUFR?oc=5" target="_blank" rel="noopener noreferrer"><h3>U.S. tightens Iran oil sanctions as Hormuz disruptions threaten Gulf recovery</h3></a>
+        
+        <div class="meta">PrimeXBT · <time datetime="2026-12-19T07:02:02.000Z">Sat 19 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="iran widens maritime war beyond strait of hormuz, targeting ships at anchor new york post ">
+        <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5" target="_blank" rel="noopener noreferrer"><h3>Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor</h3></a>
+        
+        <div class="meta">New York Post · <time datetime="2026-12-19T16:56:00.000Z">Sat 19 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="rubio claims hormuz shipping traffic recovered to 80% of normal levels roya news english ">
+        <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUm1zMVUtSWc1aV9UMmpDVnFrN0ZhOFlsWFp4bHdyUmpVbm0xbnZOM05kQlVhREFYUzdYT09RZWZYSTYyekF2LXNLbm5na0RuemVzQVFTWEtLOTNCeHNYZVBkdVpEcFA2LTNYc240TXZGQXFLTGx1TmRRRTR5VHhnMXFYcGVfTTdpdGZVeGlsRVhnc2dCOE1UQlhPbmhFTmlOTGZFTEh1ZHdjdw?oc=5" target="_blank" rel="noopener noreferrer"><h3>Rubio claims Hormuz shipping traffic recovered to 80% of normal levels</h3></a>
+        
+        <div class="meta">Roya News English · <time datetime="2026-12-20T04:25:06.000Z">Sun 20 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="saudi port threat puts red sea shipping costs in focus ceoworld magazine ">
+        <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxOb0lBYXBocEFwYlhKZ05nVThraWZyTk53aF9WNVpkOEpickZ4dEN4YV9yQVRuUTFMLUNOdk01QXREZ1NpNXZBN3lKbTdiM0tNQ21NMkVhbzZQWXlBSFRvczRMaTBVelRzRVgtbzJVSW4zTEZianFOSDBnS0VrSUtDQnBzcXFKZnpnX09VMWZNRGo?oc=5" target="_blank" rel="noopener noreferrer"><h3>Saudi Port Threat Puts Red Sea Shipping Costs in Focus</h3></a>
+        
+        <div class="meta">CEOWORLD magazine · <time datetime="2026-12-20T03:10:34.000Z">Sun 20 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="iran targets ship-to-ship transfers – can it drive down hormuz shipping? newscord ">
+        <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1uWHg0eFVPR0ZIRF9uWGpaT2ZUM0JuTUg3alZkejlIcUlaRU1ZQmphUFBWcVIxT2dEV3pLa2NvdFdZWVFBVGhHbEwwMjRQNk9fS3R6SGZ4WW5OQ2E1TzFlWUFxV1lDWVR2eUVUbmF0LUVxSUJxdDZER29DYW1CQVE?oc=5" target="_blank" rel="noopener noreferrer"><h3>Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?</h3></a>
+        
+        <div class="meta">NewsCord · <time datetime="2026-12-20T02:29:35.000Z">Sun 20 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="suez canal container ship traffic hits three-year high as shipping lines prepare wider return in 2027 sada elbalad english ">
+        <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxOY3NsYU1JQzVhcGZuOEUxc2J6Tmt0d0EtRUhIczROVlZoYzh2ZHM0cDF2QlFVRFNZcXpQaTl4c1hXRm54c01XLVZxaVZZbzNUUXE5TDNwYXNwXzF0RHZRUEdwcWxsR2Y1d203bDgzRktpeDRFNVRTekVEYjBaV0hLNlR6MUJNaWNLcTA0TXdrZU8xUk40b2tTdDZRSHJYbEM1c3R1S3lwQVV4YVVLRG5Rb3RrWmhtRTlaQkE?oc=5" target="_blank" rel="noopener noreferrer"><h3>Suez Canal Container Ship Traffic Hits Three-Year High as Shipping Lines Prepare Wider Return in 2027</h3></a>
+        
+        <div class="meta">Sada Elbalad English · <time datetime="2026-12-19T19:11:11.000Z">Sat 19 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="resin">
+      <h2>Resin &amp; Raw Materials</h2>
+      <article class="story" data-s="resin" data-t="low density polyethylene (ldpe) prices remain stable in brazil and mercosur while west coast of south america sees decline amid weak demand polymerupdate ">
+        <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE54bE9Kd0ZRbFRxTktIUkJsWFpXVUc3MGNEcF9yNEc3UlNIOHBDbkRJQlNpQzFSb1kwSDliUnFERWxka1BaMHdST1JPekRfM0NuYjl1bXJaT25XUDd6QXc4?oc=5" target="_blank" rel="noopener noreferrer"><h3>Low density polyethylene (LDPE) prices remain stable in Brazil and Mercosur while West Coast of South America sees decline amid weak demand</h3></a>
+        
+        <div class="meta">Polymerupdate · <time datetime="2026-12-18T12:01:37.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="sinopec bought back 5.4 million class h shares on dec 18, hkex filing tradingview ">
+        <a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLW1YYU5NVTNIbEVDTWdIcUthWDYybmpYd2pFUDNJc3JLTWpmd3pwazN1Z2htaU1uam1RcGtPVmd3NTFhSFVQRXpoOEVHSzhRN1B5dzhBamlOcUdaN0t2U01rVUZHM0xHSVd0blNXb3VPMUR1NE9FSlFQRlFZOVhIcm1sb1FxdTZlSzVOWWVVOFE0dTJJcmdfU0RRWjFKNmdobUNSYTQ1Z2kwZTlfYlZQY0xYRGJKV3pJR3RNUW9LWXJsLTBFdWlldlRvY2o0X2k2LXpoUw?oc=5" target="_blank" rel="noopener noreferrer"><h3>Sinopec Bought Back 5.4 Million Class H Shares On Dec 18, HKEX Filing</h3></a>
+        
+        <div class="meta">TradingView · <time datetime="2026-12-18T10:07:03.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="is resin price rebound altering the investment case for lyondellbasell stock? yahoo finance ">
+        <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQTHY1MGVwejhvdnNtM2M1c0NFZm5RTXBMOVZGbm9MQmM4aDBRTFRhNzM2WDdhVHhYazRpa3NvdGo5alkwNWRtSksxSmtTR282THNEWU83T0pyWkdZTWNQemM3blRycmtVU3haLWxSSjlUdks4SGQxYTFTOGhqbHhOZDVraU5ROFgxT0JiSXp3Nm1HTzNpd09fY3owX2Y1WU45MHVLUk5mZw?oc=5" target="_blank" rel="noopener noreferrer"><h3>Is Resin Price Rebound Altering The Investment Case For LyondellBasell Stock?</h3></a>
+        
+        <div class="meta">Yahoo Finance · <time datetime="2026-12-18T03:22:00.000Z">Fri 18 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="china’s ev penetration could reach 80% by 2030, sinopec researcher says energynow.com ">
+        <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOb0NVa05faFdsV1MtQ3ZjTXhmWlY4LVZLR1E2WklVMDJxTXIwRGRDNW0tWm9DUGp3NW0xNWk3N0w4QmdULVRYUG5ab3RXQ2gwaEY1S21Wc2N4andZc1NtTTlhb05CZmVBNWtXangxMm1tY29aYWxnNThwSmVKcW9nOU16Y3VMRlZNNlhTUUxTNTN5VnZGajMxcl9xYmVYQTZl?oc=5" target="_blank" rel="noopener noreferrer"><h3>China’s EV Penetration Could Reach 80% by 2030, Sinopec Researcher Says</h3></a>
+        
+        <div class="meta">EnergyNow.com · <time datetime="2026-12-17T22:55:47.000Z">Thu 17 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="honeywell and borouge expand ai push to transform global petrochemical operations chemanalyst ">
+        <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOaU5WODBkbXN4NEFpVmdSRmFXdlVCN1ZtNEJ6S05rMkhwUXhMSzJaWklXRE5jNzRGNmF1RUZiWF9ZT0NBWVM4Yi1kQUt1ZnZEd0pxMjIzRjlacEtaLXdmSlRRQk81WnlXR05JRU5OZXNPUFIxT3dPeGhZZjZmVjRJTUNTTW1JNG9hX1BzVkxoczdYalVYbEl5R3MwUDBHMFdJMER6MU5OdVEzdmxm?oc=5" target="_blank" rel="noopener noreferrer"><h3>Honeywell and Borouge Expand AI Push to Transform Global Petrochemical Operations</h3></a>
+        
+        <div class="meta">ChemAnalyst · <time datetime="2026-12-17T17:25:01.000Z">Thu 17 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="braskem expands its presence in the unsaturated polyester resins market with enhanced dcpd www.marketscreener.com ">
+        <a href="https://news.google.com/rss/articles/CBMiygJBVV95cUxPa0hKUjNYdVdrbWZHblFzODVteW9kaUZzeEJQY2lKV01PR2pzZVkydkxsTW9GZmptYnhTUkZCU1R2TXFJUmpOOWw2cUhpLUlhS25LUDVHblVPVENOcF9nWDdvNi1zWjhLZjNtOUlrNGpUVDZYMmFGVFcxSUlKbkRXY0RUUUdGb3JQVWNEbkFLTG1WazZ4azFDVEJtYXNLT2hYdHdKR20wV0Q4ZW1oYUVwNG8tYndZM3g5YVRDZDNTN1EtcExiM0tTb19DTzE1OVRnQlZrTlFQcW1wZjJwNDJibmdrTFBYcUpHSXlNajczaE5LSDFsVnEtOFB5SFJiME9tWWlaelBsT3lBMHc4RllaU0c0bU9EQy1RajJYQ0hvdDM3Y3NuTG1lXzRBU1ppUDNFTkw1WWdydmRvc1VFeTV2eWdBcDBPRUxFVVE?oc=5" target="_blank" rel="noopener noreferrer"><h3>Braskem Expands Its Presence in the Unsaturated Polyester Resins Market with Enhanced DCPD</h3></a>
+        
+        <div class="meta">www.marketscreener.com · <time datetime="2026-12-17T13:31:05.000Z">Thu 17 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="lyondellbasell texas plant fire pushes ethylene prices higher plastics news ">
+        <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5OVkRvMEFfMG5abl8wQjVhT1JfcHVTekFnY2c1SEhIYXdyVUdCaUU1OGd1YXJ6NnJza3Z2MXJFcWpIdlktWTdUWFVIT3BTZHA2d0QwRk5yNHJYNFpQRGhYZTU4MGl5aklGcWE5S1BBRWVYVHJXVWJ2b3dhSHlUQQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>LyondellBasell Texas plant fire pushes ethylene prices higher</h3></a>
+        
+        <div class="meta">Plastics News · <time datetime="2026-12-17T12:56:00.000Z">Thu 17 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="regulation">
+      <h2>Regulation &amp; Policy</h2>
+      <article class="story" data-s="regulation" data-t="sponsored article | multi-material packaging &amp; ppwr: design is the real challenge packaging news the ppwr sets the course for increasingly recyclable packaging, but many technical standards guiding its implementation are still evolving. for brands facing complex packaging challenges and evolving…">
+        <a href="https://www.packagingnews.co.uk/features/sponsored-article-multi-material-packaging-ppwr-design-is-the-real-challenge-18-12-2026" target="_blank" rel="noopener noreferrer"><h3>Sponsored Article | Multi-material packaging &amp; PPWR: Design is the real challenge</h3></a>
+        <p>The PPWR sets the course for increasingly recyclable packaging, but many technical standards guiding its implementation are still evolving. For brands facing complex packaging challenges and evolving…</p>
+        <div class="meta">Packaging News · <time datetime="2026-12-18T09:55:47.000Z">Fri 18 Dec</time></div>
+      </article>
+    </section>
+    </main>
+  </div>
+  <footer>Headlines picked automatically each morning from public news feeds. Every story links to the original publisher.<br>Built 20 Dec 2026, 06:09 UK time.</footer>
+</div>
+<script>
+(() => {
+  const chips = [...document.querySelectorAll(".chip")], q = document.querySelector("input[type=search]");
+  let f = "all";
+  const apply = () => {
+    const term = q.value.trim().toLowerCase();
+    document.querySelectorAll(".story").forEach(a => a.classList.toggle("hide", (f !== "all" && a.dataset.s !== f) || (term && !a.dataset.t.includes(term) && !a.querySelector("h3").textContent.toLowerCase().includes(term))));
+    document.querySelectorAll("main section").forEach(s => s.classList.toggle("hide", !s.querySelector(".story:not(.hide)")));
+  };
+  chips.forEach(c => c.onclick = () => { f = c.dataset.f; chips.forEach(x => x.classList.toggle("on", x === c)); apply(); window.scrollTo({ top: document.querySelector(".bar").offsetTop, behavior: "smooth" }); });
+  q.oninput = apply;
+})();
+</script>
+</body>
+</html>
