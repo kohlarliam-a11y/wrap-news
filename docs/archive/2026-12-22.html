@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140f" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Daily Wrap">
+<title>Daily Wrap · Tue 22 Dec</title>
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon.png">
+<style>
+:root{--bg:#f6f1e7;--ink:#1d1b17;--muted:#6d665a;--rule:#d9d0bf;--card:#fffdf8;--accent:#d98e2b;--green:#00c446}
+@media (prefers-color-scheme:dark){:root{--bg:#16140f;--ink:#ece6da;--muted:#a39a8a;--rule:#38332a;--card:#1f1c16}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 60px}
+header{text-align:center;padding:28px 0 14px;border-bottom:3px double var(--rule)}
+header .mast{font:italic 700 clamp(38px,9vw,64px)/1 "Playfair Display",Georgia,"Times New Roman",serif;letter-spacing:-.5px;margin:0}
+header .mast b{color:var(--green)}
+header .mono{display:block;margin:0 auto 10px;height:52px;width:auto}
+header .sub{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);margin-top:12px;text-transform:uppercase;letter-spacing:.08em;flex-wrap:wrap}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 13px;font:600 14px/1 inherit;cursor:pointer}
+.chip span{color:var(--muted);font-weight:500}.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}.chip.on span{color:#fff}
+input[type=search]{width:100%;margin-top:10px;padding:9px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-family:inherit;font-size:16px}
+.grid{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1fr) 300px}aside{position:sticky;top:120px;align-self:start}}
+h2{font-family:inherit;font-size:12px;line-height:1.2;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:26px 0 6px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+section:first-child h2{margin-top:6px}
+.story{padding:14px 0;border-bottom:1px solid var(--rule)}
+.story a{color:inherit;text-decoration:none}.story a:hover h3{text-decoration:underline;text-decoration-color:var(--accent)}
+.story h3{font:600 20px/1.25 Georgia,"Times New Roman",serif;margin:0 0 6px}
+.story.lead h3{font-size:clamp(24px,5vw,32px);font-weight:700}
+.story p{margin:0 0 6px;color:var(--muted);font-size:15px}
+.meta{font-size:13px;color:var(--muted);font-weight:600}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:4px 16px 14px;margin-bottom:16px}
+.box h2{margin-top:12px}
+.topics,.cal,.past{list-style:none;margin:0;padding:0}
+.topics li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.topics li:last-child{border:0}.topics b{color:var(--accent)}
+.cal li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule)}.cal li:last-child{border:0}
+.cal .date{flex:none;width:48px;text-align:center;border-radius:9px;background:var(--bg);padding:4px 0;line-height:1.1}
+.cal .date b{display:block;font-size:11px;text-transform:uppercase;color:var(--accent)}.cal .date span{display:block;font-size:19px;font-weight:700}.cal .date i{font-size:10px;color:var(--muted);font-style:normal}
+.cal strong{font-size:14px}.cal p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.past li{padding:5px 0;font-size:15px}.past a{color:var(--ink)}.past span{color:var(--muted);font-size:13px}
+.note{font-size:12px;color:var(--muted);margin:8px 0 0}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+footer{margin-top:36px;font-size:12px;color:var(--muted);text-align:center;line-height:1.6}
+.hide{display:none!important}
+.back{display:inline-block;margin-top:14px;color:var(--accent);font-weight:600;text-decoration:none}
+.tabs{display:flex;justify-content:center;gap:6px;margin-top:14px}
+.tabs a{padding:7px 18px;border-radius:999px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;border:1px solid var(--rule);background:var(--card)}
+.tabs a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="mono" src="../icon.svg" alt="" width="120" height="62">
+    <p class="mast">Daily <b>Wrap</b></p>
+    <div class="sub"><span>Tuesday, 22 December 2026</span><span>20 stories</span><span>Stretch film and the world around it</span></div>
+    <a class="back" href="../index.html">← Today's edition</a>
+  </header>
+  <div class="bar">
+    <div class="chips"><button class="chip on" data-f="all">All</button><button class="chip" data-f="industry">Film <span>1</span></button><button class="chip" data-f="world">World <span>8</span></button><button class="chip" data-f="resin">Resin <span>6</span></button><button class="chip" data-f="regulation">Rules <span>4</span></button><button class="chip" data-f="supplyChain">Logistics <span>1</span></button></div>
+    <input type="search" placeholder="Search this edition" aria-label="Search this edition">
+  </div>
+  <div class="grid">
+    <main>
+    <section data-s="industry">
+      <h2>Stretch &amp; Shrink Film</h2>
+      <article class="story lead" data-s="industry" data-t="tuosheng packaging highlights custom stretch film openpr.com ">
+        <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlFYd29qc0QyV2lBU0lVUVlUVVd5bFY1QkFxRzdlX1ZPR1B3SVplYWxwYzU1RVQ2WDhiM1NSWkFUa2FFcU1KcElDcmtrajk0eFhJUEpjTDhKVnFLSWJFZWpmbVFTOW9JcFE3ZzU2S3YxM3dHcU5iU2hES0pqWXJiNDlRWWFLamY1YWNMQ0VB?oc=5" target="_blank" rel="noopener noreferrer"><h3>Tuosheng Packaging Highlights Custom Stretch Film</h3></a>
+        
+        <div class="meta">openPR.com · <time datetime="2026-12-21T18:18:05.000Z">Mon 21 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="world">
+      <h2>World &amp; Trade</h2>
+      <article class="story" data-s="world" data-t="oil tops us$90 after hormuz ship strikes as hong kong bus fares and power tariffs rise in january international business times ">
+        <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE56eWhNSVBuM244VDB4aV9RZTVBTlBuRkRKMnNQa19SV2ZCS2lUR2R2V3BkME5rd2NDVEU4X1JiNTQ1RlZUVDV5eDc1VGJXRWJfZm5vVXRPVDVCbnNjR0F4T0MtaUxLX3JwelhpM052dw?oc=5" target="_blank" rel="noopener noreferrer"><h3>Oil tops US$90 after Hormuz ship strikes as Hong Kong bus fares and power tariffs rise in January</h3></a>
+        
+        <div class="meta">International Business Times · <time datetime="2026-12-21T23:12:41.000Z">Mon 21 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="india-eu trade deal caps apple imports and removes mango tariffs freshplaza ">
+        <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHh2UThjYVRGQzd0WjdubTM1TUFsNms2WHhjeFg1VW5GVF9mRnBHR1lMQnV1NTMyQmo5QkR3Q3ZCYkg3TUE1SVFzdE1nMjEyR1dnQk5wV09Kbl9yU3g1MF9vUnEzZkFNTmplY0wwZnpTcnJIVHlrbXpucjkyVlQzVlBYckc4emJmVFBGZWpOVEMtbW9pd1I5M1NqLXE2VTlEeHA5S1o2UmEtdnhUendoSHdiSVVyU2JJQ2gwWlNSNA?oc=5" target="_blank" rel="noopener noreferrer"><h3>India-EU trade deal caps apple imports and removes mango tariffs</h3></a>
+        
+        <div class="meta">FreshPlaza · <time datetime="2026-12-21T13:25:04.000Z">Mon 21 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="eu-india trade deal to cut tariffs on european food and drink exports foodbev media ">
+        <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTk0c2JScktTMkwwelVCVFVienczS0F0bEwxTTdJT0N1aWlRazFzanpDQnMwb3c1eWtodWs1UUhOdU1HQ3lNWEVjS0xCNDh4YlBnRWJIbkQ3c3QyTzI4aDVnNDA1TlI4RUdyQTd0Q3ZqZUJIMGUwTGtyUG1VMGVqR3J3X1MxT1RYTk5PT3FmZjJQOW5xRmdWNDRzSWFFbk0?oc=5" target="_blank" rel="noopener noreferrer"><h3>EU-India trade deal to cut tariffs on European food and drink exports</h3></a>
+        
+        <div class="meta">FoodBev Media · <time datetime="2026-12-21T11:22:36.000Z">Mon 21 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="india-eu trade agreement explained: tariffs, quotas and rules of origin business upturn ">
+        <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQcThtcXRMRTNBQ0JFanVpYllEVWdxcEhtamhDZG0wX1hkYlY3U1dVTTdCRFFvZHJ2aHI4OU5yY0ZRZklKOHhSVm90Qm9uZlppZVdyNzM0ZlZYNGk5NUUzUVlTLUZsb3BOcGlIaURpU3FVTGVHTW9sWmdjd1VnVnVmelU1c1NKaDF4aVU3TUZKWWY0d2lNZEhGbm5hcFdicGdSTWFtXzlHY2dyTXZvSHFOWVkwbWVPdGc?oc=5" target="_blank" rel="noopener noreferrer"><h3>India-EU trade agreement explained: tariffs, quotas and rules of origin</h3></a>
+        
+        <div class="meta">Business Upturn · <time datetime="2026-12-21T09:05:51.000Z">Mon 21 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="iran's war on shipping has spread beyond hormuz to djibouti qz.com ">
+        <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE9LUzRvVklNRWJiM1FVUFVvUGF6eFoxdXk1ZGtGTzY3Z1JIczVISEhvTXRMejFscHNVeU1mTURnZzM5TlEzTlYwT3kzR25rb1h2cVBEZkpZMFdOQ3FEanJQUTM1VFFDd2E1WVgxN3lwZlVxMmM?oc=5" target="_blank" rel="noopener noreferrer"><h3>Iran's war on shipping has spread beyond Hormuz to Djibouti</h3></a>
+        
+        <div class="meta">qz.com · <time datetime="2026-12-21T16:55:20.000Z">Mon 21 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="rubio says iran war is nowhere near resolution as hormuz shipping comes under fire outlook india ">
+        <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNUWZ5cjNrLVVxc2wwSngyOVdrWDBrcWxQMWJCTHM5VnV4b18tekpMaFlTRHI2OWdXUmVmMDJXOG1ZSi1TTlFZY0VLcFNJTnVMa2lIZlJLMWx6djhfWVI1cldKcnNCMEpxSVA2VkZPazB3aC1mOTNRZDBvMzJxa3BtNW1IQVBKOS14X0xYYk9GNVhpTFE5WWt3U9IBpgFBVV95cUxNeHF5aEFxZ0p2Y3pLSlY0REY0TnZLNWlzVkRrbWY2U3lUR1NUX0huMFBYRWg0VHYtb3JDVXNRdTFxc1R2ZDY5R0xFU2lZb25NWXlhRXJqZkpFQ2x0djE4UW9zRVZpcWpUWmRyNUdXUTBQeENwcnA1MWJNaDRMQkxTR3hyWEVfMzhLVU51UFRUQlIxZW1fN2t5UXNhck1xM0s4Ylp1VjhR?oc=5" target="_blank" rel="noopener noreferrer"><h3>Rubio Says Iran War Is Nowhere Near Resolution As Hormuz Shipping Comes Under Fire</h3></a>
+        
+        <div class="meta">Outlook India · <time datetime="2026-12-21T08:28:43.000Z">Mon 21 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="opec+ loses oil market sway in iran war as china gains influence energynow ">
+        <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNVnlLc29sdmNxeUowb3hoaDlSdDI1QWRERFZCOU0tSkVCU3c3SVZRMkVpczR0ckI5Zi00LUNlZkJsanl6LUNCQUxGNzJRMHBtb0pZMFdPU0htODZILVoyNjhucEItUWtzQVBjVm1sMFRnMVRtbl9SM01TYV9qS1hXYjVlUGlYOVV2WUtuVk9kd2xicjJTbm5vYQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>OPEC+ Loses Oil Market Sway in Iran War as China Gains Influence</h3></a>
+        
+        <div class="meta">EnergyNow · <time datetime="2026-12-21T22:14:25.000Z">Mon 21 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="suez canal expects us$6.4 billion in 2026 revenues as shipping traffic recovers container news ">
+        <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdzB4QmNuRXVkcFBmM3gwbXhjNzAwUm1CdUx4RVc2bHdLTzF3MW91cWtKQ2xvamVTSnp5M3Y1V1dGQzRCQUw5d1RTTzU2SVdJNzBiblpVMmpibTlKN214VEQ4MTZkMmgyMGFIUG90MGplRGs0OTdkMGlELXYyTXZIcXNiZGgtZDF0b2tfcl9xMTVsRm9zRUZSXzBrZjNXWVBjWmQ4Mk9XLTR0QQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>Suez Canal expects US$6.4 billion in 2026 revenues as shipping traffic recovers</h3></a>
+        
+        <div class="meta">Container News · <time datetime="2026-12-21T21:00:21.000Z">Mon 21 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="resin">
+      <h2>Resin &amp; Raw Materials</h2>
+      <article class="story" data-s="resin" data-t="petrochemical news - sinopec jingmen likely to resume production at group ii base oils unit polymerupdate ">
+        <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jSXFac0pXbUlBVmRENW1kcDRNWmkyV21LUG1mWjV3YnVZZHIxNnNBc19qei1JYnVUUjZkWExnbkhDX05sc0dRMV91QTlGY1c2dFowTWFDRzdBVnBTOW84?oc=5" target="_blank" rel="noopener noreferrer"><h3>Petrochemical News - Sinopec Jingmen likely to resume production at Group II base oils unit</h3></a>
+        
+        <div class="meta">Polymerupdate · <time datetime="2026-12-22T03:10:48.000Z">Tue 22 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="polyethylene, q4: what does 60 percent of europe want? quantisnow ">
+        <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPVEdCdGJodmRveDItbmtBdGZLQjNVUnN3amQ0OGtFcWhhdVYtUjRnb3RrcjdCMktxUmU5VHNOLW1Eb3lGQkdWVEVlV3V0SW1XWE1YZXNFc3l5Njc2QmphcEdZdkNSMGdOT0dXLVNrRndSaF91dG13ZDJ2b1l0QWxkRFh3bUdwMV9tNUxBbFVjMExncmU5MWJiV3RvU0p3bVlsQTRhaktPbFEtNGJCTEwybW01SWE?oc=5" target="_blank" rel="noopener noreferrer"><h3>Polyethylene, Q4: What Does 60 Percent of Europe Want?</h3></a>
+        
+        <div class="meta">Quantisnow · <time datetime="2026-12-21T08:39:32.000Z">Mon 21 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="weekly recap: braskem gets 30 days to submit restructuring plan and launches new resin grade tradingview ">
+        <a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxOXzJsTUNHZy0xSldXbXh6NC0tOXk1YVpDTHFZSk56NFhSNzc3MURNeU42bFktOWFuVExXUHhidHpiZVd1LVhQeTM1VThrUXRyaTV0VGY4SkY4c0ZrR3NSNldRSWxIajRZTUM2V3Q4LVlxeGVFemZ0bVg3ZzJvUW80SWZYQWV1QlZ0MWF5Uzh5T210RjViemk0VTVUODhDOWJLUUYxMk4zQVRlM25yYXVhQ0hseFhQT29lZkUyQk1EVlFfRVNJU3lOV3pVZVAwbFBvVVBhVU1mMDdodEFyN3ZNRkFNQVVxRFpR?oc=5" target="_blank" rel="noopener noreferrer"><h3>Weekly Recap: Braskem gets 30 days to submit restructuring plan and launches new resin grade</h3></a>
+        
+        <div class="meta">TradingView · <time datetime="2026-12-21T11:00:00.000Z">Mon 21 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="borouge international joins swedish research project to advance chemical recycling of hard-to-recycle plastics hydrocarbon engineering ">
+        <a href="https://news.google.com/rss/articles/CBMihgJBVV95cUxNbmdySVVxLXBKQWJ2TzZNd2JNMXhDd1R0dVBTZ3hocmVSUEs4QXVuM1hscGNqWUZCVWx4eFZJRFoybnJWQ0NzekNFUTcyYXNVSFJNcDdBanJqWGt3ME5vMnpaUFY1RElVVVhDQTljbUprV1RKdXFsZk54MnpUV2FYcXFLWkNGRlU4bWROanZfdnVFVWs0VXNHRkNEWmlPLW9JQjNhS2dUbzBuWXllalExeVVyOWJuazZkblB4TU9TdDQyakNzMzJfaXVKRm5fdDI1QWw0dFFjLWtJWTVpb3JIU1lqdk94QnJUcU1BT1cyZ0Zkd0JoTkRqVXhTQ3h6blNGWDNJY05R?oc=5" target="_blank" rel="noopener noreferrer"><h3>Borouge International joins Swedish research project to advance chemical recycling of hard-to-recycle plastics</h3></a>
+        
+        <div class="meta">Hydrocarbon Engineering · <time datetime="2026-12-21T10:12:31.000Z">Mon 21 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="sinopec corp repurchases 2.14m shares for approx. hkd9.731m aastocks ">
+        <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPbXRfNml4V0NDSEFDcDRnUmNsbzNrWWVsLW4zTUpFY0x2QzJMNFNRVEdweTk5T21xVUdKQmRIczVQUlc1ak42REJZQnZxTTg2LUhVTnRVYU1OOWpTMjNabml4ZnpEUHJ6MlRHenlFa3RIVWVhVXdpbjY0T2ZjQURESnFCTTYyZw?oc=5" target="_blank" rel="noopener noreferrer"><h3>SINOPEC CORP Repurchases 2.14M Shares for Approx. HKD9.731M</h3></a>
+        
+        <div class="meta">AAstocks · <time datetime="2026-12-21T09:06:00.000Z">Mon 21 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="aramco, sinopec sign mou to collaborate on new projects in saudi arabia yeni safak english ">
+        <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNdWJCSXE4M25Id0VaYm5BYlkxOFlkbDBKVVk1ZE92LTlnRWZiOGxFRVpnc1d6ZGFkR1dFdWNZOGhGVUZUUzlQMVVMUUV0UXJyZjFIODBieWZ4TlFiT0M3X0xIbDAxQVhmeWd4S0tvSVY5QnU4VGdiOExGaWRxV01oaHNNb2ZxNEJ0Z3d2QmxCeVQ5MmpCYmIxUUY0UHBDUmk4ZHIzZmFDakl2bEpxbXc?oc=5" target="_blank" rel="noopener noreferrer"><h3>Aramco, Sinopec sign MoU to collaborate on new projects in Saudi Arabia</h3></a>
+        
+        <div class="meta">Yeni Safak English · <time datetime="2026-12-21T02:40:47.000Z">Mon 21 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="regulation">
+      <h2>Regulation &amp; Policy</h2>
+      <article class="story" data-s="regulation" data-t="packaging insights reviews 2026: ppwr, california epr, market pressures &amp; innovations packaging insights ">
+        <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlU1VDhURnM0TngtOVlOMHIxQTEyT2x1bFozMHpxMXU4UFVyZ1E3eGpHRDh3aXd5WGFSbWRLaFE2RExKY0VoTFhkaXRtd3hHWUFiR01nbUR6UlpxbFJOM01MTkdIdUZBWFkzR0dnelNjS1ItNGlHem9nbm5UR2x2X3ZjVGxPZDl3c2c?oc=5" target="_blank" rel="noopener noreferrer"><h3>Packaging Insights reviews 2026: PPWR, California EPR, market pressures &amp; innovations</h3></a>
+        
+        <div class="meta">Packaging Insights · <time datetime="2026-12-21T15:30:31.000Z">Mon 21 Dec</time></div>
+      </article>
+      <article class="story" data-s="regulation" data-t="under ppwr, plastic maintains scale but food-grade recyclate decides where it grows euromonitor ">
+        <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPVVNUY2VwdGJDZVREQ3pXUEtHNGRLa0VUcVB0NE95bHN1Nkc1T1FfZ2tSNWJ6N1YtVW9nMzBSNWl1V1p4SFRMWWtVVnRVT1VIeXhhUVVWTUdRSmxWcl9Hem1CNWtyNHJzS0hVenFVbzNHU1NTYXBUcFdZRzBOM3poSkxJTHo5X1ZVVFEwZllwT3JwV0VuUGliNWpjZFo4V1BwSWwxb2c3MXVNVVpmb2tib3ZFNDA3SG9lNWc?oc=5" target="_blank" rel="noopener noreferrer"><h3>Under PPWR, Plastic Maintains Scale But Food-Grade Recyclate Decides Where It Grows</h3></a>
+        
+        <div class="meta">Euromonitor · <time datetime="2026-12-21T10:35:59.000Z">Mon 21 Dec</time></div>
+      </article>
+      <article class="story" data-s="regulation" data-t="amcor encourages manufacturers to prepare for changes under 2027 plastic packaging tax reforms uk news group ">
+        <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMXl1ellHMFkzNm5zRWE2aF9ReHNlNGlOaVB1RGVndnNtWno4aEtxbm9pbXNEajNWZC1Bdzh2T1A3Y1hQcW9mLXU4ZFlMZHF5d1dYbmo0alhsWkNsY0VKZGhwWVZDUzR2aWphV2M4bjM5aldxaU1hdlR1Y1NKR2ptTjdaTDVhWDFrYnZncm1tVFFwVG16TEVvVFZYdW83Vmt4WXRNVDlQZW1Ya2FOZWZ0Y21odDJEbFZmbWJLQV9RQzNmVjg?oc=5" target="_blank" rel="noopener noreferrer"><h3>Amcor encourages manufacturers to prepare for changes under 2027 Plastic Packaging Tax reforms</h3></a>
+        
+        <div class="meta">UK News Group · <time datetime="2026-12-20T00:21:45.000Z">Sun 20 Dec</time></div>
+      </article>
+      <article class="story" data-s="regulation" data-t="the real test of epr? designing packaging out, not just recycling it resourcemedia.eco ">
+        <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNMXFRVzEzQ2VwUUQxVTcwVTRJZ04ta19pZXJmUjMzQWFqaFN2SkpXRF9yQ2kybU5mNDR6TzdLbGowYnNydkFVZTRVSjhTZy1YSTZfU0loYmxfNlVFNjhDMjNIRmpmZDRyX3N3NHlYTlk0VEp2NEg1TjhjZ29sNEpGSVU1OG1NQUh4Zm1xTGRONWdHOU40LVAtemYyT3ZKWHRNNnc?oc=5" target="_blank" rel="noopener noreferrer"><h3>The real test of EPR? Designing packaging out, not just recycling it</h3></a>
+        
+        <div class="meta">resourcemedia.eco · <time datetime="2026-12-21T17:11:51.000Z">Mon 21 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="supplyChain">
+      <h2>Logistics &amp; Shipping</h2>
+      <article class="story" data-s="supplyChain" data-t="brazilian to be turned over to ice after hauling unsecured load villages-news.com ">
+        <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWlmTDRTTEpDeDU3bWZNY2d0SmZXcHVQa0FNSE02UzNSby1Jd2hBMmZvVlRBbHJGR0k1SXBXaDdsYU0tZW5HQXV6YWNSZERIU0hVcDNha3BxMHZlNVAyUS1MQUxNMnBTTE9TbmdxNWlzdVpxelVJMkU3d0pjNUZGaFZxSXk1RU5zblZtXy00cmcwSzItQlBJcTMxSVF0MVJzSDM3c1FwNHM?oc=5" target="_blank" rel="noopener noreferrer"><h3>Brazilian to be turned over to ICE after hauling unsecured load</h3></a>
+        
+        <div class="meta">Villages-News.com · <time datetime="2026-12-21T21:00:07.000Z">Mon 21 Dec</time></div>
+      </article>
+    </section>
+    </main>
+  </div>
+  <footer>Headlines picked automatically each morning from public news feeds. Every story links to the original publisher.<br>Built 22 Dec 2026, 06:25 UK time.</footer>
+</div>
+<script>
+(() => {
+  const chips = [...document.querySelectorAll(".chip")], q = document.querySelector("input[type=search]");
+  let f = "all";
+  const apply = () => {
+    const term = q.value.trim().toLowerCase();
+    document.querySelectorAll(".story").forEach(a => a.classList.toggle("hide", (f !== "all" && a.dataset.s !== f) || (term && !a.dataset.t.includes(term) && !a.querySelector("h3").textContent.toLowerCase().includes(term))));
+    document.querySelectorAll("main section").forEach(s => s.classList.toggle("hide", !s.querySelector(".story:not(.hide)")));
+  };
+  chips.forEach(c => c.onclick = () => { f = c.dataset.f; chips.forEach(x => x.classList.toggle("on", x === c)); apply(); window.scrollTo({ top: document.querySelector(".bar").offsetTop, behavior: "smooth" }); });
+  q.oninput = apply;
+})();
+</script>
+</body>
+</html>
