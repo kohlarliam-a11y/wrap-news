@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140f" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Daily Wrap">
+<title>Daily Wrap · Sat 26 Dec</title>
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon.png">
+<style>
+:root{--bg:#f6f1e7;--ink:#1d1b17;--muted:#6d665a;--rule:#d9d0bf;--card:#fffdf8;--accent:#d98e2b;--green:#00c446}
+@media (prefers-color-scheme:dark){:root{--bg:#16140f;--ink:#ece6da;--muted:#a39a8a;--rule:#38332a;--card:#1f1c16}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 60px}
+header{text-align:center;padding:28px 0 14px;border-bottom:3px double var(--rule)}
+header .mast{font:italic 700 clamp(38px,9vw,64px)/1 "Playfair Display",Georgia,"Times New Roman",serif;letter-spacing:-.5px;margin:0}
+header .mast b{color:var(--green)}
+header .mono{display:block;margin:0 auto 10px;height:52px;width:auto}
+header .sub{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);margin-top:12px;text-transform:uppercase;letter-spacing:.08em;flex-wrap:wrap}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 13px;font:600 14px/1 inherit;cursor:pointer}
+.chip span{color:var(--muted);font-weight:500}.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}.chip.on span{color:#fff}
+input[type=search]{width:100%;margin-top:10px;padding:9px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-family:inherit;font-size:16px}
+.grid{display:grid;grid-template-columns:1fr;gap:28px;margin-top:18px}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1fr) 300px}aside{position:sticky;top:120px;align-self:start}}
+h2{font-family:inherit;font-size:12px;line-height:1.2;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:26px 0 6px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+section:first-child h2{margin-top:6px}
+.story{padding:14px 0;border-bottom:1px solid var(--rule)}
+.story a{color:inherit;text-decoration:none}.story a:hover h3{text-decoration:underline;text-decoration-color:var(--accent)}
+.story h3{font:600 20px/1.25 Georgia,"Times New Roman",serif;margin:0 0 6px}
+.story.lead h3{font-size:clamp(24px,5vw,32px);font-weight:700}
+.story p{margin:0 0 6px;color:var(--muted);font-size:15px}
+.meta{font-size:13px;color:var(--muted);font-weight:600}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:4px 16px 14px;margin-bottom:16px}
+.box h2{margin-top:12px}
+.topics,.cal,.past{list-style:none;margin:0;padding:0}
+.topics li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.topics li:last-child{border:0}.topics b{color:var(--accent)}
+.cal li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule)}.cal li:last-child{border:0}
+.cal .date{flex:none;width:48px;text-align:center;border-radius:9px;background:var(--bg);padding:4px 0;line-height:1.1}
+.cal .date b{display:block;font-size:11px;text-transform:uppercase;color:var(--accent)}.cal .date span{display:block;font-size:19px;font-weight:700}.cal .date i{font-size:10px;color:var(--muted);font-style:normal}
+.cal strong{font-size:14px}.cal p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.past li{padding:5px 0;font-size:15px}.past a{color:var(--ink)}.past span{color:var(--muted);font-size:13px}
+.note{font-size:12px;color:var(--muted);margin:8px 0 0}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+footer{margin-top:36px;font-size:12px;color:var(--muted);text-align:center;line-height:1.6}
+.hide{display:none!important}
+.back{display:inline-block;margin-top:14px;color:var(--accent);font-weight:600;text-decoration:none}
+.tabs{display:flex;justify-content:center;gap:6px;margin-top:14px}
+.tabs a{padding:7px 18px;border-radius:999px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;border:1px solid var(--rule);background:var(--card)}
+.tabs a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="mono" src="../icon.svg" alt="" width="120" height="62">
+    <p class="mast">Daily <b>Wrap</b></p>
+    <div class="sub"><span>Saturday, 26 December 2026</span><span>20 stories</span><span>Stretch film and the world around it</span></div>
+    <a class="back" href="../index.html">← Today's edition</a>
+  </header>
+  <div class="bar">
+    <div class="chips"><button class="chip on" data-f="all">All</button><button class="chip" data-f="industry">Film <span>3</span></button><button class="chip" data-f="world">World <span>13</span></button><button class="chip" data-f="resin">Resin <span>2</span></button><button class="chip" data-f="regulation">Rules <span>1</span></button><button class="chip" data-f="supplyChain">Logistics <span>1</span></button></div>
+    <input type="search" placeholder="Search this edition" aria-label="Search this edition">
+  </div>
+  <div class="grid">
+    <main>
+    <section data-s="industry">
+      <h2>Stretch &amp; Shrink Film</h2>
+      <article class="story lead" data-s="industry" data-t="global industrial introduces mobile robot to stretch wrap pallets the robot report ">
+        <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxOczI1RU12QmVCNXNRQkZHcy1SMkRhdm9LUU5jRzMxVUlTQVI1NGFqOTdLbF9VOTFlRFY0Nk5GVDhBMHRnZnh5LTZqaDJrRjg3Q0VrVEVzYzdpZDFvUWJCbU5SMXlBbmNUWGdnalNVYWNDbVJDclBKVEJpdktCVWs2ZFdCQ1cyTWhtaWFKRTJ2c0hFTU5YUnNTcQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>Global Industrial introduces mobile robot to stretch wrap pallets</h3></a>
+        
+        <div class="meta">The Robot Report · <time datetime="2026-12-25T12:05:10.000Z">Fri 25 Dec</time></div>
+      </article>
+      <article class="story" data-s="industry" data-t="thong guan industries bhd. market cap – myx:tguan tradingview ">
+        <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBYOXpTeVA5Rm5MQXVPY19ud2pjdTdRZlFSTG1Cb1E1ZVhvaDJrcGxJeFMySjhZMVZ5M3lhME1McFdUbHVySmZVWF90LVB1MHVUOGF5a1NVTjVUZ1h5c0ZWWVJpa0FSYjg1c1dCMTEwOEZKOHc3T3Jv?oc=5" target="_blank" rel="noopener noreferrer"><h3>Thong Guan Industries Bhd. Market Cap – MYX:TGUAN</h3></a>
+        
+        <div class="meta">TradingView · <time datetime="2026-12-25T08:20:01.000Z">Fri 25 Dec</time></div>
+      </article>
+      <article class="story" data-s="industry" data-t="thong guan industries buys back 1,088,600 shares for rm1,634,961.86 from dec. 8 to dec. 18 tipranks ">
+        <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxPelI4bV9ZaldLamVNLTU2emxGN3VTRkszamY3VWF5TVpKMkNjZm12SlN0dlBub2JZU1JmRFBCNkFiZmEwVHFJcmQzSnRVcF9tNDQ0T0R3dDdRN2JSLWREMnoyYTdWNk5DNTNLSTgxMXBLOGhaeERlMkxTbm5OTlV4WWM0WG1LOTJVdzhVX0VHY1ZnNXFRQnM3MkEtZDF1OEhBcjV0NlRNUm0wTGt0Ri1pZHkzbjF5bXhZRlBsSjFhVnkwb0Z3Qk1XemMxRW9MdnVRZHc?oc=5" target="_blank" rel="noopener noreferrer"><h3>Thong Guan Industries Buys Back 1,088,600 Shares for RM1,634,961.86 From Dec. 8 to Dec. 18</h3></a>
+        
+        <div class="meta">TipRanks · <time datetime="2026-12-23T14:48:45.000Z">Wed 23 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="world">
+      <h2>World &amp; Trade</h2>
+      <article class="story" data-s="world" data-t="iran-us war live news: two indian sailors missing after projectile strikes oil tanker off oman, gulf of oman attack raises fresh fears over shipping security near strait of hormuz the sunday guardian ">
+        <a href="https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZDM0ZEYxRWtkcDNGbUh3aE1nQ3lWUmFDd1JMWmEyNTNqR3ZfakloaXZzaXNHcElqU1Y4TGtabjR6MUJNUjBubHQ3TWN4OUMzaW1SellmbXY5SG5xdG9tTjc4Z3BXOGFzVTRSc3lzVXdBYm9rdkRaeHhEYU9zZXc2cWlCZlhpQ3FySzRvdGhBal8tVGZXMGxwVHJwZ1FhSWRWX3JBMmNSMmFPVE5GcmZvdWtnTlc0WTl3UTNESkZrUWZCRGFUS0VpS1JRN09RSU5qRm5IbVZHZHlpN3JuYU9JTEViTkREbmlCT1piVnhUc3VuMkpSR2hpNVZmTnRmOHdhU3EwZHZHT0lRTTNQODUtVHFHa25wUF9Cc1lHOEt0MEpZRG1udU8yM3JoU19MQm9qQXZsZmVyQ2pWTENjSnp1WEk0VXlxYnFRRk10T1VIOEw2VmfSAdgCQVVfeXFMTk9hcno5ekdaWUdMaDF2ZWVwallHM1J6UUlIbTFKLUtSbW80cHhCZDVlUmdlNlFEYkF5MG5RcnROR09wMEFIaTk4MTkxU1F2bFdTZkZOZFdqbXFNV0RzMnhrN1NxdUZQemZ6VkVnTl85S1hEdE9iYkdWTHVKSkRWbFNrOXI5bmtmOHZRb0FfaENWQW5NSkdYVE5pTW9STFU3SUFldWxsdXRUSmtwWTJSM25ad1pXWEE1M0JFcTZYZldoMUxkbEktNlV6QTMxR2p2dnRrellfOGt5UzB4YXdnUWd2WmhXQno4dzQzWmdWNmF1UFp1NlhURDU1SnJVRWEyVkctVUd6VTN3bjlwVGZfeDV4aVVJLWxnbUllRGU0RGxrU0RvWmFMZEtjREVjUE5GQVA3eHFQeVBjNk4wUXRZZnZpX0RVelgzU3Bra0pyV182Ymk1NUhod1E?oc=5" target="_blank" rel="noopener noreferrer"><h3>Iran-US War Live News: Two Indian Sailors Missing After Projectile Strikes Oil Tanker Off Oman, Gulf Of Oman Attack Raises Fresh Fears Over Shipping Security Near Strait Of Hormuz</h3></a>
+        
+        <div class="meta">The Sunday Guardian · <time datetime="2026-12-25T06:36:06.000Z">Fri 25 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="hormuz reopening could be opec’s undoing: bousso energynow.com ">
+        <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNNU1BTkRDTWgwMEJBYkYwNzZ2c2NyZHEtaldfdlZzNjdUbS0zZEFmWW9zYzZma1pFc1FtclZTUnZSYnhRd1FwZTRIYXgtcUpEQzBwM1MxY1pyek9ZOXBSbzF1dmYzNGdRMmphWlNqc2RqLTBSTWgyV0dZWTFhOGJJaE13aw?oc=5" target="_blank" rel="noopener noreferrer"><h3>Hormuz Reopening Could be OPEC’s Undoing: Bousso</h3></a>
+        
+        <div class="meta">EnergyNow.com · <time datetime="2026-12-24T15:39:25.000Z">Thu 24 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="iran war diplomacy turns toward reopening strait of hormuz dd news ">
+        <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxOODRrdGFsSmNMbzhOV2hvRFVmTTJkTDR0YWlpN3NTRWlXSGlLN0x3SXNwNG1CNnZNbFdTakF6XzlJZmd5bTIxUmc0Yk9fT1hwZHJzbnBNbjlrc2tCUkdmVm8yTm9WR3ZLUjlBSGhneS1rMmRtdUN0WDZDeXNKNHJIcGhuZnlXTGIzMWowZg?oc=5" target="_blank" rel="noopener noreferrer"><h3>Iran war diplomacy turns toward reopening Strait of Hormuz</h3></a>
+        
+        <div class="meta">DD News · <time datetime="2026-12-25T05:22:28.000Z">Fri 25 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="iraq secures u.s. agreement to resume oil exports through strait of hormuz as war losses reach $60 billion energynow.com ">
+        <a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdS1Ea1puUkR4MDZodjZmbVhxVktINGk0c0M1WURZZ3UwMDlhOUZvZHpOaXFfQVBzQlZGR2Z5YVlpbjNCWEtfSS1MWHVxRUJBU0RnejEzaVZMbkhpWlNObzJwdE9SOFQwVHZaajVXX01QWTh6Y0tfa29ucG5xOXlvcFEwWDNfVzBEdHYxc0J1SmJPdnJzVzNkaEhKdVhqeTR3YWpEQkI4UlR3eHA4a2s3MUljRTdHd1BZeU9ZUEFtTnd1aURocEZiaU9EeFB5Q1dJ?oc=5" target="_blank" rel="noopener noreferrer"><h3>Iraq Secures U.S. Agreement to Resume Oil Exports Through Strait of Hormuz as War Losses Reach $60 Billion</h3></a>
+        
+        <div class="meta">EnergyNow.com · <time datetime="2026-12-24T16:12:24.000Z">Thu 24 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="red sea war insurance costs rise after houthi blockade, sources say energynow.com ">
+        <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxON0NERGpwbGs2bFVWUG04cXBHQkd5NEptTkFmLW5lSnBwdko0UEVNMnpFUkd2UFBVVGJzUmpCX1hmbWtyNnlYWmp4Wm1aVkRGZHhHT082a29fSlduT0VncmQ4RFhRR0kzMU9McmR4NzFfZk5BR3lScEpoTDZ6cko2QlZTeGNackZSeDdPRVd1TDZOQzl5LVFVSzRydWpuQQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>Red Sea War Insurance Costs Rise After Houthi Blockade, Sources Say</h3></a>
+        
+        <div class="meta">EnergyNow.com · <time datetime="2026-12-24T15:47:28.000Z">Thu 24 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="yemen seeks eu military aid as houthis threaten red sea shipping newsmax ">
+        <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUZtajg2eDByczhPTGNZZ1ZXUzRiZlBHU1BZNHpMY2czc3lfaG1DRVRXcUlmR1ZtMVlEd3k0ZlUwNXRhZjNNQi1DdHVoNzRYZVNRRHo2alRrNlkyOUNnVld2WXI1ODhMNDdJLWpiNVMwcVFudzQ0aEZWRlZaTVVFNg?oc=5" target="_blank" rel="noopener noreferrer"><h3>Yemen Seeks EU Military Aid as Houthis Threaten Red Sea Shipping</h3></a>
+        
+        <div class="meta">Newsmax · <time datetime="2026-12-25T17:47:25.000Z">Fri 25 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="hormuz shipping traffic falls to single digits, data shows energynow ">
+        <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQSlNPbDdnWmp0Qk10ajNvMHg2T1l2ZndCMUxmYWRhVVNTeWc5Sy1taHUxTDExUDdIUlhsUHpCNUxRekEyRGJUUEJ4dFh2WllfUjhRdUpZQlpJcENjQllSbGlpV04tdHNVMTJ2YTh4aHdLTU5Qdk9jMWp1cG9PSG9OMGhiQWptWm5Mc1hEWFFQazQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>Hormuz Shipping Traffic Falls to Single Digits, Data Shows</h3></a>
+        
+        <div class="meta">EnergyNow · <time datetime="2026-12-25T08:02:45.000Z">Fri 25 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="shipping traffic through strait of hormuz rises slightly, data shows dd news ">
+        <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPb1RQSktHbkR5X2hPLWVRNVNHa0UwTTUzTkowWlAtOHZzbno0NmV6U0xCWG1TWkhyaGxULXltaDJoYkhRSmFQWVFtQXpKZzF3M3ZJZVF5cTRCaktrUHZKa0U5R3N2Q2o2QUpyWHo3SDBEUXNydHVTT3N4bFpSUnBuZ1dwUmFEUndSZVl2VW4yZnc2dTJTbmVucg?oc=5" target="_blank" rel="noopener noreferrer"><h3>Shipping traffic through Strait of Hormuz rises slightly, data shows</h3></a>
+        
+        <div class="meta">DD News · <time datetime="2026-12-25T05:06:47.000Z">Fri 25 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="trump, putin talk of war and peace as us weighs easing russian oil sanctions dd news ">
+        <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQVFc3VURUOWlGU19kdFpCNXY5N0VEVTNLSlRzaVFfSlZnMGNnamFFdk1yekJnN05HVFNxRFdKam50NGhMdHBSYmNpV21CdWJCLVFTY0FFVk5ReF9OVDRCMUNlR3IwR1dXZy14TERWYTdWSWpIaTd4S3pXbV9jNEZ4eFhIT2tVeW0tdXFZWnp0QXEzRFlCcTZFQ1d2NzVROVlwdXdF?oc=5" target="_blank" rel="noopener noreferrer"><h3>Trump, Putin talk of war and peace as US weighs easing Russian oil sanctions</h3></a>
+        
+        <div class="meta">DD News · <time datetime="2026-12-25T04:59:16.000Z">Fri 25 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="iran, oman agree on new strait of hormuz shipping route map global village space ">
+        <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2hTQ2paRzBIT2IweGc2YmxlSC03RW9QYWhza3ltckZqU0hZSEc2dlhmNy1HM0hyZ2dlZTZJS3drbDZxb1ZiazBCMjF1dU9fWXYwSEQ3SWxYbWluZWFMdFBfRGhKZy1rY3o4UTRQZFJscThVeVJPbHFOaS1MTnlsZFMyVzNzUU1CMTZ3alVGZENLMmdvYzNGcHlR?oc=5" target="_blank" rel="noopener noreferrer"><h3>Iran, Oman Agree on New Strait of Hormuz Shipping Route Map</h3></a>
+        
+        <div class="meta">Global Village Space · <time datetime="2026-12-23T23:48:38.000Z">Wed 23 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="strait of hormuz by the numbers: oil, shipping, and military risk the defense post ">
+        <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBhaUwzbHRfQ2ZCZnRJekxORHFObWxfbkRjVWJqbDdVWGUzaW9NMG5mMXEyaC1XSDU2WW9qc1M0TWpHdVdVWnFiRDl4X3ExeHhHblBlU3d6Y09BRm1NYXlPRy1wQVNvWmRmNHc?oc=5" target="_blank" rel="noopener noreferrer"><h3>Strait of Hormuz by the Numbers: Oil, Shipping, and Military Risk</h3></a>
+        
+        <div class="meta">The Defense Post · <time datetime="2026-12-23T16:22:43.000Z">Wed 23 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="un reports ‘clear progress’ with iran on hormuz shipping mechanism to avert food crisis thecradle.co ">
+        <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNcEo2U1d3MEN6eG9oLUlxb2JYejBUMTlIN1B1U05oYmpmNXViS0dYS2Vzd2RvZnhDZTBvckhTSnJJVFpEVUptNFlWWGpibklKY19WQjNway1uNHJBQXF6WHkzaFBtd0xueXY2V3Y2M1V0c1NnX3p4WFd2ejREYWxrc1FKU29LSjBaYU1qcHZ0b3VVLWRpalhUV1hndU5QZGU4OGR2SXRrN3pGVnBGQnFOMVkwZ1Zvdw?oc=5" target="_blank" rel="noopener noreferrer"><h3>UN reports ‘clear progress’ with Iran on Hormuz shipping mechanism to avert food crisis</h3></a>
+        
+        <div class="meta">thecradle.co · <time datetime="2026-12-23T14:54:10.000Z">Wed 23 Dec</time></div>
+      </article>
+      <article class="story" data-s="world" data-t="oil shipping costs approach 10 times the 2025 average amid risks near the strait of hormuz صحيفة مال ">
+        <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxOdVRIN2VvdVpDMnJaUHN6dXJQY25rOWdIc0I0c0NqeUNhcDJvc0hyUjBsbGNrUU9yR09RcHBDRld5U3J3Qzg5MW5hZ1ZXcUlhUlRNNlNNb1lVQmZ0ZjItcWx3ekVGYWUxZUJEZmpuX3EyMXpFRXpUSEdJZDlKdl9uTHRjTy1wSUdIWEdLd1lKclU4NFhiVDhsTA?oc=5" target="_blank" rel="noopener noreferrer"><h3>Oil shipping costs approach 10 times the 2025 average amid risks near the Strait of Hormuz</h3></a>
+        
+        <div class="meta">صحيفة مال · <time datetime="2026-12-23T13:04:37.000Z">Wed 23 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="resin">
+      <h2>Resin &amp; Raw Materials</h2>
+      <article class="story" data-s="resin" data-t="sinopec shandong taishan petroleum co., ltd. class a market cap – szse:000554 tradingview ">
+        <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE0zT2NiRnpZVzJOM2pDbkJGYm8tLXphYXk3cW1xOWQzdkFzeE92a3paMHdiUTE2SzdLb3RGVnpQUlp1RTZCZ2JTZG56cnF1UUt3dmNrU3FtRHlhRVNPRWJWVFBNMGNnM0IwWG5Ia0lTWUNLTnhidXZ5Z0hn?oc=5" target="_blank" rel="noopener noreferrer"><h3>SINOPEC Shandong Taishan Petroleum Co., Ltd. Class A Market Cap – SZSE:000554</h3></a>
+        
+        <div class="meta">TradingView · <time datetime="2026-12-25T21:53:27.000Z">Fri 25 Dec</time></div>
+      </article>
+      <article class="story" data-s="resin" data-t="kazakhstan's kazmunaigaz agrees to form exploration consortium with chevron, shell, cnooc and sinopec tradingview ">
+        <a href="https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNF9qWFlwcU5pODdVTmhzYndjd2ZFcjFTLURNWDNqRml6NEdvcFNlQmJTS2FhZFlab2U1WlpMSU5haFFtUW52c1p1TVZWYWNmcW5ySVlpMHZweXpEazUxSXlfNTZWUUxqMUJTcXNFbm16bmpfWUZ6WUJvWHJ4Vm5TWGhDbmZhYTRJcVcxbEV0Z3poU0wtUWdhZGlSZC1uMzFKWGIyZHk0VnB3ZGJEWE5yVFR3ZUd1ZkE4cW54RlBfclNPODNPblp1aUdNRFdtN0NJMzhBUXJYQmwwQmtlLXc3VzkxaDVTcUplMXpzTmJyQllzRjkwZldGc3ZoaVRZQQ?oc=5" target="_blank" rel="noopener noreferrer"><h3>Kazakhstan's Kazmunaigaz agrees to form exploration consortium with Chevron, Shell, CNOOC and Sinopec</h3></a>
+        
+        <div class="meta">TradingView · <time datetime="2026-12-23T06:19:00.000Z">Wed 23 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="regulation">
+      <h2>Regulation &amp; Policy</h2>
+      <article class="story" data-s="regulation" data-t="bamboo vs. plastic in 2026: how the eu ppwr is rewriting the rules for home &amp; kitchen brands openpr.com ">
+        <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNMW5xUlptSkhuX25GVnVQM0w5M2RQaWdOY0FuS3VlQlViZ3dxUmJEQkF6cF90ckJVWWlhbFRCQW9OazVMMk95Y050Umh1eDJDTVB2WDFaZjNUMXpfSDRHZVJLYk0wTndKbFFrUHFZNEVhNkZpd0QxelNTZW90Z3RYSXdRc0F4OXJZN2JDa1NwTUQ5N1k3Ul85ZXlaMUR4cjIwMXc?oc=5" target="_blank" rel="noopener noreferrer"><h3>Bamboo vs. Plastic in 2026: How the EU PPWR Is Rewriting the Rules for Home &amp; Kitchen Brands</h3></a>
+        
+        <div class="meta">openPR.com · <time datetime="2026-12-25T08:42:05.000Z">Fri 25 Dec</time></div>
+      </article>
+    </section>
+    <section data-s="supplyChain">
+      <h2>Logistics &amp; Shipping</h2>
+      <article class="story" data-s="supplyChain" data-t="shanghai–rotterdam freight rates surge 39% as port congestion and early bookings drive demand maritime gateway ">
+        <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNHBseTRNYzMyWDh3VjRHV1RzWGZoY3BaYkV0WVV5cGN6THRxNmZBVlR5Q3FhaWx1QWlXY1BxZldVTWlsSDhYa1pVc2pBQXZvVFA2U3FLM2t4RHJNYTJMaWMweEFzZkVaTDAyTlNUYUhCYWNPdzBRRWR0X0NySGY3NHhSczdsUWpvWU1pLUJveU9rd25nOTloM0RlY1hqck5zQ040dUtWeWM5UU5EMUlEUGRvU0Z0NWlSWU1BVWpfNkpvQUk?oc=5" target="_blank" rel="noopener noreferrer"><h3>Shanghai–Rotterdam freight rates surge 39% as port congestion and early bookings drive demand</h3></a>
+        
+        <div class="meta">Maritime Gateway · <time datetime="2026-12-26T01:22:00.000Z">Sat 26 Dec</time></div>
+      </article>
+    </section>
+    </main>
+  </div>
+  <footer>Headlines picked automatically each morning from public news feeds. Every story links to the original publisher.<br>Built 26 Dec 2026, 06:14 UK time.</footer>
+</div>
+<script>
+(() => {
+  const chips = [...document.querySelectorAll(".chip")], q = document.querySelector("input[type=search]");
+  let f = "all";
+  const apply = () => {
+    const term = q.value.trim().toLowerCase();
+    document.querySelectorAll(".story").forEach(a => a.classList.toggle("hide", (f !== "all" && a.dataset.s !== f) || (term && !a.dataset.t.includes(term) && !a.querySelector("h3").textContent.toLowerCase().includes(term))));
+    document.querySelectorAll("main section").forEach(s => s.classList.toggle("hide", !s.querySelector(".story:not(.hide)")));
+  };
+  chips.forEach(c => c.onclick = () => { f = c.dataset.f; chips.forEach(x => x.classList.toggle("on", x === c)); apply(); window.scrollTo({ top: document.querySelector(".bar").offsetTop, behavior: "smooth" }); });
+  q.oninput = apply;
+})();
+</script>
+</body>
+</html>
