@@ -1,12 +1,12 @@
 {
- "builtAt": "2026-12-29T06:53:34.234Z",
+ "builtAt": "2026-12-30T06:26:36.888Z",
  "health": [
   [
-   "Packaging Dive",
+   "Packaging Gateway",
    "10 items"
   ],
   [
-   "Packaging Gateway",
+   "Packaging Dive",
    "10 items"
   ],
   [
@@ -14,51 +14,51 @@
    "30 items"
   ],
   [
-   "Packaging News",
-   "10 items"
-  ],
-  [
    "Plastics Today",
    "50 items"
+  ],
+  [
+   "Packaging News",
+   "10 items"
   ],
   [
    "Packaging Europe",
    "failed: HTTP 404"
   ],
   [
-   "\"load containment\" OR \"load securing\" OR \"pallet stability\"",
+   "\"stretch wrap\" OR \"pallet wrap\"",
    "0 items"
   ],
   [
    "\"stretch film\"",
-   "2 items"
+   "0 items"
   ],
   [
    "\"stretch hood\" OR \"shrink hood\" OR \"shrink film\"",
    "0 items"
   ],
   [
-   "\"stretch wrap\" OR \"pallet wrap\"",
-   "0 items"
-  ],
-  [
-   "Splash247",
-   "failed: HTTP 415"
+   "\"load containment\" OR \"load securing\" OR \"pallet stability\"",
+   "1 items"
   ],
   [
    "The Loadstar",
    "10 items"
   ],
   [
-   "Amcor Berry film",
+   "Splash247",
+   "10 items"
+  ],
+  [
+   "Trioplast OR \"Manuli Stretch\" OR \"Sigma Stretch\" OR Inteplast OR \"Paragon Films\"",
    "0 items"
   ],
   [
-   "metallocene OR mLLDPE OR LLDPE film",
-   "1 items"
+   "Polifilm OR \"Duo Plast\" OR \"Mima Films\" OR \"Thrace Group\" OR Megaplast",
+   "0 items"
   ],
   [
-   "Polifilm OR \"Duo Plast\" OR \"Mima Films\" OR \"Thrace Group\" OR Megaplast",
+   "Amcor Berry film",
    "0 items"
   ],
   [
@@ -66,19 +66,15 @@
    "1 items"
   ],
   [
-   "Trioplast OR \"Manuli Stretch\" OR \"Sigma Stretch\" OR Inteplast OR \"Paragon Films\"",
-   "1 items"
-  ],
-  [
-   "Dow OR ExxonMobil OR Borealis OR SABIC OR LyondellBasell polyethylene",
-   "15 items"
-  ],
-  [
-   "\"plastic packaging tax\"",
+   "metallocene OR mLLDPE OR LLDPE film",
    "0 items"
   ],
   [
-   "Reifenhäuser OR \"Windmöller\" OR Colines OR \"cast film line\"",
+   "Dow OR ExxonMobil OR Borealis OR SABIC OR LyondellBasell polyethylene",
+   "12 items"
+  ],
+  [
+   "\"plastic packaging tax\"",
    "0 items"
   ],
   [
@@ -87,27 +83,31 @@
   ],
   [
    "\"load security\" OR \"load securing\" OR \"unsecured load\"",
-   "2 items"
+   "1 items"
   ],
   [
-   "PPWR packaging recycled content",
-   "5 items"
+   "Reifenhäuser OR \"Windmöller\" OR Colines OR \"cast film line\"",
+   "0 items"
   ],
   [
    "Lantech OR Robopac OR \"stretch wrapper\" OR \"pallet wrapper\"",
    "0 items"
   ],
   [
+   "PPWR packaging recycled content",
+   "5 items"
+  ],
+  [
    "\"anti-dumping\" polyethylene OR \"plastic film\" OR \"stretch film\"",
    "0 items"
   ],
   [
-   "\"cargo damage\" OR \"container collapse\" OR \"load shift\"",
-   "2 items"
+   "\"pallet network\" OR palletised freight",
+   "5 items"
   ],
   [
-   "\"pallet network\" OR palletised freight",
-   "4 items"
+   "\"cargo damage\" OR \"container collapse\" OR \"load shift\"",
+   "5 items"
   ],
   [
    "\"container shipping\" rates OR TEU",
@@ -115,31 +115,31 @@
   ],
   [
    "tariffs plastics OR packaging OR polyethylene",
-   "14 items"
+   "16 items"
   ],
   [
    "\"trade deal\" OR \"trade agreement\" UK OR EU",
-   "44 items"
-  ],
-  [
-   "polyethylene Asia OR \"Middle East\" prices OR exports",
-   "1 items"
-  ],
-  [
-   "\"stretch film\" Malaysia OR China OR Turkey OR India OR Vietnam",
-   "0 items"
+   "49 items"
   ],
   [
    "Scientex OR \"Thong Guan\" OR \"BP Plastics\"",
    "2 items"
   ],
   [
+   "polyethylene Asia OR \"Middle East\" prices OR exports",
+   "2 items"
+  ],
+  [
+   "\"stretch film\" Malaysia OR China OR Turkey OR India OR Vietnam",
+   "0 items"
+  ],
+  [
    "sanctions oil OR petrochemicals",
-   "40 items"
+   "46 items"
   ],
   [
    "\"oil prices\" war OR OPEC",
-   "78 items"
+   "66 items"
   ],
   [
    "\"Red Sea\" OR Suez OR Hormuz shipping",
@@ -147,11 +147,11 @@
   ],
   [
    "Braskem OR Petrobras polyethylene",
-   "2 items"
+   "3 items"
   ],
   [
    "Petkim OR Sinopec OR \"Petronas Chemicals\" OR Borouge OR Sipchem",
-   "16 items"
+   "30 items"
   ]
  ]
 }
